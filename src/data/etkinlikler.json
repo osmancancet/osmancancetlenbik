@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T06:30:17+03:00",
+  "updatedAt": "2026-11-29T06:36:13+03:00",
   "events": [
     {
       "id": "meta-vr-start-developer-competition-2026",
@@ -253,25 +253,6 @@
       "deadline": "2026-12-13",
       "eventDate": "11-13 Aralık 2026 (TSİ 11 Aralık 15.00 – 13 Aralık 15.00)",
       "summary": "Öğrenci kulübünün düzenlediği, CTFtime ağırlığı yüksek 48 saatlik çevrim içi CTF; dönem sonu öncesi takımın seviyesini ölçmek için güzel bir fırsat.",
-      "firstSeen": "2026-10-12"
-    },
-    {
-      "id": "platypwn-2026",
-      "name": "Platypwn 2026",
-      "type": "CTF",
-      "audience": [
-        "Öğrenci",
-        "Mezun",
-        "Akademisyen"
-      ],
-      "organizer": "Platypwnies",
-      "location": "Çevrim içi",
-      "online": true,
-      "prize": "",
-      "url": "https://platypwnies.de/events/platypwn/",
-      "deadline": "2026-11-14",
-      "eventDate": "13-14 Kasım 2026 (TSİ 13 Kasım 20.00 – 14 Kasım 14.00)",
-      "summary": "Kolaydan zora uzanan görevleriyle hem yeni başlayanlara hem deneyimli oyunculara hitap eden çevrim içi jeopardy CTF; kulüp takımları için iyi bir antrenman.",
       "firstSeen": "2026-10-12"
     },
     {
@@ -708,6 +689,44 @@
       "eventDate": "20-22 Şubat 2027 (TSİ 20 Şubat 05.00 – 22 Şubat 05.00)",
       "summary": "UCLA'nın düzenlediği, CTFtime ağırlığı yüksek jeopardy tarzı çevrim içi CTF; açık kategoride takım büyüklüğü ve ülke sınırı yok. Başlangıç düzeyinden zora uzanan sorularıyla siber güvenlik takımlarımız için iyi bir pratik.",
       "firstSeen": "2026-11-25"
+    },
+    {
+      "id": "bsides-algiers-ctf-2026",
+      "name": "BSides Algiers 2026 CTF",
+      "type": "CTF",
+      "audience": [
+        "Öğrenci",
+        "Mezun",
+        "Akademisyen"
+      ],
+      "organizer": "BSides Algiers",
+      "location": "Çevrim içi",
+      "online": true,
+      "prize": "",
+      "url": "https://ctftime.org/event/3475",
+      "deadline": "2026-12-19",
+      "eventDate": "17-19 Aralık 2026 (TSİ 17 Aralık 22.00 – 19 Aralık 10.00)",
+      "summary": "CTFtime ağırlığı 22,90 olan, çevrim içi Jeopardy formatında 36 saatlik CTF. Kayıt yarışma bitene kadar açık; CTF deneyimi kazanmak isteyen öğrenci takımları için bir pratik fırsatı.",
+      "firstSeen": "2026-11-29"
+    },
+    {
+      "id": "developerweek-hackathon-2027",
+      "name": "DeveloperWeek 2027 Hackathon",
+      "type": "Hackathon",
+      "audience": [
+        "Öğrenci",
+        "Mezun",
+        "Akademisyen"
+      ],
+      "organizer": "DeveloperWeek (DevNetwork)",
+      "location": "Çevrim içi (isteğe bağlı yüz yüze bölüm: Santa Clara, ABD, 10-11 Şubat)",
+      "online": true,
+      "prize": "Toplam 12.500 $ değerinde ödül (sponsor görevleri dahil)",
+      "url": "https://www.developerweek.com/hackathon/",
+      "deadline": "2027-02-11",
+      "eventDate": "25 Ocak – 11 Şubat 2027 çevrim içi (son teslim 11 Şubat 10.00 PT = TSİ 21.00)",
+      "summary": "DeveloperWeek konferansının yıllık hackathonu; Devpost üzerinden ön kayıt yapan herkese açık ve çevrim içi katılım mümkün. Sponsor API ve yapay zekâ araçlarıyla proje geliştirmek isteyen öğrenci takımları için yaklaşık iki buçuk haftalık rahat bir takvim sunuyor.",
+      "firstSeen": "2026-11-29"
     }
   ]
 }
