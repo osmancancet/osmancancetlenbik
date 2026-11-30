@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T06:36:13+03:00",
+  "updatedAt": "2026-11-30T06:30:05+03:00",
   "events": [
     {
       "id": "meta-vr-start-developer-competition-2026",
@@ -128,24 +128,6 @@
       "firstSeen": "2026-10-12"
     },
     {
-      "id": "gdevelop-big-game-jam-10",
-      "name": "GDevelop BIG Game Jam #10",
-      "type": "Game Jam",
-      "audience": [
-        "Öğrenci",
-        "Mezun"
-      ],
-      "organizer": "GDevelop (itch.io)",
-      "location": "Çevrim içi",
-      "online": true,
-      "prize": "",
-      "url": "https://itch.io/jam/gdevelop-big-game-jam-10",
-      "deadline": "2026-11-15",
-      "eventDate": "6 Kasım 2026'dan itibaren 9 gün",
-      "summary": "GDevelop motoruyla yapılan, kalabalık katılımlı çevrim içi game jam; kodlama deneyimi az olan öğrencilerin de oyun üretebileceği bir etkinlik.",
-      "firstSeen": "2026-10-12"
-    },
-    {
       "id": "glacierctf-2026",
       "name": "GlacierCTF 2026",
       "type": "CTF",
@@ -196,25 +178,6 @@
       "deadline": "",
       "eventDate": "4-6 Aralık 2026 (takım başvuruları daha sonra açılacak)",
       "summary": "18-26 yaş ön lisans/lisans öğrencilerine yönelik LLM odaklı hackathon; eğitim serisi başvurusu kapandı ancak hackathon takım başvuruları ayrıca duyurulacak, YZ'ye ilgili öğrenciler için takip edilmeli.",
-      "firstSeen": "2026-10-12"
-    },
-    {
-      "id": "nasa-space-apps-2026",
-      "name": "NASA Space Apps Challenge 2026",
-      "type": "Hackathon",
-      "audience": [
-        "Öğrenci",
-        "Mezun",
-        "Akademisyen"
-      ],
-      "organizer": "NASA ve ortak uzay ajansları",
-      "location": "Çorlu (Tekirdağ) ve çevrim içi",
-      "online": true,
-      "prize": "",
-      "url": "https://www.spaceappschallenge.org/",
-      "deadline": "2026-11-15",
-      "eventDate": "14-15 Kasım 2026",
-      "summary": "Dünyanın en büyük açık uzay/veri hackathonu; kayıt ve takım kurma açık, Türkiye'de yerel etkinlik ya da çevrim içi katılım mümkün. Öğrenci takımlarına danışmanlık için de uygun.",
       "firstSeen": "2026-10-12"
     },
     {
@@ -288,23 +251,6 @@
       "deadline": "2026-11-26",
       "eventDate": "11-12 Aralık 2026",
       "summary": "Ön lisans ve lisans öğrencilerine açık, 2-4 kişilik takımlarla katılınan yüz yüze yapay zekâ hackathonu; ön lisans öğrencilerini de kabul ettiği için program öğrencileri için doğrudan uygun.",
-      "firstSeen": "2026-11-13"
-    },
-    {
-      "id": "gemini-prompt-arena-2026",
-      "name": "Gemini Prompt Arena 2026",
-      "type": "YZ Yarışması",
-      "audience": [
-        "Öğrenci"
-      ],
-      "organizer": "Ozworks Dijital Medya (ana sponsor: Google Gemini)",
-      "location": "Çevrim içi elemeler; yarı final ve final İstanbul",
-      "online": true,
-      "prize": "Büyük ödül 1 milyon TL",
-      "url": "https://promptarena.com.tr/",
-      "deadline": "2026-11-15",
-      "eventDate": "Başvuru 14 Ekim – 15 Kasım 2026; yarı final 29 Kasım, final 17-18 Aralık 2026 (İstanbul)",
-      "summary": "Türkiye'de ön lisans, lisans veya yüksek lisans okuyan 18 yaş üstü öğrencilere açık, bireysel katılımlı yapay zekâ (prompt) yarışması; çevrim içi elemelerden sonra İstanbul'daki yarı final ve final için ulaşım ve konaklama karşılanıyor.",
       "firstSeen": "2026-11-13"
     },
     {
