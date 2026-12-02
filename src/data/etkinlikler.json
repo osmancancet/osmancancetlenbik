@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T06:30:05+03:00",
+  "updatedAt": "2026-12-02T04:26:17+03:00",
   "events": [
     {
       "id": "meta-vr-start-developer-competition-2026",
@@ -561,7 +561,7 @@
       "prize": "",
       "url": "https://adventofcode.com/",
       "deadline": "",
-      "eventDate": "İlk bulmacalar 1 Aralık 2026'da açılıyor (TSİ 08.00); her gün yeni bulmaca, bitiş günü henüz açıklanmadı (Aralık ortası)",
+      "eventDate": "1 Aralık 2026'da başladı; her gün TSİ 08.00'de yeni bulmaca. Resmi sayfa bitişi yalnızca \"Aralık ortası\" olarak veriyor, kesin gün açıklanmadı",
       "summary": "Her gün yayımlanan, istenen programlama diliyle çözülebilen ücretsiz kodlama bulmacaları; bilgisayar bilimi altyapısı gerektirmiyor ve farklı seviyelere hitap ediyor. Yeni başlayan öğrencilerin düzenli kodlama pratiği yapması için ideal.",
       "firstSeen": "2026-11-19"
     },
@@ -673,6 +673,63 @@
       "eventDate": "25 Ocak – 11 Şubat 2027 çevrim içi (son teslim 11 Şubat 10.00 PT = TSİ 21.00)",
       "summary": "DeveloperWeek konferansının yıllık hackathonu; Devpost üzerinden ön kayıt yapan herkese açık ve çevrim içi katılım mümkün. Sponsor API ve yapay zekâ araçlarıyla proje geliştirmek isteyen öğrenci takımları için yaklaşık iki buçuk haftalık rahat bir takvim sunuyor.",
       "firstSeen": "2026-11-29"
+    },
+    {
+      "id": "tuctf-2026",
+      "name": "TUCTF 2026",
+      "type": "CTF",
+      "audience": [
+        "Öğrenci",
+        "Mezun",
+        "Akademisyen"
+      ],
+      "organizer": "University of Tulsa – ascii overflow",
+      "location": "Çevrim içi",
+      "online": true,
+      "prize": "",
+      "url": "https://tuctf.com/",
+      "deadline": "2026-12-06",
+      "eventDate": "4-6 Aralık 2026 (TSİ 4 Aralık 21.00 – 6 Aralık 21.00, 48 saat)",
+      "summary": "Tulsa Üniversitesi CTF kulübünün düzenlediği jeopardy tarzı çevrim içi CTF; web, adli bilişim, kriptografi ve tersine mühendislik soruları başlangıç seviyesinden zora uzanıyor. En fazla 5 kişilik takımlarla herkese açık, ödülsüz ama yeni başlayan öğrenciler için iyi bir pratik.",
+      "firstSeen": "2026-12-02"
+    },
+    {
+      "id": "dark-factory-hackathon-2026",
+      "name": "Dark Factory Hackathon",
+      "type": "Hackathon",
+      "audience": [
+        "Öğrenci",
+        "Mezun",
+        "Akademisyen"
+      ],
+      "organizer": "Starfield Labs (eski adıyla lablab.ai)",
+      "location": "Çevrim içi",
+      "online": true,
+      "prize": "",
+      "url": "https://starfieldlabs.ai/ai-hackathons/dark-factory-hackathon",
+      "deadline": "2026-12-21",
+      "eventDate": "14-21 Aralık 2026 (başlangıç TSİ 14 Aralık 20.00; kayıt ve son teslim TSİ 21 Aralık 20.00)",
+      "summary": "Eski adıyla lablab.ai olan Starfield Labs'in bir haftalık çevrim içi yapay zekâ hackathonu: en az üç ajanın iş planlayıp birbirine devrettiği ve birbirini denetlediği çok ajanlı bir sistem geliştiriliyor. Katılım ücretsiz, takımlar 1-6 kişi; YZ ajanlarıyla uygulama denemek isteyen öğrenciler için uygun.",
+      "firstSeen": "2026-12-02"
+    },
+    {
+      "id": "cloud9-jetbrains-hackathon-2026",
+      "name": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026",
+      "type": "Hackathon",
+      "audience": [
+        "Öğrenci",
+        "Mezun",
+        "Akademisyen"
+      ],
+      "organizer": "Cloud9 ve JetBrains (Devpost)",
+      "location": "Çevrim içi",
+      "online": true,
+      "prize": "25.000 $ nakit ödül havuzu",
+      "url": "https://cloud9.devpost.com/",
+      "deadline": "2027-01-12",
+      "eventDate": "17 Kasım 2026 – 12 Ocak 2027 (son teslim TSİ 12 Ocak 22.00)",
+      "summary": "Espor takımı Cloud9 ile JetBrains'in çevrim içi hackathonu: en az bir JetBrains aracı kullanarak VALORANT veya League of Legends için veri odaklı rakip analizi (scouting) uygulaması ya da etkinlik standında oynanacak bir mini oyun geliştiriliyor. Reşit olan herkese açık ve ücretsiz; veri analitiği ve oyun geliştirme öğrencileri için ilgi çekici bir konu.",
+      "firstSeen": "2026-12-02"
     }
   ]
 }
