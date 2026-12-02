@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T04:26:17+03:00",
+  "updatedAt": "2026-12-02T06:54:26+03:00",
   "events": [
     {
       "id": "meta-vr-start-developer-competition-2026",
@@ -161,23 +161,6 @@
       "deadline": "2026-11-28",
       "eventDate": "27-28 Kasım 2026 (TSİ 27 Kasım 21.00 – 28 Kasım 21.00)",
       "summary": "Akademik takımlar için ayrı sıralaması olan çevrim içi Jeopardy CTF; üniversite CTF takımları finale davet şansı yakalayabiliyor, öğretim elemanı danışmanlığındaki takımlar için ideal.",
-      "firstSeen": "2026-10-12"
-    },
-    {
-      "id": "meta-student-hackathon-ytu-2026",
-      "name": "AI Builders Türkiye – Meta Student Hackathon 2026",
-      "type": "Hackathon",
-      "audience": [
-        "Öğrenci"
-      ],
-      "organizer": "Meta ve YTÜ Startup House",
-      "location": "İstanbul (YTÜ Startup House)",
-      "online": false,
-      "prize": "Toplam 6.000 USD + ön kuluçka programı",
-      "url": "https://ytustartuphouse.com.tr/blog/ytu-startup-house-ve-meta-dan-lisans-ogrencilerine-ucretsiz-yapay-zeka-egitimi-student-hackathon-egitim-serisi-basvurulari-acildi",
-      "deadline": "",
-      "eventDate": "4-6 Aralık 2026 (takım başvuruları daha sonra açılacak)",
-      "summary": "18-26 yaş ön lisans/lisans öğrencilerine yönelik LLM odaklı hackathon; eğitim serisi başvurusu kapandı ancak hackathon takım başvuruları ayrıca duyurulacak, YZ'ye ilgili öğrenciler için takip edilmeli.",
       "firstSeen": "2026-10-12"
     },
     {
@@ -729,6 +712,59 @@
       "deadline": "2027-01-12",
       "eventDate": "17 Kasım 2026 – 12 Ocak 2027 (son teslim TSİ 12 Ocak 22.00)",
       "summary": "Espor takımı Cloud9 ile JetBrains'in çevrim içi hackathonu: en az bir JetBrains aracı kullanarak VALORANT veya League of Legends için veri odaklı rakip analizi (scouting) uygulaması ya da etkinlik standında oynanacak bir mini oyun geliştiriliyor. Reşit olan herkese açık ve ücretsiz; veri analitiği ve oyun geliştirme öğrencileri için ilgi çekici bir konu.",
+      "firstSeen": "2026-12-02"
+    },
+    {
+      "id": "hackventure-2026",
+      "name": "HackVenture 2026",
+      "type": "Hackathon",
+      "audience": [
+        "Öğrenci"
+      ],
+      "organizer": "YTÜ Girişimcilik Kulübü ve TOBB GençOL",
+      "location": "İstanbul, YTÜ Davutpaşa Kampüsü Tarihi Hamam",
+      "online": false,
+      "prize": "40.000 TL / 25.000 TL / 15.000 TL (toplam 80.000 TL) + yatırımcı görüşmesi ve kuluçka imkânı",
+      "url": "https://www.ytugirisim.org/etkinlikler/hackventure",
+      "deadline": "2026-12-07",
+      "eventDate": "19-20 Aralık 2026 (36 saatlik maraton; son başvuru 7 Aralık 23.59)",
+      "summary": "Sanayi ve finans dikeylerinde 36 saatlik girişimcilik hackathonu; ana tema etkinlik sabahı açıklanıyor. Türkiye'deki tüm üniversitelerin lisans öğrencilerine açık (resmi sayfa ön lisanstan söz etmiyor), 3-5 kişilik takımla veya bireysel başvurulabiliyor; başvuru ve katılım ücretsiz.",
+      "firstSeen": "2026-12-02"
+    },
+    {
+      "id": "cosmo-hacks-2026",
+      "name": "Cosmo Hacks 2026",
+      "type": "Hackathon",
+      "audience": [
+        "Öğrenci"
+      ],
+      "organizer": "Cosmo Hacks (Devpost)",
+      "location": "Çevrim içi",
+      "online": true,
+      "prize": "Sponsor ödülleri ve küçük nakit ödüller (ağırlıklı olarak yazılım kredisi ve lisans)",
+      "url": "https://cosmohacks.devpost.com/",
+      "deadline": "2027-01-19",
+      "eventDate": "19 Aralık 2026 – 18 Ocak 2027 (son teslim 18 Ocak 16.00 CST = TSİ 19 Ocak 01.00)",
+      "summary": "\"Öğrenci ve topluluk yaşamı için teknoloji\" temalı, yalnızca öğrencilere açık ücretsiz çevrim içi hackathon; uygulama, oyun, web sitesi veya araç geliştirilebiliyor. 1-4 kişilik takımlarla katılım mümkün ve yeni başlayanlara açık olduğu için ilk hackathon deneyimi arayan öğrencilere uygun.",
+      "firstSeen": "2026-12-02"
+    },
+    {
+      "id": "gaianspace-perihelion-ctf-2027",
+      "name": "GaianSpace Perihelion CTF 2027",
+      "type": "CTF",
+      "audience": [
+        "Öğrenci",
+        "Mezun",
+        "Akademisyen"
+      ],
+      "organizer": "GaianSpace",
+      "location": "Çevrim içi",
+      "online": true,
+      "prize": "",
+      "url": "https://ctftime.org/event/3492",
+      "deadline": "2027-01-03",
+      "eventDate": "2-3 Ocak 2027 (TSİ 2 Ocak 21.00 – 3 Ocak 21.00)",
+      "summary": "CTFtime'da 25 ağırlık puanıyla listelenen 24 saatlik çevrim içi CTF. Katılım kısıtı belirtilmemiş; yılbaşı tatilinde takımca pratik yapmak isteyen siber güvenlik öğrencileri için bir fırsat.",
       "firstSeen": "2026-12-02"
     }
   ]
