@@ -1,24 +1,6 @@
 {
-  "updatedAt": "2026-12-02T06:54:26+03:00",
+  "updatedAt": "2026-12-03T06:50:29+03:00",
   "events": [
-    {
-      "id": "meta-vr-start-developer-competition-2026",
-      "name": "Meta VR Start Developer Competition 2026",
-      "type": "Kodlama Yarışması",
-      "audience": [
-        "Öğrenci",
-        "Mezun"
-      ],
-      "organizer": "Meta",
-      "location": "Çevrim içi",
-      "online": true,
-      "prize": "Toplam 1 milyon $ (20.000-100.000 $ arası ödüller)",
-      "url": "https://start-developer-competition-26.devpost.com/",
-      "deadline": "2026-11-18",
-      "eventDate": "24 Eylül - 18 Kasım 2026",
-      "summary": "El takibiyle çalışan VR uygulamaları geliştirenlere eğlence, oyun ve verimlilik kategorilerinde büyük ödüller sunan yarışma; 18 yaş üstü ve Meta Start programına katılım gerekiyor.",
-      "firstSeen": "2026-10-12"
-    },
     {
       "id": "xylem-global-student-innovation-challenge-2026",
       "name": "Xylem Global Student Innovation Challenge 2026",
@@ -766,6 +748,82 @@
       "eventDate": "2-3 Ocak 2027 (TSİ 2 Ocak 21.00 – 3 Ocak 21.00)",
       "summary": "CTFtime'da 25 ağırlık puanıyla listelenen 24 saatlik çevrim içi CTF. Katılım kısıtı belirtilmemiş; yılbaşı tatilinde takımca pratik yapmak isteyen siber güvenlik öğrencileri için bir fırsat.",
       "firstSeen": "2026-12-02"
+    },
+    {
+      "id": "mlh-global-hack-week-open-source-2026",
+      "name": "MLH Global Hack Week: Open Source Week",
+      "type": "Diğer",
+      "audience": [
+        "Öğrenci",
+        "Mezun",
+        "Akademisyen"
+      ],
+      "organizer": "Major League Hacking (MLH)",
+      "location": "Çevrim içi",
+      "online": true,
+      "prize": "",
+      "url": "https://ghw.mlh.com/",
+      "deadline": "2026-12-10",
+      "eventDate": "4-10 Aralık 2026",
+      "summary": "MLH'nin bir hafta süren çevrim içi etkinliği: canlı oturumlar, günlük görevler ve Discord topluluğuyla açık kaynak temasında beceri ve portfolyo geliştiriliyor. Resmi sayfaya göre tamamen ücretsiz ve dünyanın her yerinden herkese açık; hackathon kültürüne ilk adımı atmak isteyen öğrenciler için uygun.",
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "humanitys-first-exam-hackathon-2026",
+      "name": "Humanity's First Exam (HFE) Kaggle Yarışması",
+      "type": "YZ Yarışması",
+      "audience": [
+        "Öğrenci",
+        "Mezun",
+        "Akademisyen"
+      ],
+      "organizer": "Google DeepMind (Kaggle üzerinde)",
+      "location": "Çevrim içi",
+      "online": true,
+      "prize": "",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam/",
+      "deadline": "2026-12-15",
+      "eventDate": "Üç haftalık Kaggle yarışması; 15 Aralık 2026'ya kadar",
+      "summary": "Google DeepMind'ın HFE kıyaslama veri kümesini güncel tutmak için açtığı üç haftalık Kaggle yarışması: katılımcılar, güncel yapay zekâ modellerinin hâlâ yanlış yanıtladığı gündelik sorular gönderiyor. Kod yazmaktan çok modellerin zayıf noktalarını bulmaya dayandığı için YZ ile yeni tanışan öğrenciler de deneyebilir; ödül ve katılım koşulları duyuruda belirtilmemiş.",
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "ultimate-ai-game-hackathon-2026",
+      "name": "Ultimate AI Game Hackathon",
+      "type": "Hackathon",
+      "audience": [
+        "Öğrenci",
+        "Mezun",
+        "Akademisyen"
+      ],
+      "organizer": "Starfield Labs (eski adıyla lablab.ai)",
+      "location": "Çevrim içi",
+      "online": true,
+      "prize": "Kazanan takımın her üyesine PS5 Pro + GTA VI",
+      "url": "https://starfieldlabs.ai/ai-hackathons/ultimate-ai-game-hackathon",
+      "deadline": "2027-02-01",
+      "eventDate": "30 Kasım 2026 – 31 Ocak 2027 (kayıt ve son teslim 31 Ocak 23.59 GMT+1 = TSİ 1 Şubat 01.59)",
+      "summary": "Eski adıyla lablab.ai olan Starfield Labs'in iki ay süren çevrim içi hackathonu: katılımcılar yapay zekâ araçlarıyla GTA VI'dan esinlenen kendi oyunlarını geliştiriyor. Kayıt, teslim tarihine kadar açık; oyun geliştirme ve YZ'yi bir arada denemek isteyen öğrenci takımları için uzun soluklu bir fırsat.",
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "jerseyctf-vii-2027",
+      "name": "JerseyCTF VII",
+      "type": "CTF",
+      "audience": [
+        "Öğrenci",
+        "Mezun",
+        "Akademisyen"
+      ],
+      "organizer": "NJIT Information & Cybersecurity Club (Highlander Hackers)",
+      "location": "Çevrim içi (ayrıca NJIT kampüsü, Newark, ABD)",
+      "online": true,
+      "prize": "",
+      "url": "https://ctftime.org/event/3458",
+      "deadline": "2027-03-14",
+      "eventDate": "13-14 Mart 2027 (TSİ 13 Mart 20.00 – 14 Mart 19.00)",
+      "summary": "New Jersey Institute of Technology öğrenci kulüplerinin düzenlediği, CTFtime'da 47,14 ağırlık puanlı, yeni başlayanlara uygun jeopardy CTF; kriptografi, adli bilişim, tersine mühendislik, OSINT ve web kategorileri var. Öğrenciler, yeni başlayanlar ve profesyoneller çevrim içi ve ücretsiz katılabiliyor; ilk CTF deneyimi için iyi bir seçenek.",
+      "firstSeen": "2026-12-03"
     }
   ]
 }
