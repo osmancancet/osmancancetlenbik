@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T06:50:29+03:00",
+  "updatedAt": "2026-12-04T06:48:31+03:00",
   "events": [
     {
       "id": "xylem-global-student-innovation-challenge-2026",
@@ -51,7 +51,7 @@
       "url": "https://ectf.mitre.org/",
       "deadline": "2027-01-31",
       "eventDate": "20 Ocak – 14 Nisan 2027 (ödül töreni 23 Nisan)",
-      "summary": "Üniversite takımlarının gömülü sistem tasarlayıp birbirlerinin sistemlerine saldırdığı dönem boyu süren CTF; uluslararası öğrencilere açık, öğretim elemanı danışmanlığıyla ders/proje olarak yürütülebilir. Erken kayıt avantajları 4 Kasım ve 2 Aralık'ta.",
+      "summary": "Üniversite takımlarının gömülü sistem tasarlayıp birbirlerinin sistemlerine saldırdığı dönem boyu süren CTF; uluslararası öğrencilere açık, öğretim elemanı danışmanlığıyla ders/proje olarak yürütülebilir. 13 Ocak'a kadar kaydolan takımlar 20 Ocak'taki başlangıca hazır oluyor; son kayıt günü 31 Ocak.",
       "firstSeen": "2026-10-12"
     },
     {
@@ -824,6 +824,41 @@
       "eventDate": "13-14 Mart 2027 (TSİ 13 Mart 20.00 – 14 Mart 19.00)",
       "summary": "New Jersey Institute of Technology öğrenci kulüplerinin düzenlediği, CTFtime'da 47,14 ağırlık puanlı, yeni başlayanlara uygun jeopardy CTF; kriptografi, adli bilişim, tersine mühendislik, OSINT ve web kategorileri var. Öğrenciler, yeni başlayanlar ve profesyoneller çevrim içi ve ücretsiz katılabiliyor; ilk CTF deneyimi için iyi bir seçenek.",
       "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "wfeo-hackathon-sustainable-transport-2027",
+      "name": "WFEO Hackathon 2027: Sürdürülebilir Ulaşım Mühendisliği",
+      "type": "Hackathon",
+      "audience": [
+        "Öğrenci",
+        "Mezun"
+      ],
+      "organizer": "World Federation of Engineering Organizations (WFEO) / Dünya Mühendislik Günü",
+      "location": "Çevrim içi",
+      "online": true,
+      "prize": "Toplam 7.000 € (4.000 / 2.000 / 1.000 €)",
+      "url": "https://worldengineeringday.net/hackathon/",
+      "deadline": "2026-12-13",
+      "eventDate": "Görevler 20 Kasım 2026'da yayımlandı; son teslim 12 Aralık 2026 23.59 UTC (TSİ 13 Aralık 02.59); kazananlar 4 Mart 2027'de Roma'da açıklanacak",
+      "summary": "Dünya Mühendislik Günü kapsamında düzenlenen, sürdürülebilir ulaşım temalı ücretsiz hackathon; teslimler çevrim içi yapılıyor. Mühendislik öğrencileri ve 30 yaş altı genç mühendisler 3-5 kişilik takımlarla (takımsız kayıt da mümkün) katılabiliyor; kayıtlar hâlâ açık ama teslime az kaldığı için hızlı davranmak gerekiyor.",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "id": "arbiter-hacks-v1-2026",
+      "name": "Arbiter Hacks V1",
+      "type": "Hackathon",
+      "audience": [
+        "Öğrenci"
+      ],
+      "organizer": "Arbiter (Devpost)",
+      "location": "Çevrim içi",
+      "online": true,
+      "prize": "Toplam 7.800 $ nakit + yazılım kredileri",
+      "url": "https://arbiter-hacks-v1.devpost.com/",
+      "deadline": "2026-12-21",
+      "eventDate": "Son teslim 20 Aralık 2026 21.00 PST (TSİ 21 Aralık 08.00)",
+      "summary": "Yalnızca öğrencilere açık, ücretsiz çevrim içi Devpost hackathonu; her türlü projenin kabul edildiği genel kategori ile atığı azaltma, ayrıştırma ve geri dönüşüme odaklanan \"Rethinking Waste\" tema kategorisi var. Konu serbestliği sayesinde derste geliştirilen veri, yapay zekâ veya yazılım projeleriyle katılmak isteyen öğrenciler için uygun.",
+      "firstSeen": "2026-12-04"
     }
   ]
 }
