@@ -1,23 +1,6 @@
 {
-  "updatedAt": "2026-12-04T06:48:31+03:00",
+  "updatedAt": "2026-12-05T06:41:45+03:00",
   "events": [
-    {
-      "id": "xylem-global-student-innovation-challenge-2026",
-      "name": "Xylem Global Student Innovation Challenge 2026",
-      "type": "Hackathon",
-      "audience": [
-        "Öğrenci"
-      ],
-      "organizer": "Xylem / BeMyApp",
-      "location": "Çevrim içi",
-      "online": true,
-      "prize": "Toplam 20.000 $",
-      "url": "https://xyleminnovationchallenge.bemyapp.com/",
-      "deadline": "2026-11-20",
-      "eventDate": "28 Eylül - 20 Kasım 2026 (sekiz haftalık sanal hackathon; son teslim 20 Kasım 24.00 TSİ)",
-      "summary": "Su güvenliği sorunlarına teknoloji ve veriyle çözüm arayan, 13-25 yaş arası öğrencilere (üniversite kategorisi var) açık sanal bir yarışma; en fazla 5 kişilik takımlarla mentor desteğiyle çalışılıyor.",
-      "firstSeen": "2026-10-12"
-    },
     {
       "id": "game-off-2026",
       "name": "GitHub Game Off 2026",
@@ -859,6 +842,23 @@
       "eventDate": "Son teslim 20 Aralık 2026 21.00 PST (TSİ 21 Aralık 08.00)",
       "summary": "Yalnızca öğrencilere açık, ücretsiz çevrim içi Devpost hackathonu; her türlü projenin kabul edildiği genel kategori ile atığı azaltma, ayrıştırma ve geri dönüşüme odaklanan \"Rethinking Waste\" tema kategorisi var. Konu serbestliği sayesinde derste geliştirilen veri, yapay zekâ veya yazılım projeleriyle katılmak isteyen öğrenciler için uygun.",
       "firstSeen": "2026-12-04"
+    },
+    {
+      "id": "genhacks-2026",
+      "name": "GenHacks",
+      "type": "Hackathon",
+      "audience": [
+        "Öğrenci"
+      ],
+      "organizer": "Shail & Sharaf (Devpost üzerinden)",
+      "location": "Çevrim içi",
+      "online": true,
+      "prize": "1.050+ CAD nakit (1.'ye 500 CAD) ve yazılım kredileri, lisanslar, burslar",
+      "url": "https://genhacks-open.devpost.com/",
+      "deadline": "2026-12-27",
+      "eventDate": "1 Kasım – 26 Aralık 2026 (son teslim 26 Aralık 17.00 EST = TSİ 27 Aralık 01.00)",
+      "summary": "Yalnızca öğrencilere açık, ücretsiz ve tamamen çevrim içi bir hackathon; 13 yaş ve üzeri tüm ülkelerden öğrenciler katılabiliyor. Binden fazla kayıtlı katılımcısı ve uzun teslim süresiyle ilk hackathon deneyimi arayan ekipler için uygun.",
+      "firstSeen": "2026-12-05"
     }
   ]
 }
