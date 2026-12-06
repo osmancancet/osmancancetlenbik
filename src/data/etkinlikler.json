@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T06:41:45+03:00",
+  "updatedAt": "2026-12-06T06:43:11+03:00",
   "events": [
     {
       "id": "game-off-2026",
@@ -71,43 +71,6 @@
       "deadline": "2027-02-21",
       "eventDate": "14-21 Şubat 2027 (teslim 21 Şubat 14.00 TSİ)",
       "summary": "Dünyanın en popüler çevrim içi game jam'lerinden biri; bir haftalık formatıyla öğrenci oyun geliştirme kulüpleri için uygun.",
-      "firstSeen": "2026-10-12"
-    },
-    {
-      "id": "crate-ctf-2026",
-      "name": "Crate-CTF 2026",
-      "type": "CTF",
-      "audience": [
-        "Öğrenci",
-        "Mezun",
-        "Akademisyen"
-      ],
-      "organizer": "İsveç Savunma Araştırma Ajansı (FOI)",
-      "location": "Çevrim içi",
-      "online": true,
-      "prize": "",
-      "url": "https://foi.se/cratectf",
-      "deadline": "2026-11-21",
-      "eventDate": "21 Kasım 2026 (TSİ 16.00-24.00)",
-      "summary": "İsveç savunma araştırma kurumunun düzenlediği sekiz saatlik çevrim içi CTF; uluslararası takımlara açık, iletişim İngilizce yürüyebiliyor.",
-      "firstSeen": "2026-10-12"
-    },
-    {
-      "id": "glacierctf-2026",
-      "name": "GlacierCTF 2026",
-      "type": "CTF",
-      "audience": [
-        "Öğrenci",
-        "Mezun"
-      ],
-      "organizer": "LosFuzzys",
-      "location": "Çevrim içi",
-      "online": true,
-      "prize": "",
-      "url": "https://glacierctf.com/",
-      "deadline": "2026-11-21",
-      "eventDate": "20-21 Kasım 2026 (TSİ 20 Kasım 21.00 – 21 Kasım 21.00)",
-      "summary": "24 saatlik çevrim içi Jeopardy CTF; orta-ileri seviye öğrenci takımları için erişilebilir ve iyi derecelendirilmiş bir yarışma.",
       "firstSeen": "2026-10-12"
     },
     {
