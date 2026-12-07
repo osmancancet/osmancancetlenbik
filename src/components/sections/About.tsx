@@ -50,10 +50,10 @@ export function About({
             className="absolute -inset-6 rounded-full opacity-60 blur-3xl pointer-events-none"
             style={{
               background:
-                "radial-gradient(circle, rgba(0,255,65,0.20) 0%, transparent 70%)",
+                "radial-gradient(circle, rgba(var(--accent-rgb),0.20) 0%, transparent 70%)",
             }}
           />
-          <div className="relative aspect-square overflow-hidden rounded-full bg-black border-2 border-[var(--accent)]/60 shadow-[0_0_60px_-15px_rgba(0,255,65,0.5)]">
+          <div className="relative aspect-square overflow-hidden rounded-full bg-[var(--bg)] border-2 border-[var(--accent)]/60 shadow-[0_0_60px_-15px_rgba(var(--accent-rgb),0.5)]">
             <Image
               src="/profile.webp"
               alt={profile.name}
@@ -70,7 +70,7 @@ export function About({
               className="absolute inset-0 pointer-events-none"
               style={{
                 background:
-                  "radial-gradient(circle at center, transparent 35%, rgba(0,0,0,0.55) 78%, #000 100%)",
+                  "radial-gradient(circle at center, transparent 35%, rgba(var(--scrim-rgb),0.55) 78%, var(--bg) 100%)",
               }}
             />
           </div>

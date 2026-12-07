@@ -12,13 +12,6 @@ function getThemeColor() {
     : "rgba(0, 255, 65, ALPHA)";
 }
 
-function getBgColor() {
-  if (typeof document === "undefined") return "rgba(0, 0, 0, 0.06)";
-  return document.documentElement.getAttribute("data-theme") === "light"
-    ? "rgba(255, 255, 255, 0.10)"
-    : "rgba(0, 0, 0, 0.06)";
-}
-
 export function MatrixRain({ opacity = 1 }: { opacity?: number }) {
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const [, setVersion] = useState(0);
@@ -54,9 +47,13 @@ export function MatrixRain({ opacity = 1 }: { opacity?: number }) {
         return;
       }
 
-      // Stronger fade clears prior frames so chars don't pile up
+      // Önceki kareleri saydamlığa doğru söndür (siyah boyamak yerine):
+      // böylece alttaki sayfa zemini görünür — koyu temada siyah, açık
+      // temada beyaz kalır, açık temada gri tül oluşmaz.
+      ctx.globalCompositeOperation = "destination-out";
       ctx.fillStyle = "rgba(0, 0, 0, 0.18)";
       ctx.fillRect(0, 0, canvas.width, canvas.height);
+      ctx.globalCompositeOperation = "source-over";
 
       const col = getThemeColor();
 
@@ -65,7 +62,10 @@ export function MatrixRain({ opacity = 1 }: { opacity?: number }) {
         const y = columns[i] * fontSize;
 
         // Bright head — soft white-green tip
-        ctx.fillStyle = "rgba(180, 255, 200, 0.55)";
+        ctx.fillStyle =
+          document.documentElement.getAttribute("data-theme") === "light"
+            ? col.replace("ALPHA", "0.5")
+            : "rgba(180, 255, 200, 0.55)";
         ctx.font = `bold ${fontSize}px monospace`;
         ctx.fillText(ch, i * fontSize, y);
 

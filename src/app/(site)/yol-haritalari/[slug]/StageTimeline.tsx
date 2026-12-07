@@ -60,7 +60,7 @@ export function StageTimeline({ slug, stages }: { slug: string; stages: Stage[] 
               <span
                 className={`absolute -start-4 top-0 grid place-items-center w-8 h-8 rounded-full border text-xs font-mono ${
                   complete
-                    ? "bg-[var(--accent)] border-[var(--accent)] text-black"
+                    ? "bg-[var(--accent)] border-[var(--accent)] text-[var(--bg)]"
                     : "bg-[var(--bg)] border-[var(--border-strong)] text-[var(--accent)]"
                 }`}
               >

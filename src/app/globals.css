@@ -12,6 +12,32 @@
   --accent-soft: rgba(0, 255, 65, 0.10);
   --border: rgba(0, 255, 65, 0.12);
   --border-strong: rgba(0, 255, 65, 0.28);
+  /* rgba(var(--…-rgb), α) ile kullanılan ham kanallar: parıltılar, perdeler */
+  --accent-rgb: 0, 255, 65;
+  --scrim-rgb: 0, 0, 0;
+  --shadow-color: #000;
+  color-scheme: dark;
+}
+
+/* Açık tema. Neon yeşil beyaz zeminde okunmuyor (kontrast ~1.4:1); vurgu
+   rengi koyu orman yeşiline iner (beyazda ~5.6:1, WCAG AA). Metin tonları
+   da beyaz zeminde AA'yı geçecek şekilde seçildi. */
+[data-theme="light"] {
+  --bg: #ffffff;
+  --bg-soft: #f5f7f6;
+  --bg-card: #f8faf9;
+  --fg: #0c1a12;
+  --fg-muted: #44574b;
+  --fg-subtle: #5f7267;
+  --accent: #067a3c;
+  --accent-bright: #05964a;
+  --accent-soft: rgba(6, 122, 60, 0.08);
+  --border: rgba(12, 26, 18, 0.10);
+  --border-strong: rgba(12, 26, 18, 0.20);
+  --accent-rgb: 6, 122, 60;
+  --scrim-rgb: 255, 255, 255;
+  --shadow-color: rgba(12, 26, 18, 0.35);
+  color-scheme: light;
 }
 
 @theme inline {
@@ -212,7 +238,7 @@ textarea:focus-visible,
   padding: 0 1rem;
 }
 .prose-content pre[data-language] code [data-line].highlighted {
-  background: rgba(96, 165, 250, 0.08);
+  background: var(--accent-soft);
   border-left: 2px solid var(--accent);
 }
 .prose-content figure[data-rehype-pretty-code-figure] {
@@ -426,4 +452,50 @@ body.arac-gomulu [data-arac-geri] {
 
 body.arac-gomulu section {
   padding-top: 1.5rem;
+}
+
+/* ─── Kod vurgusu: iki temalı shiki çıktısı ────────────────────────
+   Jetonlar renklerini --shiki-dark / --shiki-light değişkenlerinde taşır. */
+.prose-content [data-rehype-pretty-code-figure] code span {
+  color: var(--shiki-dark);
+}
+[data-theme="light"] .prose-content [data-rehype-pretty-code-figure] code span {
+  color: var(--shiki-light);
+}
+
+/* ─── Yılbaşı teması: kardan adam ──────────────────────────────── */
+.snowman-sway {
+  transform-origin: 20px 47px;
+  transform-box: view-box;
+  animation: snowman-sway 4.5s ease-in-out infinite;
+}
+@keyframes snowman-sway {
+  0%, 100% { transform: rotate(-2.5deg); }
+  50% { transform: rotate(2.5deg); }
+}
+.snowman-arm {
+  transform-origin: 29px 30px;
+  transform-box: view-box;
+}
+.snowman-arm--throw {
+  animation: snowman-throw 0.42s cubic-bezier(0.3, 0, 0.2, 1);
+}
+.snowman-arm--throw .snowman-ball {
+  animation: snowman-reload 0.42s steps(1, end);
+}
+@keyframes snowman-throw {
+  0% { transform: rotate(0deg); }
+  35% { transform: rotate(-38deg); }
+  60% { transform: rotate(28deg); }
+  100% { transform: rotate(0deg); }
+}
+/* Top elden çıkar, kol geri dönünce yenisi "yapılmış" olur. */
+@keyframes snowman-reload {
+  0%, 34% { opacity: 1; }
+  35%, 99% { opacity: 0; }
+  100% { opacity: 1; }
+}
+.snowman:hover .snowman-sway { animation-duration: 1.6s; }
+@media (prefers-reduced-motion: reduce) {
+  .snowman-sway, .snowman-arm--throw, .snowman-arm--throw .snowman-ball { animation: none; }
 }

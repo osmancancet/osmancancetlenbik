@@ -135,7 +135,7 @@ export default async function WeekDetailPage({
             <div className="flex flex-wrap items-center gap-3 mb-12">
               <Link
                 href={`/dersler/${course.slug}/hafta/${current.weekNumber}/sunum`}
-                className="inline-flex items-center gap-2 px-5 py-3 bg-[var(--accent)] text-[var(--bg)] font-medium rounded-md hover:bg-white transition-colors"
+                className="inline-flex items-center gap-2 px-5 py-3 bg-[var(--accent)] text-[var(--bg)] font-medium rounded-md hover:bg-[var(--accent-bright)] transition-colors"
               >
                 <Presentation className="w-4 h-4" />
                 Sunumu Başlat

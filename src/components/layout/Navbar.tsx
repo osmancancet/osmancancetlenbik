@@ -7,6 +7,8 @@ import { useEffect, useRef, useState } from "react";
 import { Menu, X, Search, ChevronDown } from "lucide-react";
 import { localeFromPath, homePath, type Locale } from "@/lib/i18n";
 import { LanguageToggle } from "@/components/layout/LanguageToggle";
+import { ThemeToggle } from "@/components/ThemeToggle";
+import { Snowman } from "@/components/winter/Snowman";
 
 type NavLink = { href: string; label: string };
 
@@ -80,7 +82,7 @@ function dispatchOpenSearch() {
   }
 }
 
-export function Navbar() {
+export function Navbar({ winter = false }: { winter?: boolean }) {
   const pathname = usePathname();
   // Canlı ders odası (/canli/KOD) kendi başlık çubuğunu taşıyan tam ekran
   // bir görünüm — site menüsü sorunun üstüne binmesin. Katılım sayfası
@@ -158,13 +160,16 @@ export function Navbar() {
         }`}
       >
         <div className="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between gap-4">
-          <Link
-            href={home}
-            className="font-mono text-sm tracking-tight text-[var(--fg)] hover:text-[var(--accent)] transition-colors shrink-0"
-          >
-            osmancancetlenbik
-            <span className="text-[var(--accent)]">.</span>
-          </Link>
+          <div className="flex items-center gap-2 shrink-0">
+            {winter && <Snowman locale={locale} />}
+            <Link
+              href={home}
+              className="font-mono text-sm tracking-tight text-[var(--fg)] hover:text-[var(--accent)] transition-colors"
+            >
+              osmancancetlenbik
+              <span className="text-[var(--accent)]">.</span>
+            </Link>
+          </div>
 
           <nav className="hidden lg:flex items-center gap-0.5">
             {primary[locale].map((l) => {
@@ -230,7 +235,7 @@ export function Navbar() {
                     exit={{ opacity: 0, y: -6 }}
                     transition={{ duration: 0.15 }}
                     role="menu"
-                    className="absolute end-0 mt-3 min-w-[12.5rem] rounded-md border border-[var(--border-strong)] bg-[var(--bg)]/95 backdrop-blur-md py-1 shadow-[0_16px_40px_-24px_#000]"
+                    className="absolute end-0 mt-3 min-w-[12.5rem] rounded-md border border-[var(--border-strong)] bg-[var(--bg)]/95 backdrop-blur-md py-1 shadow-[0_16px_40px_-24px_var(--shadow-color)]"
                   >
                     {secondary[locale].map((l) => {
                       const active = pathname === l.href;
@@ -279,6 +284,7 @@ export function Navbar() {
                 ⌘K
               </kbd>
             </button>
+            <ThemeToggle locale={locale} />
             <LanguageToggle />
             <button
               onClick={() => setOpen((v) => !v)}

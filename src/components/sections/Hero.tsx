@@ -92,7 +92,7 @@ export function Hero({ locale = "tr" }: { locale?: Locale }) {
         className="absolute inset-0 pointer-events-none"
         style={{
           background:
-            "linear-gradient(90deg, rgba(0,0,0,0.7) 0%, rgba(0,0,0,0.4) 45%, rgba(0,0,0,0.1) 70%, transparent 100%)",
+            "linear-gradient(90deg, rgba(var(--scrim-rgb),0.7) 0%, rgba(var(--scrim-rgb),0.4) 45%, rgba(var(--scrim-rgb),0.1) 70%, transparent 100%)",
         }}
       />
 
@@ -221,13 +221,13 @@ export function Hero({ locale = "tr" }: { locale?: Locale }) {
               className="absolute -inset-2 rounded-full blur-2xl"
               style={{
                 background:
-                  "radial-gradient(circle, rgba(0,255,65,0.50), transparent 60%)",
+                  "radial-gradient(circle, rgba(var(--accent-rgb),0.50), transparent 60%)",
               }}
             />
 
             {/* Round photo: clean, slight desat, vignette only */}
-            <div className="relative w-full h-full rounded-full overflow-hidden border-2 border-[var(--accent)]/70 shadow-[0_0_80px_-10px_rgba(0,255,65,0.5)]">
-              <div className="absolute inset-0 bg-black" aria-hidden />
+            <div className="relative w-full h-full rounded-full overflow-hidden border-2 border-[var(--accent)]/70 shadow-[0_0_80px_-10px_rgba(var(--accent-rgb),0.5)]">
+              <div className="absolute inset-0 bg-[var(--bg)]" aria-hidden />
               <Image
                 src="/profile.webp"
                 alt={profile.name}
@@ -245,7 +245,7 @@ export function Hero({ locale = "tr" }: { locale?: Locale }) {
                 className="absolute inset-0 pointer-events-none"
                 style={{
                   background:
-                    "radial-gradient(circle at center, transparent 35%, rgba(0,0,0,0.55) 78%, #000 100%)",
+                    "radial-gradient(circle at center, transparent 35%, rgba(var(--scrim-rgb),0.55) 78%, var(--bg) 100%)",
                 }}
               />
               {/* Animated horizontal scanner */}
@@ -261,8 +261,8 @@ export function Hero({ locale = "tr" }: { locale?: Locale }) {
                 className="absolute inset-x-0 h-px"
                 style={{
                   background:
-                    "linear-gradient(90deg, transparent, rgba(0,255,65,1), transparent)",
-                  boxShadow: "0 0 14px rgba(0,255,65,0.9)",
+                    "linear-gradient(90deg, transparent, rgba(var(--accent-rgb),1), transparent)",
+                  boxShadow: "0 0 14px rgba(var(--accent-rgb),0.9)",
                 }}
               />
             </div>

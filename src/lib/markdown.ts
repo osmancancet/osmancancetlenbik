@@ -21,7 +21,9 @@ const processor = unified()
     properties: { className: ["heading-anchor"] },
   })
   .use(rehypePrettyCode, {
-    theme: "github-dark-dimmed",
+    // İki tema: her jeton --shiki-dark / --shiki-light taşır, hangisinin
+    // görüneceğini globals.css sayfa temasına göre seçer.
+    theme: { dark: "github-dark-dimmed", light: "github-light" },
     keepBackground: false,
     defaultLang: "plaintext",
   })

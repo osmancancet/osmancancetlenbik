@@ -83,7 +83,7 @@ export default async function KonferanslarimPage() {
                     {(c.slides || c.presentationSlug) && (
                       <Link
                         href={`/konferanslarim/${c.id}/sunum`}
-                        className="inline-flex items-center gap-1.5 text-xs px-3 py-1.5 rounded-md bg-[var(--accent)] text-[var(--bg)] font-medium hover:bg-white transition-colors"
+                        className="inline-flex items-center gap-1.5 text-xs px-3 py-1.5 rounded-md bg-[var(--accent)] text-[var(--bg)] font-medium hover:bg-[var(--accent-bright)] transition-colors"
                       >
                         <Presentation className="w-3 h-3" />
                         Sunumu İzle

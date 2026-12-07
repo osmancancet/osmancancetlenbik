@@ -7,6 +7,7 @@ import { Footer } from "@/components/layout/Footer";
 import { ThemeProvider } from "@/components/ThemeProvider";
 import { personJsonLd, webSiteJsonLd, jsonLdScript } from "@/lib/seo/jsonLd";
 import { htmlLang, localeDir, type Locale } from "@/lib/i18n";
+import { isWinterSeason } from "@/lib/winter";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -18,7 +19,9 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
-const themeInitScript = `document.documentElement.setAttribute('data-theme','dark');`;
+// Boyamadan önce çalışır: kayıtlı tema seçimi varsa onu, yoksa koyu temayı
+// uygular — açık temayı seçen ziyaretçi sayfa açılırken koyu bir an görmez.
+const themeInitScript = `(function(){var t='dark';try{var s=localStorage.getItem('theme');if(s==='light'||s==='dark')t=s}catch(e){}document.documentElement.setAttribute('data-theme',t)})();`;
 
 /**
  * Tüm dil bölümlerinin ortak `<html>` kabuğu.
@@ -65,7 +68,7 @@ export function RootShell({
       </head>
       <body className="min-h-full flex flex-col">
         <ThemeProvider>
-          <Navbar />
+          <Navbar winter={isWinterSeason()} />
           <main className="flex-1">{children}</main>
           <Footer />
         </ThemeProvider>

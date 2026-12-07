@@ -100,7 +100,7 @@ export default function EtkinliklerPage() {
         </div>
         <Link
           href="/basvuru"
-          className="inline-flex items-center gap-1.5 text-sm px-4 py-2 rounded-md bg-[var(--accent)] text-[var(--bg)] font-medium hover:bg-white transition-colors self-start md:self-auto"
+          className="inline-flex items-center gap-1.5 text-sm px-4 py-2 rounded-md bg-[var(--accent)] text-[var(--bg)] font-medium hover:bg-[var(--accent-bright)] transition-colors self-start md:self-auto"
         >
           Takıma başvur
           <ArrowRight className="w-4 h-4" />
