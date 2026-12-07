@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T06:43:11+03:00",
+  "updatedAt": "2026-12-07T06:47:33+03:00",
   "events": [
     {
       "id": "game-off-2026",
@@ -822,6 +822,23 @@
       "eventDate": "1 Kasım – 26 Aralık 2026 (son teslim 26 Aralık 17.00 EST = TSİ 27 Aralık 01.00)",
       "summary": "Yalnızca öğrencilere açık, ücretsiz ve tamamen çevrim içi bir hackathon; 13 yaş ve üzeri tüm ülkelerden öğrenciler katılabiliyor. Binden fazla kayıtlı katılımcısı ve uzun teslim süresiyle ilk hackathon deneyimi arayan ekipler için uygun.",
       "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "forgehacks-december-2026",
+      "name": "ForgeHacks December 2026",
+      "type": "Hackathon",
+      "audience": [
+        "Öğrenci"
+      ],
+      "organizer": "ForgeHacks (Hack Club mali sponsorluğunda, Devpost üzerinden)",
+      "location": "Çevrim içi",
+      "online": true,
+      "prize": "Kategori ödülleri, sertifika ve sponsor avantajları (nakit tutarı sayfada net değil)",
+      "url": "https://forgehacks-december-2026.devpost.com/",
+      "deadline": "2026-12-27",
+      "eventDate": "19-27 Aralık 2026 (açılış 19 Aralık; geliştirme 20 Aralık 12.00 ET'de başlıyor, son teslim 27 Aralık 12.00 ET = TSİ 20.00)",
+      "summary": "Gerçek sorunları çözen yapay zekâ projeleri geliştirilen, ücretsiz ve tamamen çevrim içi küresel öğrenci hackathonu; 13 yaş üstü lise, lisans ve lisansüstü öğrencileri katılabiliyor. YZ + Eğitim, Toplumsal Fayda, YZ + Siber Güvenlik ve Açık İnovasyon kategorileriyle bir haftalık süresi yeni başlayan ekipler için uygun.",
+      "firstSeen": "2026-12-07"
     }
   ]
 }
