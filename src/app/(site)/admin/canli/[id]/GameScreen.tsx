@@ -2,10 +2,20 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import Image from "next/image";
-import { Check, Pause, Play, SkipForward, Trophy, Users, X } from "lucide-react";
+import {
+  Check,
+  Pause,
+  Play,
+  RotateCcw,
+  SkipForward,
+  Trophy,
+  Users,
+  X,
+} from "lucide-react";
 import { useQrDataUrl } from "@/components/useQrDataUrl";
 import { optionColor } from "@/lib/liveColors";
-import type { Activity, Data } from "./LiveConsoleClient";
+import type { Act, Activity, Data } from "./LiveConsoleClient";
+import { RestartDialog } from "./RestartDialog";
 
 /**
  * Yarışma oyunu — tek akış (Kahoot mantığı):
@@ -43,7 +53,7 @@ export function GameScreen({
   onClose,
 }: {
   data: Data;
-  act: (action: string, activityId?: string) => Promise<void>;
+  act: Act;
   onClose: () => void;
 }) {
   const qs = useMemo(
@@ -57,6 +67,10 @@ export function GameScreen({
   /** Son başarısız işlem: aynı adımı her 200 ms'de bir yeniden denememek için. */
   const failedAt = useRef(0);
   const [netError, setNetError] = useState<string | null>(null);
+  const [restarting, setRestarting] = useState(false);
+  /** Yeniden başlatmadan hemen sonra yoklama sonuçları henüz eski (hepsi
+   *  "REVEALED") olabilir; lobiden ilk soruya geçişte onlara bakılmasın. */
+  const fromStart = useRef(false);
 
   useEffect(() => {
     const t = setInterval(() => setNow(Date.now()), 200);
@@ -70,7 +84,10 @@ export function GameScreen({
     try {
       switch (stage.k) {
         case "lobby": {
-          const idx = qs.findIndex((a) => a.state !== "REVEALED");
+          const idx = fromStart.current
+            ? 0
+            : qs.findIndex((a) => a.state !== "REVEALED");
+          fromStart.current = false;
           if (idx < 0) {
             setStage({ k: "podium" });
             break;
@@ -145,12 +162,12 @@ export function GameScreen({
 
   // Süre dolunca — ya da soruda herkes yanıtlayınca — kendiliğinden ilerle.
   useEffect(() => {
-    if (pausedLeft != null || !("endsAt" in stage)) return;
+    if (restarting || pausedLeft != null || !("endsAt" in stage)) return;
     if (failedAt.current && now - failedAt.current < RETRY_MS) return;
     const allIn =
       stage.k === "question" && activePlayers > 0 && answered >= activePlayers;
     if (now >= stage.endsAt || allIn) advance();
-  }, [now, stage, pausedLeft, activePlayers, answered, advance]);
+  }, [now, stage, pausedLeft, activePlayers, answered, advance, restarting]);
 
   const togglePause = useCallback(() => {
     if (!("endsAt" in stage)) return;
@@ -163,6 +180,7 @@ export function GameScreen({
   }, [stage, pausedLeft]);
 
   useEffect(() => {
+    if (restarting) return;
     const onKey = (e: KeyboardEvent) => {
       if (e.key === "Escape") onClose();
       else if (e.key === " " || e.key === "Enter" || e.key === "ArrowRight") {
@@ -172,7 +190,25 @@ export function GameScreen({
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [advance, togglePause, onClose]);
+  }, [advance, togglePause, onClose, restarting]);
+
+  /** Pencere açıkken süre akmasın: vazgeçilirse oyun duraklatılmış bekler. */
+  const openRestart = useCallback(() => {
+    if ("endsAt" in stage && pausedLeft == null) togglePause();
+    setRestarting(true);
+  }, [stage, pausedLeft, togglePause]);
+
+  const restart = useCallback(
+    async (keepPlayers: boolean) => {
+      await act("restart", undefined, { keepPlayers });
+      fromStart.current = true;
+      failedAt.current = 0;
+      setNetError(null);
+      setPausedLeft(null);
+      setStage({ k: "lobby" });
+    },
+    [act]
+  );
 
   const left = "endsAt" in stage ? (pausedLeft ?? stage.endsAt - now) : 0;
   const s = data.session;
@@ -198,6 +234,12 @@ export function GameScreen({
             <TopBtn onClick={advance} title="İleri (Boşluk)">
               <SkipForward className="w-4 h-4" />
               <span>{stage.k === "question" ? "Soruyu bitir" : "İleri"}</span>
+            </TopBtn>
+          )}
+          {stage.k !== "lobby" && (
+            <TopBtn onClick={openRestart} title="Oyunu baştan başlat">
+              <RotateCcw className="w-4 h-4" />
+              <span className="hidden md:inline">Yeniden başlat</span>
             </TopBtn>
           )}
           <TopBtn onClick={onClose} title="Kapat (Esc)">
@@ -263,8 +305,18 @@ export function GameScreen({
           />
         )}
         {stage.k === "scoreboard" && <Scoreboard data={data} />}
-        {stage.k === "podium" && <Podium data={data} />}
+        {stage.k === "podium" && (
+          <Podium data={data} onRestart={openRestart} />
+        )}
       </div>
+
+      {restarting && (
+        <RestartDialog
+          players={players}
+          onConfirm={restart}
+          onClose={() => setRestarting(false)}
+        />
+      )}
     </div>
   );
 }
@@ -527,7 +579,7 @@ function Scoreboard({ data }: { data: Data }) {
   );
 }
 
-function Podium({ data }: { data: Data }) {
+function Podium({ data, onRestart }: { data: Data; onRestart: () => void }) {
   const [first, second, third] = data.participants;
   const rest = data.participants.slice(3, 10);
   const col = (p: Data["participants"][number] | undefined, place: number, h: string) => (
@@ -552,10 +604,19 @@ function Podium({ data }: { data: Data }) {
   );
   return (
     <div className="h-full flex flex-col items-center justify-end pb-0">
-      <h2 className="text-5xl font-bold mb-auto mt-10 inline-flex items-center gap-4">
-        <Trophy className="w-10 h-10 text-[var(--accent)]" />
-        Podyum
-      </h2>
+      <div className="mb-auto mt-10 flex flex-col items-center gap-5">
+        <h2 className="text-5xl font-bold inline-flex items-center gap-4">
+          <Trophy className="w-10 h-10 text-[var(--accent)]" />
+          Podyum
+        </h2>
+        <button
+          onClick={onRestart}
+          className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg border border-white/20 text-white/80 hover:text-white hover:border-white/50"
+        >
+          <RotateCcw className="w-4 h-4" />
+          Yeniden oyna
+        </button>
+      </div>
       {rest.length > 0 && (
         <p className="text-white/50 text-lg mb-6">
           {rest.map((p, i) => `${i + 4}. ${p.nickname} (${p.score})`).join(" · ")}

@@ -317,10 +317,16 @@ export function LiveStudentClient({ code }: { code: string }) {
               sending={sending}
               onAnswer={(optionId) => answer({ optionId })}
             />
-          ) : !a || a.state === "IDLE" ? (
+          ) : !a ? (
             <Waiting
               title="Ekranı izleyin"
               body="Soru geldiğinde burada belirecek."
+              pulse
+            />
+          ) : a.state === "IDLE" ? (
+            <Waiting
+              title={a.prompt}
+              body="Yanıtlar birazdan açılacak."
               pulse
             />
           ) : (
@@ -372,7 +378,7 @@ function Waiting({
       >
         <Clock className="w-6 h-6 text-[var(--accent)]" />
       </div>
-      <h2 className="text-xl font-semibold text-[var(--fg)] mb-2">{title}</h2>
+      <h2 className="text-xl font-semibold text-[var(--fg)] mb-2 break-words">{title}</h2>
       <p className="text-[var(--fg-muted)]">{body}</p>
     </div>
   );
@@ -556,15 +562,21 @@ function QuizPlayer({
   sending: boolean;
   onAnswer: (optionId: string) => void;
 }) {
+  const myIdx = myAnswer?.optionId
+    ? activity.options.findIndex((o) => o.id === myAnswer.optionId)
+    : -1;
+
   if (activity.state === "IDLE") {
     return (
-      <div className="text-center py-16">
-        <p className="text-sm uppercase tracking-[0.25em] text-[var(--fg-subtle)] mb-4">
+      <div className="text-center py-10">
+        <p className="text-sm uppercase tracking-[0.25em] text-[var(--fg-subtle)] mb-5">
           Soru {activity.index} / {total}
         </p>
-        <h2 className="text-3xl font-bold text-[var(--fg)] mb-6">Hazır ol!</h2>
-        <LoaderCircle className="w-8 h-8 animate-spin text-[var(--accent)] mx-auto" />
-        <p className="mt-6 text-[var(--fg-muted)]">Soruyu tahtadan oku.</p>
+        <h2 className="text-2xl font-semibold text-[var(--fg)] leading-snug mb-8 break-words">
+          {activity.prompt}
+        </h2>
+        <LoaderCircle className="w-7 h-7 animate-spin text-[var(--accent)] mx-auto" />
+        <p className="mt-4 text-[var(--fg-muted)]">Hazır ol — şıklar birazdan gelecek.</p>
       </div>
     );
   }
@@ -572,21 +584,21 @@ function QuizPlayer({
   if (activity.state === "OPEN" || activity.state === "LOCKED") {
     if (myAnswer || activity.state === "LOCKED") {
       return (
-        <div className="text-center py-16">
-          <LoaderCircle className="w-8 h-8 animate-spin text-[var(--accent)] mx-auto mb-6" />
+        <div className="text-center py-10">
+          <QuizPrompt activity={activity} total={total} />
+          <LoaderCircle className="w-8 h-8 animate-spin text-[var(--accent)] mx-auto mt-10 mb-5" />
           <h2 className="text-2xl font-bold text-[var(--fg)] mb-2">
             {myAnswer ? "Yanıtın alındı" : "Süre doldu"}
           </h2>
-          <p className="text-[var(--fg-muted)]">Diğerleri bekleniyor…</p>
+          {myIdx >= 0 && <ChosenOption index={myIdx} label={activity.options[myIdx].label} />}
+          <p className="mt-3 text-[var(--fg-muted)]">Diğerleri bekleniyor…</p>
         </div>
       );
     }
     return (
       <div>
-        <p className="text-xs text-center text-[var(--fg-subtle)] mb-3">
-          Soru {activity.index} / {total}
-        </p>
-        <div className="grid grid-cols-2 gap-3">
+        <QuizPrompt activity={activity} total={total} />
+        <div className="mt-4 grid grid-cols-2 gap-3">
           {activity.options.map((o, i) => {
             const c = optionColor(i);
             return (
@@ -595,7 +607,7 @@ function QuizPlayer({
                 type="button"
                 disabled={sending}
                 onClick={() => onAnswer(o.id)}
-                className="min-h-[38vh] rounded-xl p-4 flex flex-col items-center justify-center gap-3 text-white active:scale-[0.97] transition-transform disabled:opacity-60"
+                className="min-h-[26vh] rounded-xl p-4 flex flex-col items-center justify-center gap-3 text-white active:scale-[0.97] transition-transform disabled:opacity-60"
                 style={{ background: c.bg }}
               >
                 <span className="text-4xl font-black">{c.letter}</span>
@@ -613,6 +625,7 @@ function QuizPlayer({
   // REVEALED
   const correct = myAnswer?.correct === true;
   const title = !myAnswer ? "Süre doldu" : correct ? "Doğru" : "Yanlış";
+  const rightIdx = activity.options.findIndex((o) => o.correct);
   return (
     <div
       className={`-mx-5 -my-8 min-h-[calc(100dvh-57px)] flex flex-col items-center justify-center text-center px-6 text-white ${
@@ -634,7 +647,46 @@ function QuizPlayer({
         +{myAnswer?.points ?? 0}
       </p>
       {me?.rank && <p className="text-lg">{rankLine(me)}</p>}
+      <div className="mt-8 max-w-sm text-white/85">
+        <p className="text-sm leading-snug break-words">{activity.prompt}</p>
+        {!correct && rightIdx >= 0 && (
+          <p className="mt-2 font-semibold break-words">
+            Doğru cevap: {optionColor(rightIdx).letter} · {activity.options[rightIdx].label}
+          </p>
+        )}
+      </div>
     </div>
+  );
+}
+
+/** Telefonda da soru görünsün: tahtayı göremeyen (arka sıra, uzaktan
+ *  katılan) öğrenci yalnız renklere bakarak cevap vermek zorunda kalmasın. */
+function QuizPrompt({
+  activity,
+  total,
+}: {
+  activity: NonNullable<State["activity"]>;
+  total: number;
+}) {
+  return (
+    <div className="rounded-xl border border-[var(--border-strong)] bg-[var(--bg-card)] px-4 py-3 text-center">
+      <p className="text-[11px] uppercase tracking-[0.2em] text-[var(--fg-subtle)] mb-1.5">
+        Soru {activity.index} / {total}
+      </p>
+      <h2 className="text-lg font-semibold text-[var(--fg)] leading-snug break-words">
+        {activity.prompt}
+      </h2>
+    </div>
+  );
+}
+
+function ChosenOption({ index, label }: { index: number; label: string }) {
+  const c = optionColor(index);
+  return (
+    <p className="inline-flex items-center gap-2 max-w-full rounded-lg px-3 py-1.5 text-white font-semibold" style={{ background: c.bg }}>
+      <span className="font-black">{c.letter}</span>
+      <span className="truncate">{label}</span>
+    </p>
   );
 }
 

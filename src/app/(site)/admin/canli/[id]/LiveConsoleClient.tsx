@@ -19,6 +19,7 @@ import {
 import { ACTIVITY_LABELS, type ActivityType } from "@/lib/live";
 import { useQrDataUrl } from "@/components/useQrDataUrl";
 import { GameScreen } from "./GameScreen";
+import { RestartDialog } from "./RestartDialog";
 
 type Option = { id: string; label: string; correct?: boolean };
 export type Activity = {
@@ -30,6 +31,12 @@ export type Activity = {
   state: "IDLE" | "OPEN" | "LOCKED" | "REVEALED";
   options: Option[];
 };
+export type Act = (
+  action: string,
+  activityId?: string,
+  extra?: { keepPlayers?: boolean }
+) => Promise<void>;
+
 export type Data = {
   session: {
     id: string;
@@ -101,12 +108,12 @@ export function LiveConsoleClient({ id }: { id: string }) {
    * onaylamadan sonraki aşamaya geçerse tahta ilerliyor ama öğrenci
    * telefonları eski soruda kalıyordu.
    */
-  const act = useCallback(
-    async (action: string, activityId?: string) => {
+  const act = useCallback<Act>(
+    async (action, activityId, extra) => {
       const res = await fetch(`/api/admin/live/${id}`, {
         method: "PATCH",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ action, activityId }),
+        body: JSON.stringify({ action, activityId, ...extra }),
         signal: AbortSignal.timeout(8000),
       });
       if (!res.ok) {
@@ -135,6 +142,7 @@ export function LiveConsoleClient({ id }: { id: string }) {
   );
 
   const [game, setGame] = useState(false);
+  const [restarting, setRestarting] = useState(false);
 
   useEffect(() => {
     load();
@@ -164,6 +172,13 @@ export function LiveConsoleClient({ id }: { id: string }) {
 
   return (
     <div>
+      {restarting && (
+        <RestartDialog
+          players={data.participants.length}
+          onConfirm={(keepPlayers) => act("restart", undefined, { keepPlayers })}
+          onClose={() => setRestarting(false)}
+        />
+      )}
       {actError && (
         <p
           role="alert"
@@ -189,7 +204,7 @@ export function LiveConsoleClient({ id }: { id: string }) {
               : "Derse bağlı değil"}
           </p>
         </div>
-        <div className="flex items-center gap-2">
+        <div className="flex flex-wrap items-center gap-2">
           {data.activities.some((a) => a.type === "QUIZ") && (
             <button
               onClick={() => setGame(true)}
@@ -206,6 +221,14 @@ export function LiveConsoleClient({ id }: { id: string }) {
           >
             <Monitor className="w-4 h-4" />
             Tahta görünümü
+          </button>
+          <button
+            onClick={() => setRestarting(true)}
+            title="Tüm yanıtları ve puanları sil, oyunu baştan başlat"
+            className="inline-flex items-center gap-2 px-4 py-2.5 border border-[var(--border-strong)] text-sm rounded-md text-[var(--fg-muted)] hover:border-[var(--accent)] hover:text-[var(--accent)]"
+          >
+            <RotateCcw className="w-4 h-4" />
+            Yeniden başlat
           </button>
           {s.status !== "ENDED" ? (
             <button
@@ -272,7 +295,7 @@ export function LiveConsoleClient({ id }: { id: string }) {
                     Sonucu göster
                   </Btn>
                   <Btn onClick={() => actUi("reset", a.id)} icon={RotateCcw}>
-                    Sıfırla
+                    Soruyu sıfırla
                   </Btn>
                 </div>
 

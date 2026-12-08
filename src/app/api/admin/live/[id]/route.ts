@@ -105,8 +105,19 @@ export async function GET(_: Request, { params }: Ctx) {
 }
 
 const ActionSchema = z.object({
-  action: z.enum(["show", "open", "lock", "reveal", "end", "reopen", "reset"]),
+  action: z.enum([
+    "show",
+    "open",
+    "lock",
+    "reveal",
+    "end",
+    "reopen",
+    "reset",
+    "restart",
+  ]),
   activityId: z.string().max(40).optional(),
+  /** restart: katılımcılar kalsın mı (yalnız puanları sıfırlanır)? */
+  keepPlayers: z.boolean().optional(),
 });
 
 /**
@@ -123,9 +134,12 @@ export async function PATCH(req: Request, { params }: Ctx) {
   if (!parsed.success) {
     return NextResponse.json({ error: "Geçersiz istek" }, { status: 400 });
   }
-  const { action, activityId } = parsed.data;
+  const { action, activityId, keepPlayers = true } = parsed.data;
 
-  const session = await prisma.liveSession.findUnique({ where: { id } });
+  const session = await prisma.liveSession.findUnique({
+    where: { id },
+    include: { activities: { select: { id: true } } },
+  });
   if (!session) {
     return NextResponse.json({ error: "not found" }, { status: 404 });
   }
@@ -133,6 +147,32 @@ export async function PATCH(req: Request, { params }: Ctx) {
   invalidate(`live:s:${session.code}`);
   invalidate(`live:a:${session.code}`);
   if (activityId) invalidate(`live:r:${activityId}`);
+
+  if (action === "restart") {
+    // Oyunu baştan oynatmak: tüm yanıtlar silinir, sorular kapanır, ders
+    // lobiye döner. Oyuncular ya kalır (puanları sıfırlanır) ya da silinir
+    // (telefonlarında "Katıl" düğmesi çıkar, aynı adla tek dokunuşla döner).
+    const ids = session.activities.map((a) => a.id);
+    for (const a of ids) invalidate(`live:r:${a}`);
+    await prisma.$transaction([
+      prisma.liveResponse.deleteMany({ where: { activityId: { in: ids } } }),
+      prisma.liveActivity.updateMany({
+        where: { sessionId: id },
+        data: { state: "IDLE", openedAt: null },
+      }),
+      keepPlayers
+        ? prisma.liveParticipant.updateMany({
+            where: { sessionId: id },
+            data: { score: 0 },
+          })
+        : prisma.liveParticipant.deleteMany({ where: { sessionId: id } }),
+      prisma.liveSession.update({
+        where: { id },
+        data: { status: "LOBBY", endedAt: null, currentActivityId: null },
+      }),
+    ]);
+    return NextResponse.json({ ok: true });
+  }
 
   if (action === "end") {
     await prisma.liveSession.update({
