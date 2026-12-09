@@ -499,3 +499,20 @@ body.arac-gomulu section {
 @media (prefers-reduced-motion: reduce) {
   .snowman-sway, .snowman-arm--throw, .snowman-arm--throw .snowman-ball { animation: none; }
 }
+
+/* ─── Sunum arka planı (PresentationHost) ─────────────────────────────
+   Renk kabuktan gelir; sunumun kök kutusunun siyah zemini saydamlaşır.
+   Seçilen zemin sunumun tasarım tonunun tersiyse içerik ters çevrilir
+   (beyaz yazı → koyu, ton korunur);
+   fotoğraf ve videolar ikinci kez çevrilip kendi rengine döner. */
+.deck-stage > * {
+  background-color: transparent !important;
+}
+.deck-stage[data-invert] {
+  filter: invert(1) hue-rotate(180deg);
+}
+/* canvas bilerek yok: sunumlarda dekor (Matrix yağmuru vb.), zeminle
+   birlikte çevrilmeli. */
+.deck-stage[data-invert] :is(img, video, iframe) {
+  filter: invert(1) hue-rotate(180deg);
+}

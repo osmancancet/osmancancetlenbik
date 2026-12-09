@@ -4,7 +4,16 @@ import Link from "next/link";
 import Image from "next/image";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { useSearchParams } from "next/navigation";
-import { Keyboard, Radio, Timer, X } from "lucide-react";
+import { Check, Keyboard, Palette, Radio, Timer, X } from "lucide-react";
+import {
+  DECK_BACKGROUNDS,
+  DECK_BACKGROUND_KEY,
+  DEFAULT_DECK_BACKGROUND,
+  cssRgbToHex,
+  isLightBackground,
+  normalizeHex,
+  shouldInvertDeck,
+} from "@/lib/deckBackground";
 import { getPresentation } from "@/presentations/registry";
 import { useQrDataUrl } from "@/components/useQrDataUrl";
 
@@ -21,6 +30,9 @@ import { useQrDataUrl } from "@/components/useQrDataUrl";
  *     dinleyici, yazı alanındayken gezinme tuşlarının sunuma ulaşmasını
  *     engelliyor.
  *  3. Sunum sırasında kronometre ve kısayol yardımı hiçbir sunumda yoktu.
+ *  4. Arka plan rengi seçilebiliyor (B). Sunumun kök kutusu saydam yapılıp
+ *     renk kabuktan veriliyor; açık renkte içerik ters çevriliyor
+ *     (globals.css → .deck-stage).
  *
  * Ayrıca `?canli=KOD` ile açıldığında canlı ders katılım paneli geliyor:
  * ders anlatırken slaytın üstüne QR ve kod düşürüp öğrenciyi içine alıyor.
@@ -80,6 +92,52 @@ export function PresentationHost({
   const [liveOpen, setLiveOpen] = useState(false);
   const [startedAt, setStartedAt] = useState<number | null>(null);
   const [now, setNow] = useState(Date.now());
+  const [bgOpen, setBgOpen] = useState(false);
+  const [bg, setBg] = useState(DEFAULT_DECK_BACKGROUND);
+  /** Sunumun kendi yazı rengi: koyu mu açık mı tasarlandığını gösterir. */
+  const [deckText, setDeckText] = useState<string | null>(null);
+  const stageRef = useRef<HTMLDivElement>(null);
+
+  // Sunumlar ayrı parça olarak sonradan yükleniyor: ilk çizimde kök kutu
+  // henüz yok. Kök yerleştiğinde (ve stili gelince) yazı rengi yeniden okunur.
+  useEffect(() => {
+    const stage = stageRef.current;
+    if (!stage) return;
+    const measure = () => {
+      const root = stage.firstElementChild;
+      setDeckText(root ? cssRgbToHex(getComputedStyle(root).color) : null);
+    };
+    measure();
+    const mo = new MutationObserver(measure);
+    mo.observe(stage, { childList: true });
+    const late = setTimeout(measure, 800);
+    return () => {
+      mo.disconnect();
+      clearTimeout(late);
+    };
+  }, [slug, printMode]);
+
+  // Seçim tüm sunumlar için geçerli: sınıfın ışığı ve projeksiyon değişmedikçe
+  // her derste yeniden seçmek gerekmesin.
+  useEffect(() => {
+    try {
+      const saved = normalizeHex(localStorage.getItem(DECK_BACKGROUND_KEY));
+      if (saved) setBg(saved);
+    } catch {
+      // Gizli sekme: varsayılan kalır.
+    }
+  }, []);
+
+  const chooseBg = useCallback((color: string) => {
+    const c = normalizeHex(color) ?? DEFAULT_DECK_BACKGROUND;
+    setBg(c);
+    try {
+      if (c === DEFAULT_DECK_BACKGROUND) localStorage.removeItem(DECK_BACKGROUND_KEY);
+      else localStorage.setItem(DECK_BACKGROUND_KEY, c);
+    } catch {
+      // Kaydedilemese de bu oturumda geçerli.
+    }
+  }, []);
 
   // Yazı alanındayken gezinme tuşlarını sunuma iletme. Yakalama aşamasında
   // çalıştığı için sunumların kendi window dinleyicilerinden önce devreye
@@ -113,12 +171,15 @@ export function PresentationHost({
         // kullanıyor; sunumdan da çıkarsak iki şey aynı anda olur.
         if (document.fullscreenElement) return;
         if (helpOpen) return setHelpOpen(false);
+        if (bgOpen) return setBgOpen(false);
         if (liveOpen) return setLiveOpen(false);
         return;
       }
       if (e.key === "?" || (e.key === "/" && e.shiftKey)) {
         e.preventDefault();
         setHelpOpen((v) => !v);
+      } else if (e.key.toLowerCase() === "b" && !e.metaKey && !e.ctrlKey) {
+        setBgOpen((v) => !v);
       } else if (e.key.toLowerCase() === "t") {
         toggleTimer();
       } else if (e.key.toLowerCase() === "l" && liveCode) {
@@ -127,7 +188,7 @@ export function PresentationHost({
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [helpOpen, liveOpen, liveCode, toggleTimer]);
+  }, [helpOpen, liveOpen, bgOpen, liveCode, toggleTimer]);
 
   if (!entry) {
     return (
@@ -159,8 +220,17 @@ export function PresentationHost({
   }
 
   return (
-    <div className="fixed inset-0 z-[100] bg-black overflow-hidden">
-      <Component />
+    <div
+      className="fixed inset-0 z-[100] overflow-hidden"
+      style={{ background: bg }}
+    >
+      <div
+        ref={stageRef}
+        className="deck-stage fixed inset-0"
+        data-invert={shouldInvertDeck(bg, deckText) ? "" : undefined}
+      >
+        <Component />
+      </div>
 
       <div className="fixed top-3 right-3 z-[110] flex items-center gap-2">
         {startedAt != null && (
@@ -178,6 +248,15 @@ export function PresentationHost({
             <span className="font-mono text-xs tracking-widest">{liveCode}</span>
           </button>
         )}
+        <button
+          onClick={() => setBgOpen((v) => !v)}
+          aria-label="Arka plan rengi"
+          aria-expanded={bgOpen}
+          title="Arka plan rengi (B)"
+          className="w-9 h-9 flex items-center justify-center rounded-full bg-black/60 backdrop-blur border border-white/10 text-white/60 hover:text-white hover:border-white/30 transition-colors"
+        >
+          <Palette className="w-4 h-4" />
+        </button>
         <button
           onClick={toggleTimer}
           aria-label={startedAt ? "Kronometreyi durdur" : "Kronometreyi başlat"}
@@ -201,6 +280,13 @@ export function PresentationHost({
         </Link>
       </div>
 
+      {bgOpen && (
+        <BackgroundMenu
+          value={bg}
+          onChange={chooseBg}
+          onClose={() => setBgOpen(false)}
+        />
+      )}
       {helpOpen && <HelpOverlay hasLive={!!liveCode} onClose={() => setHelpOpen(false)} />}
       {liveOpen && liveCode && (
         <LivePanel code={liveCode} onClose={() => setLiveOpen(false)} />
@@ -215,6 +301,7 @@ const SHORTCUTS: Array<[string, string]> = [
   ["Home · End", "İlk / son slayt"],
   ["F", "Tam ekran"],
   ["T", "Kronometre başlat / durdur"],
+  ["B", "Arka plan rengi"],
   ["?", "Bu yardım ekranı"],
   ["Esc", "Yardımı kapat · tam ekrandan çık"],
 ];
@@ -261,6 +348,102 @@ function HelpOverlay({
           Kapat
         </button>
       </div>
+    </div>
+  );
+}
+
+/** Sağ üstteki palet düğmesinin altında açılan renk seçici. */
+function BackgroundMenu({
+  value,
+  onChange,
+  onClose,
+}: {
+  value: string;
+  onChange: (color: string) => void;
+  onClose: () => void;
+}) {
+  const ref = useRef<HTMLDivElement>(null);
+
+  // Dışarı tıklayınca kapan. Slayt ilerletme tıklamalarına engel olmasın diye
+  // yakalama aşamasında yalnız kapatıyor, olayı durdurmuyor.
+  useEffect(() => {
+    const onDown = (e: PointerEvent) => {
+      if (!ref.current?.contains(e.target as Node)) onClose();
+    };
+    const t = setTimeout(() => window.addEventListener("pointerdown", onDown, true));
+    return () => {
+      clearTimeout(t);
+      window.removeEventListener("pointerdown", onDown, true);
+    };
+  }, [onClose]);
+
+  const preset = DECK_BACKGROUNDS.some((b) => b.color === value);
+
+  return (
+    <div
+      ref={ref}
+      role="dialog"
+      aria-label="Arka plan rengi"
+      className="fixed top-14 right-3 z-[120] w-64 rounded-xl border border-white/15 bg-[#0d0f12]/95 backdrop-blur p-4 text-white shadow-2xl"
+    >
+      <p className="text-xs uppercase tracking-[0.18em] text-white/50 mb-3">
+        Arka plan
+      </p>
+      <div className="grid grid-cols-4 gap-2.5">
+        {DECK_BACKGROUNDS.map((b) => {
+          const active = b.color === value;
+          const light = isLightBackground(b.color);
+          return (
+            <button
+              key={b.id}
+              type="button"
+              onClick={() => onChange(b.color)}
+              title={b.label}
+              aria-label={b.label}
+              aria-pressed={active}
+              className={`relative aspect-square rounded-lg border transition-transform hover:scale-105 ${
+                active ? "border-[var(--accent)] ring-2 ring-[var(--accent)]/40" : "border-white/20"
+              }`}
+              style={{ background: b.color }}
+            >
+              {active && (
+                <Check
+                  className={`absolute inset-0 m-auto w-4 h-4 ${light ? "text-black" : "text-white"}`}
+                  strokeWidth={3}
+                />
+              )}
+            </button>
+          );
+        })}
+      </div>
+
+      <label className="mt-4 flex items-center justify-between gap-3 text-sm text-white/70">
+        <span>Özel renk</span>
+        <span className="flex items-center gap-2">
+          {!preset && (
+            <span className="font-mono text-xs text-white/50">{value}</span>
+          )}
+          <input
+            type="color"
+            value={value}
+            onChange={(e) => onChange(e.target.value)}
+            className="w-9 h-7 rounded border border-white/20 bg-transparent cursor-pointer"
+          />
+        </span>
+      </label>
+
+      <p className="mt-3 text-[11px] leading-relaxed text-white/40">
+        Açık renklerde yazılar koyulaşır. Seçim tüm sunumlarda hatırlanır.
+      </p>
+      {value !== DEFAULT_DECK_BACKGROUND && (
+        <button
+          type="button"
+          onClick={() => onChange(DEFAULT_DECK_BACKGROUND)}
+          className="mt-3 w-full py-1.5 rounded border border-white/15 text-xs text-white/60 hover:text-white hover:border-white/30"
+        >
+          Varsayılana dön (siyah)
+        </button>
+      )}
     </div>
   );
 }
