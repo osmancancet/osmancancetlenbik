@@ -24,7 +24,7 @@ export const metadata: Metadata = seoMeta({
   path: "/yol-haritalari",
   title: "Yol Haritaları — Yapay Zekâ, Programlama Dilleri, Siber Güvenlik",
   description:
-    "Adım adım yol haritaları: yapay zekâ mühendisliği, makine öğrenmesi ve veri bilimi; Python, Go, Rust, JavaScript gibi 14 programlama dili; siber güvenlik, büyük veri, DevOps ve bulut. Her aşamada ücretsiz kaynaklar.",
+    "Adım adım yol haritaları: yapay zekâ mühendisliği; mühendis, gazeteci, kamu çalışanı, öğrenci ve daha fazlası için mesleğe göre yapay zekâ; Python, Go, Rust, JavaScript gibi 14 programlama dili; siber güvenlik, büyük veri, DevOps ve bulut. Her aşamada ücretsiz kaynaklar.",
   keywords: [
     "yazılım yol haritası",
     "roadmap",
@@ -32,6 +32,7 @@ export const metadata: Metadata = seoMeta({
     "go yol haritası",
     "python yol haritası",
     "yapay zeka nasıl öğrenilir",
+    "mesleğe göre yapay zeka",
     "siber güvenlik yol haritası",
     "büyük veri yol haritası",
     "ücretsiz yazılım kursları",
@@ -76,7 +77,7 @@ export default function YolHaritalariPage() {
     <PageShell
       eyebrow="Yol Haritaları"
       title="Nereden başlamalı?"
-      subtitle="Yapay zekâdan programlama dillerine, alan alan adım adım yol haritaları: hangi konuyu hangi sırayla öğreneceğiniz, her aşamada ne inşa edeceğiniz, hangi kaynakların işe yaradığı. İlerlemenizi işaretleyebilirsiniz — kayıt yalnızca tarayıcınızda tutulur."
+      subtitle="Yapay zekâdan programlama dillerine, meslek meslek ve alan alan adım adım yol haritaları: hangi konuyu hangi sırayla öğreneceğiniz, her aşamada ne inşa edeceğiniz, hangi kaynakların işe yaradığı. İlerlemenizi işaretleyebilirsiniz — kayıt yalnızca tarayıcınızda tutulur."
     >
       <script
         type="application/ld+json"
@@ -109,11 +110,11 @@ export default function YolHaritalariPage() {
             Öne çıkan
           </div>
           <h2 id="yz-vitrin" className="text-2xl md:text-3xl font-semibold tracking-tight text-[var(--fg)]">
-            Yapay zekâyı adım adım öğrenin
+            Yapay zekâyı öğrenin, işinize yerleştirin
           </h2>
           <p className="mt-2 text-[var(--fg-muted)] max-w-2xl">
-            LLM tabanlı ürünlerden model eğitmeye ve üretime taşımaya: yapay zekâ
-            haritaları sıralı aşamalar ve ücretsiz kaynaklarla.
+            İster ürün geliştirin ister kendi mesleğinizde kullanın: sıralı aşamalar,
+            güvenli kullanım kuralları ve ücretsiz kaynaklarla.
           </p>
 
           <ul className="mt-6 grid gap-3 lg:grid-cols-3">

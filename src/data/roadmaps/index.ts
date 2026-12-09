@@ -6,6 +6,7 @@ import { guvenlikRoadmaps } from "./guvenlik";
 import { uzmanlikRoadmaps } from "./uzmanlik";
 import { dilRoadmapsA } from "./diller";
 import { dilRoadmapsB } from "./diller-2";
+import { yzMeslekRoadmaps } from "./yz-meslekler";
 
 export type { Resource, ResourceKind, Roadmap, RoadmapCategory } from "./types";
 
@@ -17,6 +18,7 @@ export const roadmaps: Roadmap[] = [
   ...altyapiRoadmaps,
   ...guvenlikRoadmaps,
   ...uzmanlikRoadmaps,
+  ...yzMeslekRoadmaps,
 ];
 
 export type CategoryInfo = {
@@ -34,10 +36,12 @@ export const categories: Record<RoadmapCategory, CategoryInfo> = {
   altyapi: { label: "Altyapı ve Bulut", blurb: "Sistem, ağ, DevOps, bulut ve veritabanı" },
   guvenlik: { label: "Siber Güvenlik", blurb: "Kırmızı takım, mavi takım, adli bilişim, GRC" },
   uzmanlik: { label: "Kıdemli Roller", blurb: "Mimari ve liderlik" },
+  sektorel: { label: "Mesleğe Göre Yapay Zekâ", blurb: "Mühendisten çiftçiye, gazeteciden öğrenciye meslek meslek", fresh: true },
 };
 
 export const categoryOrder: RoadmapCategory[] = [
   "veri-yz",
+  "sektorel",
   "diller",
   "temel",
   "gelistirme",
@@ -49,9 +53,9 @@ export const categoryOrder: RoadmapCategory[] = [
 /** Liste sayfasının tepesindeki yapay zekâ vitrini. İlki büyük kart. */
 export const spotlight: string[] = [
   "yapay-zeka-muhendisligi",
-  "yapay-zeka-makine-ogrenmesi",
-  "veri-bilimi",
-  "mlops",
+  "ogrenciler-icin-yapay-zeka",
+  "muhendisler-icin-yapay-zeka",
+  "kamu-calisanlari-icin-yapay-zeka",
 ];
 
 export const resourceKindLabel: Record<ResourceKind, string> = {

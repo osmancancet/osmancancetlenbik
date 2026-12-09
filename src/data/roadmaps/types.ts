@@ -14,7 +14,8 @@ export type RoadmapCategory =
   | "veri-yz"
   | "altyapi"
   | "guvenlik"
-  | "uzmanlik";
+  | "uzmanlik"
+  | "sektorel";
 
 export type Level = "Başlangıç" | "Orta" | "İleri";
 

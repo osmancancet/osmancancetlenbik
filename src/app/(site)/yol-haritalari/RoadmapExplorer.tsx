@@ -5,6 +5,7 @@ import { useMemo, useState } from "react";
 import {
   ArrowUpRight,
   Brain,
+  Briefcase,
   Clock,
   Cloud,
   Code,
@@ -39,6 +40,7 @@ export type RoadmapCard = {
 const CATEGORY_ICON: Record<RoadmapCategory, LucideIcon> = {
   temel: Sprout,
   diller: Languages,
+  sektorel: Briefcase,
   gelistirme: Code,
   "veri-yz": Brain,
   altyapi: Cloud,
@@ -147,7 +149,7 @@ export function RoadmapExplorer({
             type="search"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            placeholder="Dil, alan ya da araç ara: Go, Python, LLM, pentest, Spark…"
+            placeholder="Dil, alan, meslek ya da araç ara: Go, Python, akademisyen, pentest, Spark…"
             className="w-full rounded-md border border-[var(--border)] bg-[var(--bg-card)] pl-10 pr-4 py-3 text-sm text-[var(--fg)] placeholder:text-[var(--fg-subtle)] focus:outline-none focus:border-[var(--accent)]"
           />
         </label>
