@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T06:46:16+03:00",
+  "updatedAt": "2026-12-09T06:48:31+03:00",
   "events": [
     {
       "id": "game-off-2026",
@@ -820,6 +820,61 @@
       "eventDate": "19-27 Aralık 2026 (açılış 19 Aralık; geliştirme 20 Aralık 12.00 ET'de başlıyor, son teslim 27 Aralık 12.00 ET = TSİ 20.00)",
       "summary": "Gerçek sorunları çözen yapay zekâ projeleri geliştirilen, ücretsiz ve tamamen çevrim içi küresel öğrenci hackathonu; 13 yaş üstü lise, lisans ve lisansüstü öğrencileri katılabiliyor. YZ + Eğitim, Toplumsal Fayda, YZ + Siber Güvenlik ve Açık İnovasyon kategorileriyle bir haftalık süresi yeni başlayan ekipler için uygun.",
       "firstSeen": "2026-12-07"
+    },
+    {
+      "id": "twilio-voice-ai-hackathon-2027",
+      "name": "Twilio Voice AI Hackathon",
+      "type": "Hackathon",
+      "audience": [
+        "Öğrenci",
+        "Mezun",
+        "Akademisyen"
+      ],
+      "organizer": "Twilio (Devpost)",
+      "location": "Çevrim içi",
+      "online": true,
+      "prize": "30.000 $ nakit ödül havuzu (iki kategoride birincilik 7.500 $, ikincilik 3.000 $; 6 mansiyon 1.500 $)",
+      "url": "https://twilio.devpost.com/",
+      "deadline": "2027-01-26",
+      "eventDate": "1 Aralık 2026 – 25 Ocak 2027 (son teslim 25 Ocak 17.00 PT = TSİ 26 Ocak 04.00); kazananlar 19 Şubat 2027'de açıklanacak",
+      "summary": "Telefon aramalarını yanıtlayan veya arama yapan gerçek zamanlı sesli yapay zekâ ajanları geliştirilen çevrim içi hackathon; iki kategori var: gerçek iş yapan sesli ajan ve ses tabanlı karakter/NPC. Reşit olan herkese açık; yapay zekâ ajanlarını somut bir ürünle denemek isteyen ekipler için süresi uzun, konusu net bir fırsat.",
+      "firstSeen": "2026-12-09"
+    },
+    {
+      "id": "pico-space-program-build-with-ai-2027",
+      "name": "Build with AI: PICO Space Program",
+      "type": "Hackathon",
+      "audience": [
+        "Öğrenci",
+        "Mezun",
+        "Akademisyen"
+      ],
+      "organizer": "PICO (Devpost)",
+      "location": "Çevrim içi",
+      "online": true,
+      "prize": "51.000 $ nakit, 33 ödül (en büyük ödül 10.000 $)",
+      "url": "https://pico-space-program.devpost.com/",
+      "deadline": "2027-02-01",
+      "eventDate": "18 Kasım 2026 – 1 Şubat 2027 (son teslim 1 Şubat 12.00 PST = TSİ 23.00)",
+      "summary": "Yapay zekâ kodlama ajanları ve PICO CLI ile Android veya Unity tabanlı uzamsal (XR) uygulamalar geliştirilen çevrim içi hackathon; başlık gerekmiyor, yalnızca emülatörle hazırlanan projeler kabul ediliyor. Türkiye uygun ülkeler arasında açıkça sayılıyor ve 18 yaş üstü herkes katılabiliyor; mobil ve oyun geliştirmeye ilgi duyan ekipler için ödül sayısı fazla.",
+      "firstSeen": "2026-12-09"
+    },
+    {
+      "id": "apple-swift-student-challenge-2027",
+      "name": "Apple Swift Student Challenge 2027",
+      "type": "Kodlama Yarışması",
+      "audience": [
+        "Öğrenci"
+      ],
+      "organizer": "Apple",
+      "location": "Çevrim içi",
+      "online": true,
+      "prize": "Kazananlara bir yıllık Apple Developer Program üyeliği ve özel hediye; seçkin kazananlar Cupertino'daki Apple etkinliğine davet ediliyor",
+      "url": "https://developer.apple.com/swift-student-challenge/",
+      "deadline": "2027-03-01",
+      "eventDate": "Başvurular 8-28 Şubat 2027 (son teslim 28 Şubat 23.59 PST = TSİ 1 Mart 10.59)",
+      "summary": "Apple'ın öğrencilere yönelik yıllık kodlama yarışması: Swift ile hazırlanan bir uygulama (app playground) bireysel olarak gönderiliyor, grup çalışması kabul edilmiyor. Bir eğitim kurumuna kayıtlı (veya son 90 günde mezun olmuş) 13 yaş üstü öğrenciler ücretsiz katılabiliyor; başvurular şubatta açılacağı için hazırlığa şimdiden başlamak mümkün.",
+      "firstSeen": "2026-12-09"
     }
   ]
 }
