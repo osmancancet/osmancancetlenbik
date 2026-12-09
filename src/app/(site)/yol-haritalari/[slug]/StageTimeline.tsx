@@ -1,6 +1,6 @@
 "use client";
 
-import { Check, Flag, RotateCcw } from "lucide-react";
+import { Check, Flag, PartyPopper, RotateCcw } from "lucide-react";
 import type { Resource, Stage } from "@/data/roadmaps/types";
 import { topicId } from "@/data/roadmaps";
 import { saveProgress, useProgress } from "../progress";
@@ -17,10 +17,39 @@ export function StageTimeline({ slug, stages }: { slug: string; stages: Stage[] 
     saveProgress(slug, next);
   };
 
+  const stageDoneCount = (si: number) =>
+    stages[si].topics.filter((t) => done.has(topicId(si, t))).length;
+
   return (
     <div>
-      <div className="sticky top-20 z-10 mb-8 rounded-lg border border-[var(--border)] bg-[var(--bg)]/90 backdrop-blur px-4 py-3 flex items-center gap-4">
-        <div className="flex-1">
+      <div className="sticky top-20 z-10 mb-8 rounded-lg border border-[var(--border)] bg-[var(--bg)]/90 backdrop-blur px-4 py-3 flex flex-wrap items-center gap-x-4 gap-y-3">
+        <nav aria-label="Aşamalar" className="order-last w-full sm:order-none sm:w-auto">
+          <ol className="flex items-center gap-1.5">
+            {stages.map((stage, si) => {
+              const n = stageDoneCount(si);
+              const complete = n === stage.topics.length;
+              return (
+                <li key={stage.title}>
+                  <a
+                    href={`#asama-${si + 1}`}
+                    title={stage.title}
+                    aria-label={`${si + 1}. aşama: ${stage.title}`}
+                    className={`grid place-items-center w-7 h-7 rounded-full border text-[11px] font-mono transition-colors ${
+                      complete
+                        ? "bg-[var(--accent)] border-[var(--accent)] text-[var(--bg)]"
+                        : n > 0
+                          ? "border-[var(--accent)] text-[var(--accent)] bg-[var(--accent-soft)]"
+                          : "border-[var(--border-strong)] text-[var(--fg-muted)] hover:border-[var(--accent)] hover:text-[var(--accent)]"
+                    }`}
+                  >
+                    {complete ? <Check className="w-3.5 h-3.5" /> : si + 1}
+                  </a>
+                </li>
+              );
+            })}
+          </ol>
+        </nav>
+        <div className="flex-1 min-w-40">
           <div className="flex items-center justify-between text-xs font-mono mb-1.5">
             <span className="text-[var(--fg-muted)]">
               {done.size}/{total} konu
@@ -35,7 +64,7 @@ export function StageTimeline({ slug, stages }: { slug: string; stages: Stage[] 
             aria-valuenow={pct}
             aria-label="Harita ilerlemesi"
           >
-            <div className="h-full bg-[var(--accent)] transition-[width] duration-300" style={{ width: `${pct}%` }} />
+            <div className="h-full bg-[var(--accent)] transition-[width] duration-500" style={{ width: `${pct}%` }} />
           </div>
         </div>
         {done.size > 0 && (
@@ -51,16 +80,31 @@ export function StageTimeline({ slug, stages }: { slug: string; stages: Stage[] 
         )}
       </div>
 
+      {pct === 100 && (
+        <p
+          role="status"
+          className="rm-check-on mb-8 flex items-center gap-2.5 rounded-lg border border-[var(--accent)] bg-[var(--accent-soft)] px-4 py-3 text-sm text-[var(--fg)]"
+        >
+          <PartyPopper className="w-4 h-4 shrink-0 text-[var(--accent)]" />
+          Haritayı tamamladınız. Sıradaki adım için sayfanın sonundaki “Sonra nereye?” bölümüne bakın.
+        </p>
+      )}
+
       <ol className="relative border-s border-[var(--border-strong)] ms-4 space-y-10">
+        {/* Kaydırdıkça dolan ray */}
+        <span
+          aria-hidden
+          className="rm-rail-fill absolute -start-px top-0 bottom-0 w-px bg-[var(--accent)] shadow-[0_0_10px_rgba(var(--accent-rgb),0.8)]"
+        />
         {stages.map((stage, si) => {
-          const stageDone = stage.topics.filter((t) => done.has(topicId(si, t))).length;
+          const stageDone = stageDoneCount(si);
           const complete = stageDone === stage.topics.length;
           return (
-            <li key={stage.title} className="ps-8 relative">
+            <li key={stage.title} id={`asama-${si + 1}`} className="rm-reveal ps-8 relative scroll-mt-52 sm:scroll-mt-44">
               <span
                 className={`absolute -start-4 top-0 grid place-items-center w-8 h-8 rounded-full border text-xs font-mono ${
                   complete
-                    ? "bg-[var(--accent)] border-[var(--accent)] text-[var(--bg)]"
+                    ? "rm-node-done bg-[var(--accent)] border-[var(--accent)] text-[var(--bg)]"
                     : "bg-[var(--bg)] border-[var(--border-strong)] text-[var(--accent)]"
                 }`}
               >

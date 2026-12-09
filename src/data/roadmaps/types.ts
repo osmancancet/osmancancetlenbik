@@ -9,6 +9,7 @@
 
 export type RoadmapCategory =
   | "temel"
+  | "diller"
   | "gelistirme"
   | "veri-yz"
   | "altyapi"

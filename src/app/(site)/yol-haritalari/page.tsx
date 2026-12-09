@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, Route } from "lucide-react";
+import { ArrowUpRight, Sparkles } from "lucide-react";
 import { PageShell } from "@/components/layout/PageShell";
 import {
   allResources,
@@ -8,26 +8,33 @@ import {
   categoryOrder,
   getRoadmap,
   roadmaps,
+  spotlight,
   topicCount,
   tracks,
 } from "@/data/roadmaps";
 import { seoMeta } from "@/lib/seo/metadata";
 import { breadcrumbJsonLd, jsonLdScript } from "@/lib/seo/jsonLd";
+import { Counter } from "@/components/ui/Counter";
+import { RoadmapIcon } from "@/components/roadmaps/RoadmapIcon";
 import { RoadmapExplorer, type RoadmapCard } from "./RoadmapExplorer";
+import { RouteShowcase, type ShowcaseTrack } from "./RouteShowcase";
+import "./roadmaps.css";
 
 export const metadata: Metadata = seoMeta({
   path: "/yol-haritalari",
-  title: "Yazılım Yol Haritaları — Siber Güvenlikten Büyük Veriye",
+  title: "Yol Haritaları — Programlama Dilleri, Yapay Zekâ, Siber Güvenlik",
   description:
-    "Frontend, backend, mobil, siber güvenlik, sızma testi, SOC, büyük veri, veri bilimi, yapay zekâ, DevOps ve bulut için adım adım yol haritaları. Her aşama için ücretsiz kurslar, eğitimler ve sertifikalar.",
+    "Adım adım yol haritaları: Python, Go, Rust, JavaScript gibi 14 programlama dili; yapay zekâ, siber güvenlik, büyük veri, DevOps ve bulut. Her aşamada ücretsiz kaynaklar.",
   keywords: [
     "yazılım yol haritası",
     "roadmap",
+    "programlama dili nasıl öğrenilir",
+    "go yol haritası",
+    "python yol haritası",
+    "yapay zeka nasıl öğrenilir",
     "siber güvenlik yol haritası",
     "büyük veri yol haritası",
-    "yapay zeka yol haritası",
     "ücretsiz yazılım kursları",
-    "kariyer yol haritası",
   ],
 });
 
@@ -55,11 +62,21 @@ export default function YolHaritalariPage() {
     },
   ];
 
+  const showcase: ShowcaseTrack[] = tracks.map((t) => ({
+    title: t.title,
+    goal: t.goal,
+    steps: t.steps
+      .map(getRoadmap)
+      .filter((r) => r !== undefined)
+      .map((r) => ({ slug: r.slug, title: r.title, icon: r.icon })),
+  }));
+  const featured = spotlight.map(getRoadmap).filter((r) => r !== undefined);
+
   return (
     <PageShell
       eyebrow="Yol Haritaları"
-      title="Yazılımda nereden başlamalı?"
-      subtitle="Her yazılım alanı için adım adım yol haritası: hangi konuyu hangi sırayla öğreneceğiniz, her aşamada ne inşa edeceğiniz, hangi kursların ve sertifikaların işe yaradığı. İlerlemenizi işaretleyebilirsiniz — kayıt yalnızca tarayıcınızda tutulur."
+      title="Nereden başlamalı?"
+      subtitle="Dil dil, alan alan adım adım yol haritaları: hangi konuyu hangi sırayla öğreneceğiniz, her aşamada ne inşa edeceğiniz, hangi kaynakların işe yaradığı. İlerlemenizi işaretleyebilirsiniz — kayıt yalnızca tarayıcınızda tutulur."
     >
       <script
         type="application/ld+json"
@@ -71,55 +88,50 @@ export default function YolHaritalariPage() {
         )}
       />
 
-      <dl className="grid grid-cols-2 md:grid-cols-4 gap-px mb-16 rounded-lg overflow-hidden border border-[var(--border)] bg-[var(--border)]">
+      <dl className="grid grid-cols-2 md:grid-cols-4 gap-px mb-10 rounded-lg overflow-hidden border border-[var(--border)] bg-[var(--border)]">
         {stats.map((s) => (
           <div key={s.label} className="bg-[var(--bg-card)] px-5 py-4">
             <dt className="text-[11px] font-mono uppercase tracking-wider text-[var(--fg-subtle)]">
               {s.label}
             </dt>
-            <dd className="text-2xl font-semibold text-[var(--fg)] tabular-nums">{s.value}</dd>
+            <dd className="text-3xl font-semibold text-[var(--accent)] tabular-nums">
+              <Counter value={s.value} duration={1200} />
+            </dd>
           </div>
         ))}
       </dl>
 
-      <section aria-labelledby="rotalar" className="mb-20">
-        <div className="flex items-center gap-2 mb-2">
-          <Route className="w-4 h-4 text-[var(--accent)]" />
-          <h2 id="rotalar" className="text-xl font-semibold text-[var(--fg)]">
-            Hedefe göre önerilen rotalar
-          </h2>
-        </div>
-        <p className="text-sm text-[var(--fg-muted)] mb-6 max-w-2xl">
-          Ne olmak istediğinizi biliyorsanız haritaları bu sırayla izleyin.
-        </p>
-
-        <div className="grid gap-4 md:grid-cols-2">
-          {tracks.map((t) => (
-            <div key={t.title} className="card rounded-lg p-5">
-              <h3 className="font-semibold text-[var(--fg)]">{t.title}</h3>
-              <p className="text-sm text-[var(--fg-muted)] mt-1 mb-4">{t.goal}</p>
-              <ol className="flex flex-wrap items-center gap-2">
-                {t.steps.map((slug, i) => {
-                  const r = getRoadmap(slug);
-                  if (!r) return null;
-                  return (
-                    <li key={slug} className="flex items-center gap-2">
-                      {i > 0 && <ArrowRight className="w-3 h-3 text-[var(--fg-subtle)]" aria-hidden />}
-                      <Link
-                        href={`/yol-haritalari/${slug}`}
-                        className="text-xs font-mono px-2.5 py-1 rounded-md border border-[var(--border)] text-[var(--fg-muted)] hover:border-[var(--accent)] hover:text-[var(--accent)] transition-colors"
-                      >
-                        <span className="text-[var(--fg-subtle)] me-1">{i + 1}.</span>
-                        {r.title}
-                      </Link>
-                    </li>
-                  );
-                })}
-              </ol>
-            </div>
+      <section aria-labelledby="one-cikanlar" className="mb-16">
+        <h2 id="one-cikanlar" className="flex items-center gap-2 text-xs font-mono uppercase tracking-wider text-[var(--fg-subtle)] mb-3">
+          <Sparkles className="w-3.5 h-3.5 text-[var(--accent)]" />
+          Yeni eklenenler
+        </h2>
+        <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+          {featured.map((r) => (
+            <li key={r.slug}>
+              <Link
+                href={`/yol-haritalari/${r.slug}`}
+                className="group rm-card card rounded-lg p-4 h-full flex items-start gap-3 hover:border-[var(--accent)]/40"
+              >
+                <span className="rm-icon grid place-items-center w-9 h-9 shrink-0 rounded-md border border-[var(--border-strong)] bg-[var(--accent-soft)]">
+                  <RoadmapIcon name={r.icon} className="w-4 h-4 text-[var(--accent)]" />
+                </span>
+                <span className="min-w-0">
+                  <span className="flex items-center gap-1 text-sm font-semibold text-[var(--fg)] group-hover:text-[var(--accent)] transition-colors">
+                    {r.title}
+                    <ArrowUpRight className="w-3.5 h-3.5 shrink-0 text-[var(--fg-subtle)] group-hover:text-[var(--accent)]" />
+                  </span>
+                  <span className="block text-xs text-[var(--fg-muted)] mt-1 leading-snug">
+                    {r.duration} · {r.stages.length} aşama
+                  </span>
+                </span>
+              </Link>
+            </li>
           ))}
-        </div>
+        </ul>
       </section>
+
+      <RouteShowcase tracks={showcase} />
 
       <RoadmapExplorer cards={cards} categories={categories} order={categoryOrder} />
 

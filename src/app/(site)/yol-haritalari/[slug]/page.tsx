@@ -21,6 +21,7 @@ import { seoMeta } from "@/lib/seo/metadata";
 import { breadcrumbJsonLd, jsonLdScript } from "@/lib/seo/jsonLd";
 import { StageTimeline } from "./StageTimeline";
 import { ResourceList } from "./ResourceList";
+import "../roadmaps.css";
 
 export const dynamicParams = false;
 
@@ -101,6 +102,10 @@ export default async function YolHaritasiPage({ params }: { params: Promise<{ sl
         ])}
       />
 
+      <div
+        aria-hidden
+        className="rm-hero-glow pointer-events-none absolute left-1/2 top-10 -translate-x-1/2 w-[min(900px,100vw)] h-[420px]"
+      />
       <div className="relative max-w-5xl mx-auto">
         <Link
           href="/yol-haritalari"
@@ -116,8 +121,8 @@ export default async function YolHaritasiPage({ params }: { params: Promise<{ sl
             {categories[r.category].label}
           </div>
           <div className="flex items-center gap-4">
-            <span className="grid place-items-center w-12 h-12 shrink-0 rounded-md border border-[var(--border-strong)] bg-[var(--accent-soft)]">
-              <RoadmapIcon name={r.icon} className="w-5 h-5 text-[var(--accent)]" />
+            <span className="rm-hero-icon grid place-items-center w-14 h-14 shrink-0 rounded-xl border border-[var(--border-strong)] bg-[var(--accent-soft)] shadow-[0_0_40px_-10px_rgba(var(--accent-rgb),0.6)]">
+              <RoadmapIcon name={r.icon} className="w-6 h-6 text-[var(--accent)]" />
             </span>
             <h1 className="text-3xl md:text-5xl font-semibold tracking-tight text-[var(--fg)]">{r.title}</h1>
           </div>
@@ -238,7 +243,7 @@ export default async function YolHaritasiPage({ params }: { params: Promise<{ sl
                 <li key={x.slug}>
                   <Link
                     href={`/yol-haritalari/${x.slug}`}
-                    className="group card rounded-lg p-4 h-full flex gap-3 hover:border-[var(--accent)]/40"
+                    className="group rm-card rm-reveal card rounded-lg p-4 h-full flex gap-3 hover:border-[var(--accent)]/40"
                   >
                     <RoadmapIcon name={x.icon} className="w-4 h-4 mt-0.5 shrink-0 text-[var(--accent)]" />
                     <span>

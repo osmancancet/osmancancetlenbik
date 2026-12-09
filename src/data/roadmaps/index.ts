@@ -4,19 +4,31 @@ import { veriYzRoadmaps } from "./veri-yz";
 import { altyapiRoadmaps } from "./altyapi";
 import { guvenlikRoadmaps } from "./guvenlik";
 import { uzmanlikRoadmaps } from "./uzmanlik";
+import { dilRoadmapsA } from "./diller";
+import { dilRoadmapsB } from "./diller-2";
 
 export type { Resource, ResourceKind, Roadmap, RoadmapCategory } from "./types";
 
 export const roadmaps: Roadmap[] = [
   ...gelistirmeRoadmaps,
+  ...dilRoadmapsA,
+  ...dilRoadmapsB,
   ...veriYzRoadmaps,
   ...altyapiRoadmaps,
   ...guvenlikRoadmaps,
   ...uzmanlikRoadmaps,
 ];
 
-export const categories: Record<RoadmapCategory, { label: string; blurb: string }> = {
+export type CategoryInfo = {
+  label: string;
+  blurb: string;
+  /** Yeni eklenen kategori — listede "Yeni" rozeti. Eskiyince kaldırın. */
+  fresh?: boolean;
+};
+
+export const categories: Record<RoadmapCategory, CategoryInfo> = {
   temel: { label: "Temeller", blurb: "Her alanın ortak zemini" },
+  diller: { label: "Programlama Dilleri", blurb: "Dil dil, adım adım: Python'dan Go'ya, Rust'tan SQL'e", fresh: true },
   gelistirme: { label: "Yazılım Geliştirme", blurb: "Web, mobil, oyun, gömülü ve daha fazlası" },
   "veri-yz": { label: "Veri ve Yapay Zekâ", blurb: "Analitikten büyük veriye, derin öğrenmeden LLM'e" },
   altyapi: { label: "Altyapı ve Bulut", blurb: "Sistem, ağ, DevOps, bulut ve veritabanı" },
@@ -26,12 +38,16 @@ export const categories: Record<RoadmapCategory, { label: string; blurb: string 
 
 export const categoryOrder: RoadmapCategory[] = [
   "temel",
+  "diller",
   "gelistirme",
   "veri-yz",
   "altyapi",
   "guvenlik",
   "uzmanlik",
 ];
+
+/** Liste sayfasının tepesinde öne çıkarılan haritalar. */
+export const spotlight: string[] = ["go", "python", "rust", "sql"];
 
 export const resourceKindLabel: Record<ResourceKind, string> = {
   kurs: "Kurs",
@@ -66,6 +82,11 @@ export const tracks: { title: string; goal: string; steps: string[] }[] = [
     title: "Yapay zekâ mühendisi",
     goal: "Model eğitmek ve LLM tabanlı ürünler geliştirmek.",
     steps: ["programlamaya-giris", "veri-bilimi", "yapay-zeka-makine-ogrenmesi", "yapay-zeka-muhendisligi", "mlops"],
+  },
+  {
+    title: "Go ile backend geliştirici",
+    goal: "Go ile hızlı, eşzamanlı servisler yazıp buluta taşımak.",
+    steps: ["programlamaya-giris", "go", "sql", "backend", "devops"],
   },
   {
     title: "Bulut ve DevOps mühendisi",
@@ -106,6 +127,9 @@ if (process.env.NODE_ENV !== "production") {
     for (const ref of [...(r.prerequisites ?? []), ...(r.related ?? [])]) {
       if (!slugs.has(ref)) console.warn(`[roadmaps] ${r.slug} → bilinmeyen harita: ${ref}`);
     }
+  }
+  for (const s of spotlight) {
+    if (!slugs.has(s)) console.warn(`[roadmaps] öne çıkan → bilinmeyen harita: ${s}`);
   }
   for (const t of tracks) {
     for (const s of t.steps) {

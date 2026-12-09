@@ -1,0 +1,127 @@
+/* Yol haritaları sayfalarının hareketi.
+   Kural: içerik JS'siz ve animasyonsuz da görünür kalır. Kaydırmaya bağlı
+   belirmeler yalnız tarayıcı destekliyorsa (animation-timeline) ve kullanıcı
+   hareket azaltma istemediyse çalışır; yoksa her şey olduğu gibi durur. */
+
+@keyframes rm-rise {
+  from { opacity: 0; transform: translateY(22px) scale(0.97); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes rm-draw { to { stroke-dashoffset: 0; } }
+@keyframes rm-flow { to { stroke-dashoffset: -1; } }
+@keyframes rm-pop {
+  0% { opacity: 0; transform: scale(0.3); }
+  70% { opacity: 1; transform: scale(1.15); }
+  100% { opacity: 1; transform: scale(1); }
+}
+@keyframes rm-fade-up {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes rm-ping {
+  0% { box-shadow: 0 0 0 0 rgba(var(--accent-rgb), 0.55); }
+  100% { box-shadow: 0 0 0 14px rgba(var(--accent-rgb), 0); }
+}
+@keyframes rm-grow { from { transform: scaleY(0); } to { transform: scaleY(1); } }
+@keyframes rm-sheen { to { background-position: 200% 0; } }
+@keyframes rm-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-5px); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .rm-reveal {
+      animation: rm-rise linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 45%;
+    }
+    .rm-rail-fill {
+      animation: rm-grow linear both;
+      animation-timeline: view();
+      animation-range: cover 15% cover 75%;
+    }
+  }
+}
+/* Destek yoksa ray dolu görünsün. */
+.rm-rail-fill { transform-origin: top; }
+
+/* ── Rota vitrini ─────────────────────────────────────────────────── */
+.rm-stage {
+  background:
+    radial-gradient(60% 120% at 50% 0%, rgba(var(--accent-rgb), 0.09), transparent 70%),
+    var(--bg-card);
+}
+.rm-path {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: rm-draw 1.8s linear forwards;
+}
+.rm-path-flow {
+  stroke-dasharray: 0.035 0.965;
+  animation: rm-flow 4.5s linear 1.8s infinite;
+  opacity: 0.9;
+}
+.rm-node {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: rm-pop 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation-delay: calc(var(--at) * 1.8s);
+}
+.rm-step {
+  animation: rm-fade-up 0.45s ease both;
+  animation-delay: calc(var(--at) * 1.8s + 0.1s);
+}
+
+/* ── Kartlar ──────────────────────────────────────────────────────── */
+.rm-card {
+  position: relative;
+  overflow: hidden;
+  transition: border-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+}
+.rm-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    260px circle at var(--mx, 50%) var(--my, 0%),
+    rgba(var(--accent-rgb), 0.16),
+    transparent 70%
+  );
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+}
+.rm-card:hover::before,
+.rm-card:focus-visible::before { opacity: 1; }
+.rm-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 36px -24px rgba(var(--accent-rgb), 0.7);
+}
+.rm-card > * { position: relative; }
+.rm-card .rm-icon { transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1); }
+.rm-card:hover .rm-icon { transform: scale(1.12) rotate(-6deg); }
+
+.rm-tile[aria-pressed="true"] {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.rm-badge {
+  background: linear-gradient(
+    100deg,
+    rgba(var(--accent-rgb), 0.16) 20%,
+    rgba(var(--accent-rgb), 0.42) 50%,
+    rgba(var(--accent-rgb), 0.16) 80%
+  );
+  background-size: 200% 100%;
+  animation: rm-sheen 2.8s linear infinite;
+}
+
+/* ── Detay ────────────────────────────────────────────────────────── */
+.rm-hero-icon { animation: rm-float 5s ease-in-out infinite; }
+.rm-hero-glow {
+  background: radial-gradient(closest-side, rgba(var(--accent-rgb), 0.16), transparent);
+}
+.rm-node-done { animation: rm-pop 0.45s cubic-bezier(0.22, 1, 0.36, 1), rm-ping 0.9s ease-out; }
+.rm-check-on { animation: rm-fade-up 0.25s ease; }
