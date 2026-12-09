@@ -24,7 +24,7 @@ export const metadata: Metadata = seoMeta({
   path: "/yol-haritalari",
   title: "Yol Haritaları — Yapay Zekâ, Programlama Dilleri, Siber Güvenlik",
   description:
-    "Adım adım yol haritaları: yapay zekâ mühendisliği; mühendis, gazeteci, kamu çalışanı, öğrenci ve daha fazlası için mesleğe göre yapay zekâ; Python, Go, Rust, JavaScript gibi 14 programlama dili; siber güvenlik, büyük veri, DevOps ve bulut. Her aşamada ücretsiz kaynaklar.",
+    "Adım adım yol haritaları: yapay zekâ ve LLM nasıl öğrenilir; akademisyen, öğretmen, hekim, hukukçu için yapay zekâ; Python, Go, Rust, JavaScript gibi 14 programlama dili; siber güvenlik, büyük veri, DevOps ve bulut. Her aşamada ücretsiz kaynaklar.",
   keywords: [
     "yazılım yol haritası",
     "roadmap",
@@ -32,7 +32,8 @@ export const metadata: Metadata = seoMeta({
     "go yol haritası",
     "python yol haritası",
     "yapay zeka nasıl öğrenilir",
-    "mesleğe göre yapay zeka",
+    "llm nasıl öğrenilir",
+    "akademisyenler için yapay zeka",
     "siber güvenlik yol haritası",
     "büyük veri yol haritası",
     "ücretsiz yazılım kursları",
@@ -113,8 +114,8 @@ export default function YolHaritalariPage() {
             Yapay zekâyı öğrenin, işinize yerleştirin
           </h2>
           <p className="mt-2 text-[var(--fg-muted)] max-w-2xl">
-            İster ürün geliştirin ister kendi mesleğinizde kullanın: sıralı aşamalar,
-            güvenli kullanım kuralları ve ücretsiz kaynaklarla.
+            Kod bilmeden başlayın: önce modelin nasıl çalıştığını ve nasıl iyi kullanılacağını
+            öğrenin, sonra kendi mesleğinize uygulayın.
           </p>
 
           <ul className="mt-6 grid gap-3 lg:grid-cols-3">

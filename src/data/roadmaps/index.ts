@@ -6,6 +6,7 @@ import { guvenlikRoadmaps } from "./guvenlik";
 import { uzmanlikRoadmaps } from "./uzmanlik";
 import { dilRoadmapsA } from "./diller";
 import { dilRoadmapsB } from "./diller-2";
+import { yzKullanimRoadmaps } from "./yz-kullanim";
 import { yzMeslekRoadmaps } from "./yz-meslekler";
 
 export type { Resource, ResourceKind, Roadmap, RoadmapCategory } from "./types";
@@ -14,6 +15,7 @@ export const roadmaps: Roadmap[] = [
   ...gelistirmeRoadmaps,
   ...dilRoadmapsA,
   ...dilRoadmapsB,
+  ...yzKullanimRoadmaps,
   ...veriYzRoadmaps,
   ...altyapiRoadmaps,
   ...guvenlikRoadmaps,
@@ -36,7 +38,7 @@ export const categories: Record<RoadmapCategory, CategoryInfo> = {
   altyapi: { label: "Altyapı ve Bulut", blurb: "Sistem, ağ, DevOps, bulut ve veritabanı" },
   guvenlik: { label: "Siber Güvenlik", blurb: "Kırmızı takım, mavi takım, adli bilişim, GRC" },
   uzmanlik: { label: "Kıdemli Roller", blurb: "Mimari ve liderlik" },
-  sektorel: { label: "Mesleğe Göre Yapay Zekâ", blurb: "Mühendisten çiftçiye, gazeteciden öğrenciye meslek meslek", fresh: true },
+  sektorel: { label: "Mesleğe Göre Yapay Zekâ", blurb: "Akademisyenden çiftçiye, hekimden gazeteciye meslek meslek", fresh: true },
 };
 
 export const categoryOrder: RoadmapCategory[] = [
@@ -52,10 +54,10 @@ export const categoryOrder: RoadmapCategory[] = [
 
 /** Liste sayfasının tepesindeki yapay zekâ vitrini. İlki büyük kart. */
 export const spotlight: string[] = [
+  "llm-ogrenme",
+  "akademisyenler-icin-yapay-zeka",
+  "claude-skills",
   "yapay-zeka-muhendisligi",
-  "ogrenciler-icin-yapay-zeka",
-  "muhendisler-icin-yapay-zeka",
-  "kamu-calisanlari-icin-yapay-zeka",
 ];
 
 export const resourceKindLabel: Record<ResourceKind, string> = {
@@ -72,6 +74,11 @@ export const resourceKindLabel: Record<ResourceKind, string> = {
  * hedefi etrafında sıraya diziyor.
  */
 export const tracks: { title: string; goal: string; steps: string[] }[] = [
+  {
+    title: "Yapay zekâyı işinde kullanan uzman",
+    goal: "Kod yazmadan yapay zekâyı mesleğinize yerleştirmek.",
+    steps: ["llm-ogrenme", "akademisyenler-icin-yapay-zeka", "claude-skills"],
+  },
   {
     title: "Yapay zekâ mühendisi",
     goal: "Model eğitmek ve LLM tabanlı ürünler geliştirmek.",

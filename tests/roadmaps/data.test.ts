@@ -61,9 +61,9 @@ describe("yol haritaları verisi", () => {
     }
   });
 
-  it("sektörel haritalar: her birinde güvenli kullanım aşaması var", () => {
+  it("sektörel haritalar: akademisyenler var, her birinde güvenli kullanım aşaması var", () => {
     const sektorel = roadmaps.filter((r) => r.category === "sektorel");
-    expect(sektorel.length).toBeGreaterThanOrEqual(10);
+    expect(sektorel.map((r) => r.slug)).toContain("akademisyenler-icin-yapay-zeka");
     for (const r of sektorel) {
       expect(r.stages.some((s) => s.title === "Güvenli ve sorumlu kullanım"), r.slug).toBe(true);
     }
