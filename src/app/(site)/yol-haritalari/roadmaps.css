@@ -125,3 +125,37 @@
 }
 .rm-node-done { animation: rm-pop 0.45s cubic-bezier(0.22, 1, 0.36, 1), rm-ping 0.9s ease-out; }
 .rm-check-on { animation: rm-fade-up 0.25s ease; }
+
+/* ── Yapay zekâ vitrini ───────────────────────────────────────────── */
+@keyframes rm-orbit { to { transform: rotate(360deg); } }
+.rm-ai {
+  background:
+    radial-gradient(70% 90% at 0% 0%, rgba(var(--accent-rgb), 0.14), transparent 65%),
+    var(--bg-card);
+  box-shadow: 0 0 60px -30px rgba(var(--accent-rgb), 0.8);
+}
+.rm-ai-orbit {
+  position: absolute;
+  width: 420px;
+  height: 420px;
+  inset-inline-end: -150px;
+  top: -190px;
+  border-radius: 9999px;
+  border: 1px solid rgba(var(--accent-rgb), 0.22);
+  box-shadow: 0 0 0 46px rgba(var(--accent-rgb), 0.03), inset 0 0 0 46px rgba(var(--accent-rgb), 0.03);
+  animation: rm-orbit 14s linear infinite;
+  pointer-events: none;
+}
+/* Yörüngede dönen nokta */
+.rm-ai-orbit::after {
+  content: "";
+  position: absolute;
+  bottom: -5px;
+  left: 50%;
+  width: 9px;
+  height: 9px;
+  margin-left: -4.5px;
+  border-radius: 9999px;
+  background: var(--accent);
+  box-shadow: 0 0 14px 3px rgba(var(--accent-rgb), 0.8);
+}

@@ -147,7 +147,7 @@ export function RoadmapExplorer({
             type="search"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            placeholder="Dil, alan ya da araç ara: Go, Python, pentest, Spark, Kubernetes…"
+            placeholder="Dil, alan ya da araç ara: Go, Python, LLM, pentest, Spark…"
             className="w-full rounded-md border border-[var(--border)] bg-[var(--bg-card)] pl-10 pr-4 py-3 text-sm text-[var(--fg)] placeholder:text-[var(--fg-subtle)] focus:outline-none focus:border-[var(--accent)]"
           />
         </label>

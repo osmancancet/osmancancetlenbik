@@ -30,24 +30,29 @@ export const categories: Record<RoadmapCategory, CategoryInfo> = {
   temel: { label: "Temeller", blurb: "Her alanın ortak zemini" },
   diller: { label: "Programlama Dilleri", blurb: "Dil dil, adım adım: Python'dan Go'ya, Rust'tan SQL'e", fresh: true },
   gelistirme: { label: "Yazılım Geliştirme", blurb: "Web, mobil, oyun, gömülü ve daha fazlası" },
-  "veri-yz": { label: "Veri ve Yapay Zekâ", blurb: "Analitikten büyük veriye, derin öğrenmeden LLM'e" },
+  "veri-yz": { label: "Yapay Zekâ ve Veri", blurb: "LLM'den derin öğrenmeye, analitikten büyük veriye" },
   altyapi: { label: "Altyapı ve Bulut", blurb: "Sistem, ağ, DevOps, bulut ve veritabanı" },
   guvenlik: { label: "Siber Güvenlik", blurb: "Kırmızı takım, mavi takım, adli bilişim, GRC" },
   uzmanlik: { label: "Kıdemli Roller", blurb: "Mimari ve liderlik" },
 };
 
 export const categoryOrder: RoadmapCategory[] = [
-  "temel",
-  "diller",
-  "gelistirme",
   "veri-yz",
+  "diller",
+  "temel",
+  "gelistirme",
   "altyapi",
   "guvenlik",
   "uzmanlik",
 ];
 
-/** Liste sayfasının tepesinde öne çıkarılan haritalar. */
-export const spotlight: string[] = ["go", "python", "rust", "sql"];
+/** Liste sayfasının tepesindeki yapay zekâ vitrini. İlki büyük kart. */
+export const spotlight: string[] = [
+  "yapay-zeka-muhendisligi",
+  "yapay-zeka-makine-ogrenmesi",
+  "veri-bilimi",
+  "mlops",
+];
 
 export const resourceKindLabel: Record<ResourceKind, string> = {
   kurs: "Kurs",
@@ -64,6 +69,11 @@ export const resourceKindLabel: Record<ResourceKind, string> = {
  */
 export const tracks: { title: string; goal: string; steps: string[] }[] = [
   {
+    title: "Yapay zekâ mühendisi",
+    goal: "Model eğitmek ve LLM tabanlı ürünler geliştirmek.",
+    steps: ["programlamaya-giris", "veri-bilimi", "yapay-zeka-makine-ogrenmesi", "yapay-zeka-muhendisligi", "mlops"],
+  },
+  {
     title: "Sıfırdan web geliştiriciye",
     goal: "İlk işinizi frontend ya da full stack geliştirici olarak almak.",
     steps: ["programlamaya-giris", "frontend", "backend", "full-stack"],
@@ -77,11 +87,6 @@ export const tracks: { title: string; goal: string; steps: string[] }[] = [
     title: "Büyük veri mühendisi",
     goal: "Terabaytlık veriyi işleyen platformlar kurmak.",
     steps: ["veri-analisti", "veri-muhendisligi", "bulut-bilisim", "buyuk-veri"],
-  },
-  {
-    title: "Yapay zekâ mühendisi",
-    goal: "Model eğitmek ve LLM tabanlı ürünler geliştirmek.",
-    steps: ["programlamaya-giris", "veri-bilimi", "yapay-zeka-makine-ogrenmesi", "yapay-zeka-muhendisligi", "mlops"],
   },
   {
     title: "Go ile backend geliştirici",

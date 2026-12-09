@@ -22,9 +22,9 @@ import "./roadmaps.css";
 
 export const metadata: Metadata = seoMeta({
   path: "/yol-haritalari",
-  title: "Yol Haritaları — Programlama Dilleri, Yapay Zekâ, Siber Güvenlik",
+  title: "Yol Haritaları — Yapay Zekâ, Programlama Dilleri, Siber Güvenlik",
   description:
-    "Adım adım yol haritaları: Python, Go, Rust, JavaScript gibi 14 programlama dili; yapay zekâ, siber güvenlik, büyük veri, DevOps ve bulut. Her aşamada ücretsiz kaynaklar.",
+    "Adım adım yol haritaları: yapay zekâ mühendisliği, makine öğrenmesi ve veri bilimi; Python, Go, Rust, JavaScript gibi 14 programlama dili; siber güvenlik, büyük veri, DevOps ve bulut. Her aşamada ücretsiz kaynaklar.",
   keywords: [
     "yazılım yol haritası",
     "roadmap",
@@ -76,7 +76,7 @@ export default function YolHaritalariPage() {
     <PageShell
       eyebrow="Yol Haritaları"
       title="Nereden başlamalı?"
-      subtitle="Dil dil, alan alan adım adım yol haritaları: hangi konuyu hangi sırayla öğreneceğiniz, her aşamada ne inşa edeceğiniz, hangi kaynakların işe yaradığı. İlerlemenizi işaretleyebilirsiniz — kayıt yalnızca tarayıcınızda tutulur."
+      subtitle="Yapay zekâdan programlama dillerine, alan alan adım adım yol haritaları: hangi konuyu hangi sırayla öğreneceğiniz, her aşamada ne inşa edeceğiniz, hangi kaynakların işe yaradığı. İlerlemenizi işaretleyebilirsiniz — kayıt yalnızca tarayıcınızda tutulur."
     >
       <script
         type="application/ld+json"
@@ -101,34 +101,67 @@ export default function YolHaritalariPage() {
         ))}
       </dl>
 
-      <section aria-labelledby="one-cikanlar" className="mb-16">
-        <h2 id="one-cikanlar" className="flex items-center gap-2 text-xs font-mono uppercase tracking-wider text-[var(--fg-subtle)] mb-3">
-          <Sparkles className="w-3.5 h-3.5 text-[var(--accent)]" />
-          Yeni eklenenler
-        </h2>
-        <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-          {featured.map((r) => (
-            <li key={r.slug}>
-              <Link
-                href={`/yol-haritalari/${r.slug}`}
-                className="group rm-card card rounded-lg p-4 h-full flex items-start gap-3 hover:border-[var(--accent)]/40"
-              >
-                <span className="rm-icon grid place-items-center w-9 h-9 shrink-0 rounded-md border border-[var(--border-strong)] bg-[var(--accent-soft)]">
-                  <RoadmapIcon name={r.icon} className="w-4 h-4 text-[var(--accent)]" />
-                </span>
-                <span className="min-w-0">
-                  <span className="flex items-center gap-1 text-sm font-semibold text-[var(--fg)] group-hover:text-[var(--accent)] transition-colors">
-                    {r.title}
-                    <ArrowUpRight className="w-3.5 h-3.5 shrink-0 text-[var(--fg-subtle)] group-hover:text-[var(--accent)]" />
+      <section aria-labelledby="yz-vitrin" className="rm-ai relative mb-16 rounded-2xl border border-[var(--border-strong)] p-5 sm:p-8 overflow-hidden">
+        <div aria-hidden className="rm-ai-orbit" />
+        <div className="relative">
+          <div className="inline-flex items-center gap-2 text-xs uppercase tracking-[0.18em] text-[var(--accent)] font-mono mb-3">
+            <Sparkles className="w-3.5 h-3.5" />
+            Öne çıkan
+          </div>
+          <h2 id="yz-vitrin" className="text-2xl md:text-3xl font-semibold tracking-tight text-[var(--fg)]">
+            Yapay zekâyı adım adım öğrenin
+          </h2>
+          <p className="mt-2 text-[var(--fg-muted)] max-w-2xl">
+            LLM tabanlı ürünlerden model eğitmeye ve üretime taşımaya: yapay zekâ
+            haritaları sıralı aşamalar ve ücretsiz kaynaklarla.
+          </p>
+
+          <ul className="mt-6 grid gap-3 lg:grid-cols-3">
+            {featured.map((r, i) => (
+              <li key={r.slug} className={i === 0 ? "lg:row-span-3 lg:col-span-1" : "lg:col-span-2"}>
+                <Link
+                  href={`/yol-haritalari/${r.slug}`}
+                  className={`group rm-card card rounded-xl h-full flex gap-4 hover:border-[var(--accent)]/50 ${
+                    i === 0 ? "p-6 flex-col justify-between border-[var(--accent)]/40" : "p-4 items-center"
+                  }`}
+                >
+                  <span
+                    className={`rm-icon grid place-items-center shrink-0 rounded-lg border border-[var(--border-strong)] bg-[var(--accent-soft)] ${
+                      i === 0 ? "w-14 h-14" : "w-10 h-10"
+                    }`}
+                  >
+                    <RoadmapIcon name={r.icon} className={`text-[var(--accent)] ${i === 0 ? "w-6 h-6" : "w-4 h-4"}`} />
                   </span>
-                  <span className="block text-xs text-[var(--fg-muted)] mt-1 leading-snug">
-                    {r.duration} · {r.stages.length} aşama
+                  <span className="min-w-0 flex-1">
+                    {i === 0 && (
+                      <span className="rm-badge inline-block text-[10px] font-mono uppercase tracking-wider px-1.5 py-0.5 rounded text-[var(--accent)] mb-2">
+                        Buradan başlayın
+                      </span>
+                    )}
+                    <span
+                      className={`block font-semibold text-[var(--fg)] group-hover:text-[var(--accent)] transition-colors ${
+                        i === 0 ? "text-xl" : "text-sm"
+                      }`}
+                    >
+                      {r.title}
+                    </span>
+                    <span className={`block text-[var(--fg-muted)] mt-1 leading-snug ${i === 0 ? "text-sm" : "text-xs"}`}>
+                      {r.summary}
+                    </span>
+                    <span className="block text-[11px] font-mono text-[var(--fg-subtle)] mt-2">
+                      {r.level} · {r.duration} · {r.stages.length} aşama
+                    </span>
                   </span>
-                </span>
-              </Link>
-            </li>
-          ))}
-        </ul>
+                  <ArrowUpRight
+                    className={`w-4 h-4 shrink-0 text-[var(--fg-subtle)] group-hover:text-[var(--accent)] transition-colors ${
+                      i === 0 ? "absolute! top-5 end-5" : ""
+                    }`}
+                  />
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
       </section>
 
       <RouteShowcase tracks={showcase} />
