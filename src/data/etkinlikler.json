@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T06:48:31+03:00",
+  "updatedAt": "2026-12-10T06:42:54+03:00",
   "events": [
     {
       "id": "game-off-2026",
@@ -364,23 +364,6 @@
       "deadline": "2026-12-12",
       "eventDate": "Son teslim 11 Aralık 2026 (TSİ 12 Aralık 05.00)",
       "summary": "Neo4j'nin yapay zekâ ajanları için açık kaynak gömülü veritabanı Relate ile bağlantılı veriyi kullanan projeler geliştirilen bir aylık çevrim içi hackathon. Çizge veritabanı ve YZ ajanlarıyla uğraşmak isteyen veri öğrencileri için iyi bir pratik; reşit olan herkes katılabiliyor.",
-      "firstSeen": "2026-11-14"
-    },
-    {
-      "id": "gazi-ai-tech-2026",
-      "name": "GAZİ AI TECH 2026 Yapay Zekâ Festivali ve Fikir Yarışması",
-      "type": "YZ Yarışması",
-      "audience": [
-        "Öğrenci"
-      ],
-      "organizer": "Gazi Üniversitesi Yapay Zekâ Merkezi",
-      "location": "Ankara, Gazi Üniversitesi Rektörlüğü Mimar Kemaleddin Salonu",
-      "online": false,
-      "prize": "1.: 50.000 TL; 2.: 30.000 TL; 3.: 20.000 TL",
-      "url": "https://ai.gazi.edu.tr/GAZI_AI_TECH_2026.html",
-      "deadline": "2026-11-25",
-      "eventDate": "Son başvuru 25 Kasım 2026 23.59; finalistler 27 Kasım'da açıklanacak; sergi, final sunumları ve ödül töreni 4 Aralık 2026",
-      "summary": "Gazi Üniversitesi'nin 100. yıl etkinlikleri kapsamındaki yapay zekâ fikir yarışması; Türkiye'deki tüm üniversitelerin ön lisans ve lisans öğrencileri en fazla 5 kişilik takımlarla ücretsiz başvurabiliyor. Sağlık, eğitim, akıllı şehirler, sürdürülebilirlik gibi her alandan YZ proje fikri kabul edildiği için ön lisans takımlarına çok uygun.",
       "firstSeen": "2026-11-14"
     },
     {
@@ -875,6 +858,23 @@
       "eventDate": "Başvurular 8-28 Şubat 2027 (son teslim 28 Şubat 23.59 PST = TSİ 1 Mart 10.59)",
       "summary": "Apple'ın öğrencilere yönelik yıllık kodlama yarışması: Swift ile hazırlanan bir uygulama (app playground) bireysel olarak gönderiliyor, grup çalışması kabul edilmiyor. Bir eğitim kurumuna kayıtlı (veya son 90 günde mezun olmuş) 13 yaş üstü öğrenciler ücretsiz katılabiliyor; başvurular şubatta açılacağı için hazırlığa şimdiden başlamak mümkün.",
       "firstSeen": "2026-12-09"
+    },
+    {
+      "id": "united-hacks-v8-2027",
+      "name": "United Hacks V8",
+      "type": "Hackathon",
+      "audience": [
+        "Öğrenci"
+      ],
+      "organizer": "Hack United (Devpost)",
+      "location": "Çevrim içi",
+      "online": true,
+      "prize": "Toplam 18.700 $ değerinde ödül (genel ve tema birincilikleri 250 $, sponsor kategorisi 5.000 $, en iyi sunum ve bireysel proje ödülleri)",
+      "url": "https://unitedhacksv8.devpost.com/",
+      "deadline": "2027-01-10",
+      "eventDate": "8-10 Ocak 2027 (açılış 8 Ocak 19.00 EST = TSİ 9 Ocak 03.00; son teslim 10 Ocak 12.00 EST = TSİ 20.00)",
+      "summary": "Hack United'ın yalnızca öğrencilere açık (13 yaş ve üzeri), çevrim içi hafta sonu hackathonu; proje geliştirmenin yanında sunum becerisi de puanlanıyor. Kayıt Devpost üzerinden yapılıyor; kısa süresi ve küçük ödül kategorileriyle ilk kez hackathona katılacak takımlar için uygun bir başlangıç.",
+      "firstSeen": "2026-12-10"
     }
   ]
 }
