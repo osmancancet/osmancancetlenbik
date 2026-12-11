@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T06:42:54+03:00",
+  "updatedAt": "2026-12-11T06:47:34+03:00",
   "events": [
     {
       "id": "game-off-2026",
@@ -146,23 +146,6 @@
       "eventDate": "Değerlendirme dönemi 10-31 Ocak 2027 (bazı görevlerde daha erken bitebilir); makale teslimi Şubat 2027 (taslak takvim)",
       "summary": "11 NLP paylaşılan görevi (ör. LGBTQIA+ nefret söylemi, haber çerçeveleme, ajan risk değerlendirmesi, araç çağırma); sistem makalesi yayını için akademisyen ve lisansüstü öğrencilere uygun.",
       "firstSeen": "2026-10-12"
-    },
-    {
-      "id": "yazgit-yapay-zeka-hackathonu-2026",
-      "name": "YAZGİT Yapay Zekâ Hackathonu 2026",
-      "type": "Hackathon",
-      "audience": [
-        "Öğrenci"
-      ],
-      "organizer": "Ankara Üniversitesi Yapay Zekâ ve Görüntü İşleme Topluluğu (YAZGİT)",
-      "location": "Ankara (Ankara Üniversitesi Gölbaşı 50. Yıl Yerleşkesi, Jeoloji Müzesi)",
-      "online": false,
-      "prize": "",
-      "url": "https://yazgit.com/hackathon",
-      "deadline": "2026-11-26",
-      "eventDate": "11-12 Aralık 2026",
-      "summary": "Ön lisans ve lisans öğrencilerine açık, 2-4 kişilik takımlarla katılınan yüz yüze yapay zekâ hackathonu; ön lisans öğrencilerini de kabul ettiği için program öğrencileri için doğrudan uygun.",
-      "firstSeen": "2026-11-13"
     },
     {
       "id": "build-hybrid-ai-2026",
@@ -875,6 +858,24 @@
       "eventDate": "8-10 Ocak 2027 (açılış 8 Ocak 19.00 EST = TSİ 9 Ocak 03.00; son teslim 10 Ocak 12.00 EST = TSİ 20.00)",
       "summary": "Hack United'ın yalnızca öğrencilere açık (13 yaş ve üzeri), çevrim içi hafta sonu hackathonu; proje geliştirmenin yanında sunum becerisi de puanlanıyor. Kayıt Devpost üzerinden yapılıyor; kısa süresi ve küçük ödül kategorileriyle ilk kez hackathona katılacak takımlar için uygun bir başlangıç.",
       "firstSeen": "2026-12-10"
+    },
+    {
+      "id": "bitsctf-2027",
+      "name": "BITSCTF 2027",
+      "type": "CTF",
+      "audience": [
+        "Öğrenci",
+        "Mezun"
+      ],
+      "organizer": "BITSkrieg (BITS Goa, Hindistan)",
+      "location": "Çevrim içi",
+      "online": true,
+      "prize": "",
+      "url": "https://ctftime.org/event/3533",
+      "deadline": "2027-02-07",
+      "eventDate": "5-7 Şubat 2027 (TSİ 5 Şubat 09.30 – 7 Şubat 09.30, 48 saat)",
+      "summary": "BITS Goa'nın Quark teknoloji festivali kapsamındaki yıllık Jeopardy CTF'i (CTFtime ağırlığı 28,32); tamamen çevrim içi, takım boyutu sınırsız ve her seviyeye açık olduğu için CTF'e yeni başlayan öğrenci takımları için uygun bir pratik fırsatı.",
+      "firstSeen": "2026-12-11"
     }
   ]
 }
