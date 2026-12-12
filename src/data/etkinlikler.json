@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T06:47:34+03:00",
+  "updatedAt": "2026-12-12T06:47:03+03:00",
   "events": [
     {
       "id": "game-off-2026",
@@ -876,6 +876,25 @@
       "eventDate": "5-7 Şubat 2027 (TSİ 5 Şubat 09.30 – 7 Şubat 09.30, 48 saat)",
       "summary": "BITS Goa'nın Quark teknoloji festivali kapsamındaki yıllık Jeopardy CTF'i (CTFtime ağırlığı 28,32); tamamen çevrim içi, takım boyutu sınırsız ve her seviyeye açık olduğu için CTF'e yeni başlayan öğrenci takımları için uygun bir pratik fırsatı.",
       "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "godot-wild-jam-100-2026",
+      "name": "Godot Wild Jam #100",
+      "type": "Game Jam",
+      "audience": [
+        "Öğrenci",
+        "Mezun",
+        "Akademisyen"
+      ],
+      "organizer": "Godot Wild Jam",
+      "location": "Çevrim içi",
+      "online": true,
+      "prize": "",
+      "url": "https://itch.io/jam/godot-wild-jam-100",
+      "deadline": "2026-12-20",
+      "eventDate": "11-20 Aralık 2026 (teslim 20 Aralık 21.00 UTC = TSİ 21 Aralık 00.00); ardından 1 hafta oylama",
+      "summary": "Godot oyun motoruyla her ay düzenlenen topluluk jam'inin 100. sayısı; tema açıklandı, 9 günde tek başına veya en çok 5 kişilik takımla oyun geliştirilip itch.io'ya yükleniyor. Herkese açık ve başlangıç seviyesine uygun; oyun jam süresinde yapılmalı, yapay zekâ üretimi içerik yasak.",
+      "firstSeen": "2026-12-12"
     }
   ]
 }
