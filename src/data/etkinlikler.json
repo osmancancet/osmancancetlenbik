@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T06:47:03+03:00",
+  "updatedAt": "2026-12-13T06:40:42+03:00",
   "events": [
     {
       "id": "game-off-2026",
@@ -71,24 +71,6 @@
       "deadline": "2027-02-21",
       "eventDate": "14-21 Şubat 2027 (teslim 21 Şubat 14.00 TSİ)",
       "summary": "Dünyanın en popüler çevrim içi game jam'lerinden biri; bir haftalık formatıyla öğrenci oyun geliştirme kulüpleri için uygun.",
-      "firstSeen": "2026-10-12"
-    },
-    {
-      "id": "lakectf-quals-2026",
-      "name": "LakeCTF Quals 26-27",
-      "type": "CTF",
-      "audience": [
-        "Öğrenci",
-        "Akademisyen"
-      ],
-      "organizer": "EPFL",
-      "location": "Çevrim içi",
-      "online": true,
-      "prize": "Akademik kategoride ilk 10 takım konaklaması karşılanarak finale davet",
-      "url": "https://lakectf.epfl.ch/",
-      "deadline": "2026-11-28",
-      "eventDate": "27-28 Kasım 2026 (TSİ 27 Kasım 21.00 – 28 Kasım 21.00)",
-      "summary": "Akademik takımlar için ayrı sıralaması olan çevrim içi Jeopardy CTF; üniversite CTF takımları finale davet şansı yakalayabiliyor, öğretim elemanı danışmanlığındaki takımlar için ideal.",
       "firstSeen": "2026-10-12"
     },
     {
@@ -895,6 +877,40 @@
       "eventDate": "11-20 Aralık 2026 (teslim 20 Aralık 21.00 UTC = TSİ 21 Aralık 00.00); ardından 1 hafta oylama",
       "summary": "Godot oyun motoruyla her ay düzenlenen topluluk jam'inin 100. sayısı; tema açıklandı, 9 günde tek başına veya en çok 5 kişilik takımla oyun geliştirilip itch.io'ya yükleniyor. Herkese açık ve başlangıç seviyesine uygun; oyun jam süresinde yapılmalı, yapay zekâ üretimi içerik yasak.",
       "firstSeen": "2026-12-12"
+    },
+    {
+      "id": "ryze-hacks-2026",
+      "name": "Ryze Hacks 2026",
+      "type": "Hackathon",
+      "audience": [
+        "Öğrenci"
+      ],
+      "organizer": "Ryze (Devpost)",
+      "location": "Çevrim içi",
+      "online": true,
+      "prize": "3.260+ ABD doları değerinde ödül (yaş gruplarına ve temalara göre)",
+      "url": "https://ryzehacks.devpost.com/",
+      "deadline": "2026-12-18",
+      "eventDate": "10-17 Aralık 2026 (son teslim 17 Aralık 23.45 PST = TSİ 18 Aralık 10.45)",
+      "summary": "Odaklanma, öğrenme ve öğrenci yaşamı temalı ücretsiz çevrim içi öğrenci hackathonu; 13-22 yaş arası öğrenciler tek başına veya en fazla 4 kişilik takımla katılabiliyor. 19-22 yaş lisans/ön lisans kategorisi ve eğitimde yapay zekâ teması, kısa sürede proje çıkarmak isteyen takımlar için uygun.",
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "syntax-hacks-2026",
+      "name": "Syntax Hacks 2026",
+      "type": "Hackathon",
+      "audience": [
+        "Öğrenci"
+      ],
+      "organizer": "Syntax Hacks Team (Devpost)",
+      "location": "Çevrim içi",
+      "online": true,
+      "prize": "Sponsor ödülleri (alan adı, CodeCrafters üyeliği vb.); büyük ödüller açıklanacak",
+      "url": "https://syntax-hacks-2026.devpost.com/",
+      "deadline": "2027-01-17",
+      "eventDate": "14 Aralık 2026 – 17 Ocak 2027 (teslim saati resmi sayfada belirtilmemiş)",
+      "summary": "Serbest temalı, ücretsiz çevrim içi öğrenci hackathonu; 13 yaş üstü lise ve üniversite öğrencileri katılabiliyor. Bir ayı aşan süresi ve konu serbestliği sayesinde ilk kez hackathona katılacak öğrenciler için rahat bir başlangıç.",
+      "firstSeen": "2026-12-13"
     }
   ]
 }
