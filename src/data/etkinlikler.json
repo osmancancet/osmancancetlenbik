@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T06:41:58+03:00",
+  "updatedAt": "2026-12-16T06:43:49+03:00",
   "events": [
     {
       "id": "game-off-2026",
@@ -128,24 +128,6 @@
       "eventDate": "Değerlendirme dönemi 10-31 Ocak 2027 (bazı görevlerde daha erken bitebilir); makale teslimi Şubat 2027 (taslak takvim)",
       "summary": "11 NLP paylaşılan görevi (ör. LGBTQIA+ nefret söylemi, haber çerçeveleme, ajan risk değerlendirmesi, araç çağırma); sistem makalesi yayını için akademisyen ve lisansüstü öğrencilere uygun.",
       "firstSeen": "2026-10-12"
-    },
-    {
-      "id": "build-hybrid-ai-2026",
-      "name": "#BuildHybridAI 2026 (Firebase AI Logic Hackathon)",
-      "type": "Hackathon",
-      "audience": [
-        "Öğrenci",
-        "Mezun"
-      ],
-      "organizer": "Google (Devpost)",
-      "location": "Çevrim içi",
-      "online": true,
-      "prize": "Toplam 30.000 USD",
-      "url": "https://firebasehybridaihackathon.devpost.com/",
-      "deadline": "2026-12-01",
-      "eventDate": "11 Kasım – 30 Kasım 2026 (son teslim TSİ 1 Aralık 01.00)",
-      "summary": "Firebase AI Logic ile cihaz üzerinde çalışıp gerektiğinde buluta geçen üretken YZ uygulamaları (web, Android, iOS) geliştirme yarışması; reşit olan herkese açık, mobil/web geliştiren öğrenciler için uygun.",
-      "firstSeen": "2026-11-13"
     },
     {
       "id": "kiroween-2026",
@@ -894,6 +876,43 @@
       "eventDate": "14 Aralık 2026 – 17 Ocak 2027 (son teslim 17 Ocak 17.00 EST = TSİ 18 Ocak 01.00)",
       "summary": "Serbest temalı, ücretsiz çevrim içi öğrenci hackathonu; 13 yaş üstü lise ve üniversite öğrencileri katılabiliyor. Bir ayı aşan süresi ve konu serbestliği sayesinde ilk kez hackathona katılacak öğrenciler için rahat bir başlangıç.",
       "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "mlh-global-hack-week-beginners-2027",
+      "name": "MLH Global Hack Week: Beginners Week",
+      "type": "Diğer",
+      "audience": [
+        "Öğrenci",
+        "Mezun",
+        "Akademisyen"
+      ],
+      "organizer": "Major League Hacking (MLH)",
+      "location": "Çevrim içi",
+      "online": true,
+      "prize": "",
+      "url": "https://ghw.mlh.com/",
+      "deadline": "2027-01-15",
+      "eventDate": "8-15 Ocak 2027",
+      "summary": "MLH'nin bir hafta süren çevrim içi Global Hack Week serisinin yeni başlayanlara ayrılmış haftası: canlı oturumlar ve günlük görevlerle temel yazılım becerileri adım adım geliştiriliyor. Kayıt resmi sayfadan yapılıyor; hackathon dünyasına ilk kez girecek ön lisans öğrencileri için iyi bir başlangıç.",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "id": "ehax-ctf-2027",
+      "name": "EHAX CTF 2027",
+      "type": "CTF",
+      "audience": [
+        "Öğrenci",
+        "Mezun"
+      ],
+      "organizer": "EHAX (Hindistan)",
+      "location": "Çevrim içi",
+      "online": true,
+      "prize": "",
+      "url": "https://ctftime.org/event/3522",
+      "deadline": "2027-02-28",
+      "eventDate": "27-28 Şubat 2027 (TSİ 27 Şubat 09.30 – 28 Şubat 21.30, 36 saat)",
+      "summary": "EHAX takımının düzenlediği çevrim içi Jeopardy CTF'i (CTFtime ağırlığı 31,47); takım boyutu sınırı yok, ödüller henüz açıklanmadı. 36 saatlik süresiyle öğrenci takımlarının hafta sonu pratik yapması için uygun.",
+      "firstSeen": "2026-12-16"
     }
   ]
 }
