@@ -1,24 +1,6 @@
 {
-  "updatedAt": "2026-12-16T06:43:49+03:00",
+  "updatedAt": "2026-12-17T06:42:58+03:00",
   "events": [
-    {
-      "id": "game-off-2026",
-      "name": "GitHub Game Off 2026",
-      "type": "Game Jam",
-      "audience": [
-        "Öğrenci",
-        "Mezun"
-      ],
-      "organizer": "GitHub (itch.io)",
-      "location": "Çevrim içi",
-      "online": true,
-      "prize": "",
-      "url": "https://itch.io/jam/game-off-2026",
-      "deadline": "2026-12-02",
-      "eventDate": "1 Kasım – 1 Aralık 2026 (son teslim 1 Aralık 13.37 PST = TSİ 2 Aralık 00.37)",
-      "summary": "Bir ay süren, açık kaynak kodlu oyun geliştirme maratonu; herhangi bir dil veya motorla katılınabiliyor, oyun geliştirmeye ilgili öğrenciler için düşük eşikli ve portfolyo dostu.",
-      "firstSeen": "2026-10-12"
-    },
     {
       "id": "mitre-ectf-2027",
       "name": "MITRE Embedded CTF (eCTF) 2027",
