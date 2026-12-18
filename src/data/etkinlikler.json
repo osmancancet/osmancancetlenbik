@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T06:42:58+03:00",
+  "updatedAt": "2026-12-18T06:42:20+03:00",
   "events": [
     {
       "id": "mitre-ectf-2027",
@@ -895,6 +895,43 @@
       "eventDate": "27-28 Şubat 2027 (TSİ 27 Şubat 09.30 – 28 Şubat 21.30, 36 saat)",
       "summary": "EHAX takımının düzenlediği çevrim içi Jeopardy CTF'i (CTFtime ağırlığı 31,47); takım boyutu sınırı yok, ödüller henüz açıklanmadı. 36 saatlik süresiyle öğrenci takımlarının hafta sonu pratik yapması için uygun.",
       "firstSeen": "2026-12-16"
+    },
+    {
+      "id": "mlh-global-hack-week-agents-2027",
+      "name": "MLH Global Hack Week: Agents Week",
+      "type": "Diğer",
+      "audience": [
+        "Öğrenci",
+        "Mezun",
+        "Akademisyen"
+      ],
+      "organizer": "Major League Hacking (MLH)",
+      "location": "Çevrim içi",
+      "online": true,
+      "prize": "",
+      "url": "https://ghw.mlh.com/",
+      "deadline": "2027-02-11",
+      "eventDate": "5-11 Şubat 2027",
+      "summary": "MLH'nin bir hafta süren ücretsiz çevrim içi Global Hack Week serisinin yapay zekâ ajanlarına ayrılmış haftası; herkese açık. Canlı oturumlar ve günlük görevlerle ilerlediği için yapay zekâya ilgi duyan öğrenciler kendi hızında katılabilir.",
+      "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "gmtk-game-jam-2027",
+      "name": "GMTK Game Jam 2027",
+      "type": "Game Jam",
+      "audience": [
+        "Öğrenci",
+        "Mezun"
+      ],
+      "organizer": "Game Maker's Toolkit (itch.io)",
+      "location": "Çevrim içi",
+      "online": true,
+      "prize": "",
+      "url": "https://itch.io/jam/gmtk-2027",
+      "deadline": "2027-08-15",
+      "eventDate": "11-15 Ağustos 2027 (itch.io'ya göre teslim penceresi 11 Ağustos 17.00 – 15 Ağustos 17.00; saat dilimi sayfada belirtilmemiş)",
+      "summary": "Game Maker's Toolkit'in düzenlediği, dünyanın en büyük çevrim içi game jam'lerinden biri; her yaştan ve her ülkeden herkes katılabiliyor, takım boyutu sınırı yok. Kayıtlar itch.io'da şimdiden açık; öğrenci oyun geliştirme takımları için yaz dönemine iyi bir hedef.",
+      "firstSeen": "2026-12-18"
     }
   ]
 }
