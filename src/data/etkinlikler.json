@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T06:42:20+03:00",
+  "updatedAt": "2026-12-19T06:42:59+03:00",
   "events": [
     {
       "id": "mitre-ectf-2027",
@@ -492,7 +492,7 @@
       "organizer": "Starfield Labs (eski adıyla lablab.ai)",
       "location": "Çevrim içi",
       "online": true,
-      "prize": "",
+      "prize": "3.500 $ ödül havuzu",
       "url": "https://starfieldlabs.ai/ai-hackathons/dark-factory-hackathon",
       "deadline": "2026-12-21",
       "eventDate": "14-21 Aralık 2026 (başlangıç TSİ 14 Aralık 20.00; kayıt ve son teslim TSİ 21 Aralık 20.00)",
@@ -711,8 +711,8 @@
       "online": true,
       "prize": "Kategori ödülleri, sertifika ve sponsor avantajları (nakit tutarı sayfada net değil)",
       "url": "https://forgehacks-december-2026.devpost.com/",
-      "deadline": "2026-12-27",
-      "eventDate": "19-27 Aralık 2026 (açılış 19 Aralık; geliştirme 20 Aralık 12.00 ET'de başlıyor, son teslim 27 Aralık 12.00 ET = TSİ 20.00)",
+      "deadline": "2026-12-19",
+      "eventDate": "Kayıt 19 Aralık 2026'ya kadar; geliştirme 20 Aralık 12.00 ET'de başlıyor, son teslim 27 Aralık 12.00 ET (TSİ 20.00)",
       "summary": "Gerçek sorunları çözen yapay zekâ projeleri geliştirilen, ücretsiz ve tamamen çevrim içi küresel öğrenci hackathonu; 13 yaş üstü lise, lisans ve lisansüstü öğrencileri katılabiliyor. YZ + Eğitim, Toplumsal Fayda, YZ + Siber Güvenlik ve Açık İnovasyon kategorileriyle bir haftalık süresi yeni başlayan ekipler için uygun.",
       "firstSeen": "2026-12-07"
     },
@@ -837,8 +837,8 @@
       "online": true,
       "prize": "3.260+ ABD doları değerinde ödül (yaş gruplarına ve temalara göre)",
       "url": "https://ryzehacks.devpost.com/",
-      "deadline": "2026-12-18",
-      "eventDate": "10-17 Aralık 2026 (son teslim 17 Aralık 23.45 PST = TSİ 18 Aralık 10.45)",
+      "deadline": "2026-12-19",
+      "eventDate": "10-18 Aralık 2026 (son teslim bir gün uzatıldı: 18 Aralık 23.45 PST = TSİ 19 Aralık 10.45)",
       "summary": "Odaklanma, öğrenme ve öğrenci yaşamı temalı ücretsiz çevrim içi öğrenci hackathonu; 13-22 yaş arası öğrenciler tek başına veya en fazla 4 kişilik takımla katılabiliyor. 19-22 yaş lisans/ön lisans kategorisi ve eğitimde yapay zekâ teması, kısa sürede proje çıkarmak isteyen takımlar için uygun.",
       "firstSeen": "2026-12-13"
     },
@@ -932,6 +932,63 @@
       "eventDate": "11-15 Ağustos 2027 (itch.io'ya göre teslim penceresi 11 Ağustos 17.00 – 15 Ağustos 17.00; saat dilimi sayfada belirtilmemiş)",
       "summary": "Game Maker's Toolkit'in düzenlediği, dünyanın en büyük çevrim içi game jam'lerinden biri; her yaştan ve her ülkeden herkes katılabiliyor, takım boyutu sınırı yok. Kayıtlar itch.io'da şimdiden açık; öğrenci oyun geliştirme takımları için yaz dönemine iyi bir hedef.",
       "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "nyse-wired-physical-ai-hackathon-2027",
+      "name": "NYSE Wired Physical AI Hackathon",
+      "type": "Hackathon",
+      "audience": [
+        "Öğrenci",
+        "Mezun",
+        "Akademisyen"
+      ],
+      "organizer": "Starfield Labs (eski adıyla lablab.ai), NYSE Wired ve theCUBE iş birliğiyle",
+      "location": "Çevrim içi",
+      "online": true,
+      "prize": "",
+      "url": "https://starfieldlabs.ai/ai-hackathons/nyse-wired-physical-ai-hackathon",
+      "deadline": "2027-01-12",
+      "eventDate": "10-12 Ocak 2027 (açılış 10 Ocak 09.00 PST = TSİ 20.00; kayıt ve son teslim 12 Ocak 09.00 PST = TSİ 20.00)",
+      "summary": "Robot kullanan şirketlerin gerçek işleri üzerinden, fiziksel dünyayı algılayan, tutan veya birleştiren yapay zekâ çözümlerinin geliştirildiği iki günlük çevrim içi hackathon. Yapay zekâ ve robotik meraklısı öğrenci takımları için kısa ve yoğun bir deneyim.",
+      "firstSeen": "2026-12-19"
+    },
+    {
+      "id": "zindi-ai-agents-for-ran-challenge-2027",
+      "name": "AI Agents for RAN Challenge",
+      "type": "YZ Yarışması",
+      "audience": [
+        "Öğrenci",
+        "Mezun",
+        "Akademisyen"
+      ],
+      "organizer": "Zindi",
+      "location": "Çevrim içi",
+      "online": true,
+      "prize": "Toplam 30.000 € (1.lik 10.000 € + MWC Barcelona seyahat desteği)",
+      "url": "https://zindi.world/competitions/ai-agents-for-ran-challenge",
+      "deadline": "2027-02-05",
+      "eventDate": "27 Kasım 2026 – 5 Şubat 2027 (sonuçlar 6 Şubat 2027)",
+      "summary": "Ağ simülatörü üzerinde arıza teşhisi, kapsama ve enerji yönetimi gibi radyo erişim ağı problemlerini çözen, açık kaynak LLM tabanlı bir yapay zekâ ajanı geliştirme yarışması. Herkese açık, en fazla 4 kişilik takımlarla katılınıyor; ajan ve LLM konularında deneyim kazanmak isteyen ileri düzey öğrenci ve akademisyenlere uygun.",
+      "firstSeen": "2026-12-19"
+    },
+    {
+      "id": "zindi-amd-physical-ai-safety-challenge-2027",
+      "name": "AMD Global Physical AI Behavioral Safety Challenge",
+      "type": "YZ Yarışması",
+      "audience": [
+        "Öğrenci",
+        "Mezun",
+        "Akademisyen"
+      ],
+      "organizer": "Zindi ve AMD",
+      "location": "Çevrim içi",
+      "online": true,
+      "prize": "Toplam 10.000 $ (5.000 / 3.000 / 2.000)",
+      "url": "https://zindi.world/competitions/amd-global-physical-ai-safety-challenge",
+      "deadline": "2027-02-14",
+      "eventDate": "1. aşama 9 Kasım 2026 – 14 Şubat 2027; 2. aşama 14 Şubat – 14 Mart 2027 (en iyi 40 takım); sonuçlar 30 Mart 2027",
+      "summary": "Simüle RGB-D sensör verisinden, bir robotun sonraki hareketinin yakınındaki insanlar için güvenlik riski oluşturma olasılığını tahmin eden modellerin yarıştığı veri bilimi yarışması. Herkese açık, en fazla 4 kişilik takımlar; görüntü işleme ve tahmin modellemesi çalışmak isteyenlere uygun.",
+      "firstSeen": "2026-12-19"
     }
   ]
 }
