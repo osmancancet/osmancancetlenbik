@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T06:44:10+03:00",
+  "updatedAt": "2026-12-21T06:48:39+03:00",
   "events": [
     {
       "id": "mitre-ectf-2027",
@@ -110,25 +110,6 @@
       "eventDate": "Değerlendirme dönemi 10-31 Ocak 2027 (bazı görevlerde daha erken bitebilir); makale teslimi Şubat 2027 (taslak takvim)",
       "summary": "11 NLP paylaşılan görevi (ör. LGBTQIA+ nefret söylemi, haber çerçeveleme, ajan risk değerlendirmesi, araç çağırma); sistem makalesi yayını için akademisyen ve lisansüstü öğrencilere uygun.",
       "firstSeen": "2026-10-12"
-    },
-    {
-      "id": "bi0sctf-2026",
-      "name": "bi0sCTF 2026",
-      "type": "CTF",
-      "audience": [
-        "Öğrenci",
-        "Mezun",
-        "Akademisyen"
-      ],
-      "organizer": "Team bi0s",
-      "location": "Çevrim içi",
-      "online": true,
-      "prize": "",
-      "url": "https://ctftime.org/event/3480/",
-      "deadline": "2026-12-06",
-      "eventDate": "5-6 Aralık 2026 (TSİ 5 Aralık 08.00 – 6 Aralık 20.00)",
-      "summary": "CTFtime ağırlığı yüksek (79,5), 36 saatlik çevrim içi Jeopardy CTF; güncel zafiyetlere dayanan görevleriyle iddialı öğrenci takımları için iyi bir sınav.",
-      "firstSeen": "2026-11-13"
     },
     {
       "id": "reddit-game-of-the-day-hackathon-2026",
@@ -316,25 +297,6 @@
       "firstSeen": "2026-11-18"
     },
     {
-      "id": "advent-of-code-2026",
-      "name": "Advent of Code 2026",
-      "type": "Kodlama Yarışması",
-      "audience": [
-        "Öğrenci",
-        "Mezun",
-        "Akademisyen"
-      ],
-      "organizer": "Eric Wastl / Advent of Code",
-      "location": "Çevrim içi",
-      "online": true,
-      "prize": "",
-      "url": "https://adventofcode.com/",
-      "deadline": "",
-      "eventDate": "1 Aralık 2026'da başladı; her gün TSİ 08.00'de yeni bulmaca. Resmi sayfa bitişi yalnızca \"Aralık ortası\" olarak veriyor, kesin gün açıklanmadı",
-      "summary": "Her gün yayımlanan, istenen programlama diliyle çözülebilen ücretsiz kodlama bulmacaları; bilgisayar bilimi altyapısı gerektirmiyor ve farklı seviyelere hitap ediyor. Yeni başlayan öğrencilerin düzenli kodlama pratiği yapması için ideal.",
-      "firstSeen": "2026-11-19"
-    },
-    {
       "id": "pirate-software-game-jam-2027-1",
       "name": "Pirate Software Game Jam (Ocak 2027)",
       "type": "Game Jam",
@@ -408,25 +370,6 @@
       "eventDate": "25 Ocak – 11 Şubat 2027 çevrim içi (son teslim 11 Şubat 10.00 PT = TSİ 21.00)",
       "summary": "DeveloperWeek konferansının yıllık hackathonu; Devpost üzerinden ön kayıt yapan herkese açık ve çevrim içi katılım mümkün. Sponsor API ve yapay zekâ araçlarıyla proje geliştirmek isteyen öğrenci takımları için yaklaşık iki buçuk haftalık rahat bir takvim sunuyor.",
       "firstSeen": "2026-11-29"
-    },
-    {
-      "id": "tuctf-2026",
-      "name": "TUCTF 2026",
-      "type": "CTF",
-      "audience": [
-        "Öğrenci",
-        "Mezun",
-        "Akademisyen"
-      ],
-      "organizer": "University of Tulsa – ascii overflow",
-      "location": "Çevrim içi",
-      "online": true,
-      "prize": "",
-      "url": "https://tuctf.com/",
-      "deadline": "2026-12-06",
-      "eventDate": "4-6 Aralık 2026 (TSİ 4 Aralık 21.00 – 6 Aralık 21.00, 48 saat)",
-      "summary": "Tulsa Üniversitesi CTF kulübünün düzenlediği jeopardy tarzı çevrim içi CTF; web, adli bilişim, kriptografi ve tersine mühendislik soruları başlangıç seviyesinden zora uzanıyor. En fazla 5 kişilik takımlarla herkese açık, ödülsüz ama yeni başlayan öğrenciler için iyi bir pratik.",
-      "firstSeen": "2026-12-02"
     },
     {
       "id": "dark-factory-hackathon-2026",
@@ -956,6 +899,61 @@
       "eventDate": "Başvurular 28 Şubat 2027'ye kadar (23.59 CST = TSİ 1 Mart 08.59); final Imagine Cup World Championship'te, tarihi açıklanmadı",
       "summary": "Microsoft'un küresel girişim yarışması: yapay zekâ tabanlı ürün fikrini erken aşama girişim olarak sunan, 18 yaşını doldurmuş en fazla 4 kişilik ekipler çevrim içi başvuruyor. Kurucuların öğrenci olması şart değil; öğrenci ekipleri için ayrı \"Student Startup\" kategorisi ve ödülü var.",
       "firstSeen": "2026-12-20"
+    },
+    {
+      "id": "new-year-ctf-2027",
+      "name": "New Year CTF 2027",
+      "type": "CTF",
+      "audience": [
+        "Öğrenci",
+        "Mezun",
+        "Akademisyen"
+      ],
+      "organizer": "Beavers0 takımı (Grodno Devlet Üniversitesi)",
+      "location": "Çevrim içi",
+      "online": true,
+      "prize": "",
+      "url": "https://ctftime.org/event/3549",
+      "deadline": "2027-01-10",
+      "eventDate": "9-10 Ocak 2027 (TSİ 9 Ocak 12.00 – 10 Ocak 12.00, 24 saat)",
+      "summary": "Kripto, web, tersine mühendislik, OSINT, adli bilişim, steganografi ve pwn kategorilerinden oluşan 24 saatlik çevrim içi Jeopardy CTF (CTFtime ağırlığı 29,68). 1-5 kişilik takımlarla herkese açık; kategori çeşitliliği sayesinde yeni başlayan öğrenci takımları için iyi bir yılbaşı antrenmanı.",
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "sunnyhacks-jan-2027",
+      "name": "SunnyHacks Jan 2027",
+      "type": "Hackathon",
+      "audience": [
+        "Öğrenci"
+      ],
+      "organizer": "SunnyHacks",
+      "location": "Çevrim içi",
+      "online": true,
+      "prize": "Sponsor ödülleri (üyelik, kredi ve burs; nakit yok)",
+      "url": "https://sunnyhacks-jan-2027.devpost.com/",
+      "deadline": "2027-02-01",
+      "eventDate": "25-31 Ocak 2027 (açılış 25 Ocak 09.00 PT = TSİ 20.00; son teslim 31 Ocak 23.45 PT = TSİ 1 Şubat 10.45)",
+      "summary": "Yalnızca öğrencilere açık, ücretsiz ve tamamen çevrim içi bir haftalık hackathon; tek başına veya en fazla 4 kişilik takımla katılınabiliyor. \"En İyi Başlangıç Projesi\" kategorisi olduğu için ilk hackathon deneyimini arayan öğrencilere uygun.",
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "undutmaning-2027",
+      "name": "Undutmaning 2027",
+      "type": "CTF",
+      "audience": [
+        "Öğrenci",
+        "Mezun",
+        "Akademisyen"
+      ],
+      "organizer": "İsveç istihbarat ve güvenlik kurumları (MUST, SÄPO, FRA)",
+      "location": "Çevrim içi",
+      "online": true,
+      "prize": "",
+      "url": "https://ctftime.org/ctf/885",
+      "deadline": "2027-03-20",
+      "eventDate": "20 Mart 2027 (TSİ 14.00 – 22.00, 8 saat)",
+      "summary": "İsveç'in üç istihbarat ve güvenlik kurumunun birlikte düzenlediği, herkese açık 8 saatlik çevrim içi Jeopardy CTF (CTFtime ağırlığı 44,75). Kısa süresi ve saygın düzenleyicisiyle öğrenci takımlarının bir cumartesi gününe sığdırabileceği bir yarışma.",
+      "firstSeen": "2026-12-21"
     }
   ]
 }
