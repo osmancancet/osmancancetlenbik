@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T06:48:39+03:00",
+  "updatedAt": "2026-12-22T06:39:57+03:00",
   "events": [
     {
       "id": "mitre-ectf-2027",
@@ -407,23 +407,6 @@
       "deadline": "2027-01-12",
       "eventDate": "17 Kasım 2026 – 12 Ocak 2027 (son teslim TSİ 12 Ocak 22.00)",
       "summary": "Espor takımı Cloud9 ile JetBrains'in çevrim içi hackathonu: en az bir JetBrains aracı kullanarak VALORANT veya League of Legends için veri odaklı rakip analizi (scouting) uygulaması ya da etkinlik standında oynanacak bir mini oyun geliştiriliyor. Reşit olan herkese açık ve ücretsiz; veri analitiği ve oyun geliştirme öğrencileri için ilgi çekici bir konu.",
-      "firstSeen": "2026-12-02"
-    },
-    {
-      "id": "hackventure-2026",
-      "name": "HackVenture 2026",
-      "type": "Hackathon",
-      "audience": [
-        "Öğrenci"
-      ],
-      "organizer": "YTÜ Girişimcilik Kulübü ve TOBB GençOL",
-      "location": "İstanbul, YTÜ Davutpaşa Kampüsü Tarihi Hamam",
-      "online": false,
-      "prize": "40.000 TL / 25.000 TL / 15.000 TL (toplam 80.000 TL) + yatırımcı görüşmesi ve kuluçka imkânı",
-      "url": "https://www.ytugirisim.org/etkinlikler/hackventure",
-      "deadline": "2026-12-07",
-      "eventDate": "19-20 Aralık 2026 (36 saatlik maraton; son başvuru 7 Aralık 23.59)",
-      "summary": "Sanayi ve finans dikeylerinde 36 saatlik girişimcilik hackathonu; ana tema etkinlik sabahı açıklanıyor. Türkiye'deki tüm üniversitelerin lisans öğrencilerine açık (resmi sayfa ön lisanstan söz etmiyor), 3-5 kişilik takımla veya bireysel başvurulabiliyor; başvuru ve katılım ücretsiz.",
       "firstSeen": "2026-12-02"
     },
     {
@@ -954,6 +937,63 @@
       "eventDate": "20 Mart 2027 (TSİ 14.00 – 22.00, 8 saat)",
       "summary": "İsveç'in üç istihbarat ve güvenlik kurumunun birlikte düzenlediği, herkese açık 8 saatlik çevrim içi Jeopardy CTF (CTFtime ağırlığı 44,75). Kısa süresi ve saygın düzenleyicisiyle öğrenci takımlarının bir cumartesi gününe sığdırabileceği bir yarışma.",
       "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "basaksehir-living-lab-13x13-inovasyon-yarismasi-2027",
+      "name": "13×13 Başakşehir Living Lab İnovasyon Yarışması",
+      "type": "Diğer",
+      "audience": [
+        "Öğrenci",
+        "Mezun",
+        "Akademisyen"
+      ],
+      "organizer": "Başakşehir Belediyesi ve Başakşehir Living Lab",
+      "location": "İstanbul, Başakşehir (başvuru çevrim içi)",
+      "online": false,
+      "prize": "Birincilik 270.000 TL'ye kadar (tutarlar kategoriye göre değişiyor)",
+      "url": "https://basaksehirlivinglab.com/inovasyonyarismasi13x13/",
+      "deadline": "2027-01-15",
+      "eventDate": "Son başvuru ve proje teslimi 15 Ocak 2027; ön eleme sonuçları 27 Ocak, PoC dönemi 15 Şubat – 31 Mart, final sunumları 9-10 Nisan, ödül töreni 27 Nisan 2027",
+      "summary": "Gençler, Araştırmacılar, Kurumlar, Startup ve Genel Başvuru kategorilerinde yenilikçi proje fikirlerinin yarıştığı, katılımı ücretsiz inovasyon yarışması. Öğrenciler, yeni mezunlar ve araştırmacılar bireysel ya da takım olarak başvurabiliyor; seçilen projelere mentorluk ve PoC (kavram kanıtı) desteği veriliyor.",
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "id": "zindi-telcoretrieve-challenge-2027",
+      "name": "TelcoRetrieve Challenge: Unlocking Telco Knowledge",
+      "type": "YZ Yarışması",
+      "audience": [
+        "Öğrenci",
+        "Mezun",
+        "Akademisyen"
+      ],
+      "organizer": "ITU ve GSMA (Zindi üzerinde)",
+      "location": "Çevrim içi",
+      "online": true,
+      "prize": "Toplam 25.000 € (birincilik 8.000 €)",
+      "url": "https://zindi.world/competitions/telcoretrieve-challenge-unlocking-telco-knowledge",
+      "deadline": "2027-01-06",
+      "eventDate": "13 Kasım 2026 – 13 Ocak 2027; yarışmaya kayıt 6 Ocak 2027'de kapanıyor, son gönderim 13 Ocak, sonuçlar 31 Ocak 2027",
+      "summary": "Telekom standartlarıyla (3GPP, ETSI, ITU-T) ilgili sorulara kaynak göstererek doğru yanıt veren bir RAG (getirim destekli üretim) hattını iyileştirme yarışması. Herkese açık, en fazla 3 kişilik takımlarla katılınıyor ve yalnızca açık kaynak araçlar kullanılıyor; LLM ve arama sistemleriyle uğraşan öğrenciler için iyi bir pratik.",
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "id": "speed-demon-ii-golden-gate-grand-prix-2027",
+      "name": "Speed Demon II: Golden Gate Grand Prix",
+      "type": "Kodlama Yarışması",
+      "audience": [
+        "Öğrenci",
+        "Mezun",
+        "Akademisyen"
+      ],
+      "organizer": "Hackathon Raptors",
+      "location": "Çevrim içi",
+      "online": true,
+      "prize": "Toplam 2.000 $ nakit (birincilik 700 $) ve sponsor kredileri",
+      "url": "https://speeddemon.dev/2027/",
+      "deadline": "2027-01-30",
+      "eventDate": "Açılış ve sıralama turları 29 Ocak 2027 TSİ 18.00; 48 saatlik yarış 30 Ocak TSİ 18.00 – 1 Şubat TSİ 18.00 (kayıt için son gün sayfada belirtilmemiş; yarış başlamadan kaydolmak gerekiyor)",
+      "summary": "Lua, Perl, Ruby, PHP, Bash gibi 36 \"yavaş\" dilde log işleme, belge arama, CSV birleştirme ve en kısa yol problemlerini en hızlı çözen kodu yazma yarışması; her gönderim puanlanıp canlı bir yarış simülasyonunda araç hızına dönüşüyor. Ücretsiz, 1-4 kişilik takımlarla katılınıyor ve yapay zekâ kodlama araçları serbest; performans optimizasyonu öğrenmek isteyenler için eğlenceli bir fırsat.",
+      "firstSeen": "2026-12-22"
     }
   ]
 }
