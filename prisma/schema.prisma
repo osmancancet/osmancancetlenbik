@@ -287,6 +287,32 @@ model YearbookEntry {
   @@index([createdAt])
 }
 
+/// "Arkadaşına yaz" sayfasındaki sınıf listesi. Adlar depoda durmaz, panelden girilir.
+model YearbookStudent {
+  id            String         @id @default(cuid())
+  fullName      String         @unique
+  createdAt     DateTime       @default(now())
+  notesWritten  YearbookNote[] @relation("from")
+  notesReceived YearbookNote[] @relation("to")
+}
+
+/// Öğrencinin arkadaşının sayfasına bıraktığı not. Aynı kişiye yeniden yazılırsa
+/// yeni satır açılır; yıllığa en son not aktarılır.
+model YearbookNote {
+  id             String          @id @default(cuid())
+  fromId         String
+  toId           String
+  message        String
+  consentAt      DateTime
+  consentVersion String
+  createdAt      DateTime        @default(now())
+  from           YearbookStudent @relation("from", fields: [fromId], references: [id], onDelete: Cascade)
+  to             YearbookStudent @relation("to", fields: [toId], references: [id], onDelete: Cascade)
+
+  @@index([toId, createdAt])
+  @@index([fromId])
+}
+
 /// ─── Dolandırıcılık Haritası (/harita) ─────────────────────────────
 /// Anonim bildirim: il + yöntem. Kişisel veri tutulmaz; reporterKey,
 /// gün tuzlu SHA-256 özetidir (IP saklanmaz, günler arasında bağlanamaz).

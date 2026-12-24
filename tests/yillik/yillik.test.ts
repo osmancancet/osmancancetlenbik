@@ -1,5 +1,14 @@
 import { describe, expect, it } from "vitest";
-import { PHOTO_MAX_BYTES, YearbookSchema, photoBase64, nameKey } from "@/lib/yillik";
+import {
+  NoteSchema,
+  PHOTO_MAX_BYTES,
+  YearbookSchema,
+  latestBy,
+  nameKey,
+  newClassCode,
+  normalizeCode,
+  photoBase64,
+} from "@/lib/yillik";
 
 const jpeg = (size: number, head = [0xff, 0xd8, 0xff]) => {
   const b = Buffer.alloc(size);
@@ -43,5 +52,28 @@ describe("yıllık formu", () => {
   it("aynı adın farklı yazımlarını eşleştirir", () => {
     expect(nameKey("IŞIL  ÇİĞDEM")).toBe(nameKey("Işıl Çiğdem"));
     expect(nameKey("isil cigdem")).toBe(nameKey("Işıl Çiğdem"));
+  });
+});
+
+describe("arkadaş notları", () => {
+  const note = { code: "x", fromId: "a", toId: "b", message: " İyi ki\n\nvarsın ", consent: true, publish: true };
+
+  it("notu tek paragrafa indirir, kendine notu ve eksik izni reddeder", () => {
+    expect(NoteSchema.parse(note).message).toBe("İyi ki varsın");
+    expect(NoteSchema.safeParse({ ...note, toId: "a" }).error?.issues[0]?.path[0]).toBe("toId");
+    expect(NoteSchema.safeParse({ ...note, publish: false }).success).toBe(false);
+    expect(NoteSchema.safeParse({ ...note, message: " \n " }).success).toBe(false);
+    expect(NoteSchema.safeParse({ ...note, message: "a".repeat(201) }).success).toBe(false);
+  });
+
+  it("okunaklı kod üretir, girişteki boşluk ve küçük harfi hoş görür", () => {
+    const code = newClassCode();
+    expect(code).toMatch(/^[A-HJKMNP-Z2-9]{8}$/);
+    expect(normalizeCode(` ${code.slice(0, 4).toLowerCase()} ${code.slice(4)}`)).toBe(code);
+  });
+
+  it("aynı kişiye yazılan notlardan yalnız en yenisini bırakır", () => {
+    const rows = [{ k: "a>b", v: 2 }, { k: "a>c", v: 1 }, { k: "a>b", v: 1 }];
+    expect(latestBy(rows, (r) => r.k)).toEqual(rows.slice(0, 2));
   });
 });

@@ -12,9 +12,10 @@ export const YEARBOOK_DEADLINE: Date | null = null;
 export const YEARBOOK_RETENTION_UNTIL = "30 Eylül 2027";
 
 /** Aydınlatma metni değişirse artırın; her kayıt onayladığı sürümü saklar. */
-export const YEARBOOK_CONSENT_VERSION = "2026-12";
+export const YEARBOOK_CONSENT_VERSION = "2026-12b";
+export const NOTE_CONSENT_VERSION = "2026-12-not";
 
-export const LIMITS = { shortLine: 60, message: 500, thanks: 200 } as const;
+export const LIMITS = { shortLine: 60, message: 500, thanks: 200, note: 200 } as const;
 
 /** Tarayıcı fotoğrafı bu kenara küçültür; sunucu daha büyüğünü reddeder. */
 export const PHOTO_SIDE = 640;
@@ -82,3 +83,58 @@ export const YearbookSchema = z.object({
   // Honeypot — botlar doldurur, insanlar görmez.
   website: z.string().max(200).optional(),
 });
+
+/** Sınıf kodu: karışan harf ve rakamlar (0/O, 1/I/L) kullanılmaz. */
+const CODE_CHARS = "ABCDEFGHJKMNPQRSTUVWXYZ23456789";
+export const CODE_LENGTH = 8;
+
+export function newClassCode(): string {
+  // 248 = 31 * 8; üstünü atmak harfleri eşit olasılıklı tutar.
+  let code = "";
+  while (code.length < CODE_LENGTH) {
+    for (const b of crypto.getRandomValues(new Uint8Array(16))) {
+      if (b < 248 && code.length < CODE_LENGTH) code += CODE_CHARS[b % CODE_CHARS.length];
+    }
+  }
+  return code;
+}
+
+export const normalizeCode = (v: string) => v.toUpperCase().replace(/[^A-Z0-9]/g, "");
+
+export const NoteSchema = z
+  .object({
+    code: z.string().max(40),
+    fromId: z.string().min(1, "Kendi adınızı seçin").max(40),
+    toId: z.string().min(1, "Arkadaşınızı seçin").max(40),
+    message: z
+      .string()
+      .transform((v) => v.replace(/\s+/g, " ").trim())
+      .pipe(
+        z
+          .string()
+          .min(1, "Notunuzu yazın")
+          .max(LIMITS.note, `Not en çok ${LIMITS.note} karakter olabilir`)
+      ),
+    consent: z.literal(true, {
+      message: "Göndermek için aydınlatma metnini onaylamanız gerekiyor",
+    }),
+    publish: z.literal(true, {
+      message: "Notunuzun yıllıkta yer alması için yayın izni vermeniz gerekiyor",
+    }),
+    website: z.string().max(200).optional(),
+  })
+  .refine((d) => d.fromId !== d.toId, {
+    path: ["toId"],
+    message: "Kendinize not yazamazsınız, bir arkadaşınızı seçin",
+  });
+
+/** Yeniden eskiye sıralı listeden, her anahtar için yalnız en güncel kaydı bırakır. */
+export function latestBy<T>(rows: T[], key: (row: T) => string): T[] {
+  const seen = new Set<string>();
+  return rows.filter((r) => {
+    const k = key(r);
+    if (seen.has(k)) return false;
+    seen.add(k);
+    return true;
+  });
+}

@@ -1,13 +1,17 @@
 import { prisma } from "@/lib/prisma";
+import { getClassCode } from "@/lib/yillikSinif";
 import { YillikAdminClient } from "./YillikAdminClient";
 
 export const dynamic = "force-dynamic";
 
 export default async function AdminYearbookPage() {
-  const rows = await prisma.yearbookEntry.findMany({
-    orderBy: { createdAt: "desc" },
-    omit: { photo: true },
-  });
+  const [rows, students, notes, code] = await Promise.all([
+    prisma.yearbookEntry.findMany({ orderBy: { createdAt: "desc" }, omit: { photo: true } }),
+    prisma.yearbookStudent.findMany({ select: { id: true, fullName: true } }),
+    prisma.yearbookNote.findMany({ orderBy: { createdAt: "desc" } }),
+    getClassCode(),
+  ]);
+  students.sort((a, b) => a.fullName.localeCompare(b.fullName, "tr"));
 
   return (
     <YillikAdminClient
@@ -21,6 +25,15 @@ export default async function AdminYearbookPage() {
         consentVersion: r.consentVersion,
         createdAt: r.createdAt.toISOString(),
       }))}
+      students={students}
+      initialNotes={notes.map((n) => ({
+        id: n.id,
+        fromId: n.fromId,
+        toId: n.toId,
+        message: n.message,
+        consentAt: n.consentAt.toISOString(),
+      }))}
+      initialCode={code}
     />
   );
 }

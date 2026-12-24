@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useRef, useState } from "react";
 import { AlertCircle, CheckCircle2, ImagePlus, Send } from "lucide-react";
 import { LIMITS, PHOTO_SIDE } from "@/lib/yillik";
@@ -15,7 +16,7 @@ const EMPTY = {
   website: "", // honeypot
 };
 type FormState = typeof EMPTY;
-type FormError = { msg: string; field?: string } | null;
+export type FormError = { msg: string; field?: string } | null;
 
 /** Fotoğrafı tarayıcıda küçültür. Yeniden çizildiği için EXIF (konum vb.) silinir. */
 async function shrink(file: File): Promise<string> {
@@ -97,6 +98,13 @@ export function YillikForm() {
         >
           Düzeltip yeniden gönder
         </button>
+        <p className="mt-6 text-[var(--fg-muted)]">
+          Sınıf kodun varsa{" "}
+          <Link href="/yillik/arkadas" className="text-[var(--accent)] hover:underline">
+            arkadaşlarının sayfasına da not bırak
+          </Link>
+          .
+        </p>
       </div>
     );
   }
@@ -245,10 +253,10 @@ export function YillikForm() {
   );
 }
 
-const inputCls =
+export const inputCls =
   "w-full px-4 py-2.5 text-base rounded-md bg-[var(--bg-card)] border border-[var(--border-strong)] text-[var(--fg)] placeholder:text-[var(--fg-subtle)] focus:outline-none focus:border-[var(--accent)]";
 
-function Count({ n, max }: { n: number; max: number }) {
+export function Count({ n, max }: { n: number; max: number }) {
   return (
     <div className="text-xs text-[var(--fg-subtle)] mt-1 text-end tabular-nums">
       {n} / {max}
@@ -256,7 +264,7 @@ function Count({ n, max }: { n: number; max: number }) {
   );
 }
 
-function Consent({
+export function Consent({
   field,
   checked,
   onChange,
@@ -283,7 +291,7 @@ function Consent({
   );
 }
 
-function Field({
+export function Field({
   label,
   hint,
   htmlFor,

@@ -2,7 +2,8 @@
 
 import { useMemo, useState } from "react";
 import { Download, ExternalLink, Trash2 } from "lucide-react";
-import { nameKey } from "@/lib/yillik";
+import { latestBy, nameKey } from "@/lib/yillik";
+import { SinifPaneli, type NoteRow, type StudentRow } from "./SinifPaneli";
 
 export type YearbookRow = {
   id: string;
@@ -29,26 +30,34 @@ async function photoAsDataUrl(id: string): Promise<string> {
   });
 }
 
-export function YillikAdminClient({ initial }: { initial: YearbookRow[] }) {
+export function YillikAdminClient({
+  initial,
+  students,
+  initialNotes,
+  initialCode,
+}: {
+  initial: YearbookRow[];
+  students: StudentRow[];
+  initialNotes: NoteRow[];
+  initialCode: string | null;
+}) {
   const [rows, setRows] = useState(initial);
+  const [notes, setNotes] = useState(initialNotes);
   const [progress, setProgress] = useState<number | null>(null);
   const [error, setError] = useState<string | null>(null);
 
   // Kayıtlar yeniden eskiye sıralı: her addan ilk görülen en günceldir.
-  const latest = useMemo(() => {
-    const seen = new Map<string, string>();
-    for (const r of rows) {
-      const k = nameKey(r.fullName);
-      if (!seen.has(k)) seen.set(k, r.id);
-    }
-    return new Set(seen.values());
-  }, [rows]);
+  const latest = useMemo(
+    () => new Set(latestBy(rows, (r) => nameKey(r.fullName)).map((r) => r.id)),
+    [rows]
+  );
+  const currentNotes = useMemo(() => latestBy(notes, (n) => `${n.fromId}>${n.toId}`), [notes]);
 
   /** Fotoğraflar tek tek çekilir; böylece sunucu yanıt boyutu sınırına takılmaz. */
   async function download() {
     setError(null);
     const list = rows.filter((r) => latest.has(r.id)).reverse();
-    const out = [];
+    const out: Record<string, unknown>[] = [];
     try {
       for (const [i, r] of list.entries()) {
         setProgress(i + 1);
@@ -59,6 +68,17 @@ export function YillikAdminClient({ initial }: { initial: YearbookRow[] }) {
           tesekkur: r.thanks,
           foto: await photoAsDataUrl(r.id),
         });
+      }
+      // Notlar kişiye eklenir; formu doldurmamış öğrencinin notları da gider.
+      const nameOf = new Map(students.map((s) => [s.id, s.fullName]));
+      for (const s of students) {
+        const notlar = currentNotes
+          .filter((n) => n.toId === s.id)
+          .reverse()
+          .map((n) => ({ kimden: nameOf.get(n.fromId) ?? "", not: n.message }));
+        const own = out.find((o) => nameKey(String(o.ad)) === nameKey(s.fullName));
+        if (own) own.notlar = notlar;
+        else out.push({ ad: s.fullName, notlar });
       }
       const url = URL.createObjectURL(
         new Blob([JSON.stringify(out)], { type: "application/json" })
@@ -104,7 +124,7 @@ export function YillikAdminClient({ initial }: { initial: YearbookRow[] }) {
           <button
             type="button"
             onClick={download}
-            disabled={!rows.length || progress !== null}
+            disabled={!(rows.length || notes.length) || progress !== null}
             className="inline-flex items-center gap-2 px-4 py-2 rounded-md bg-[var(--accent)] text-[var(--bg)] text-sm font-medium disabled:opacity-50"
           >
             <Download className="w-4 h-4" />
@@ -119,6 +139,16 @@ export function YillikAdminClient({ initial }: { initial: YearbookRow[] }) {
         </p>
       )}
 
+      <SinifPaneli
+        students={students}
+        notes={notes}
+        current={currentNotes}
+        initialCode={initialCode}
+        onNoteDeleted={(id) => setNotes((all) => all.filter((n) => n.id !== id))}
+        onError={setError}
+      />
+
+      <h2 className="text-lg font-semibold mb-4">Öğrenci sayfaları</h2>
       {rows.length === 0 && (
         <p className="text-[var(--fg-muted)]">Henüz gönderim yok.</p>
       )}
@@ -138,7 +168,7 @@ export function YillikAdminClient({ initial }: { initial: YearbookRow[] }) {
             />
             <div className="min-w-0 flex-1 text-sm">
               <div className="flex justify-between gap-2">
-                <h2 className="font-medium text-base">{r.fullName}</h2>
+                <h3 className="font-medium text-base">{r.fullName}</h3>
                 <button
                   type="button"
                   onClick={() => remove(r)}
