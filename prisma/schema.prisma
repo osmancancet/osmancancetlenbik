@@ -266,6 +266,27 @@ model CompetitionApplication {
   @@index([status, createdAt])
 }
 
+/// ─── Program yıllığı (/yillik) ──────────────────────────────────────
+/// Öğrencilerin gönderdiği fotoğraf ve yazılar. Aynı kişi yeniden gönderirse
+/// yeni satır açılır; yıllığa en son gönderim aktarılır.
+model YearbookEntry {
+  id             String   @id @default(cuid())
+  fullName       String
+  /// Lakap, memleket ya da kısa bir söz.
+  shortLine      String?
+  message        String
+  thanks         String
+  /// Tarayıcıda küçültülmüş JPEG, base64 (konum gibi EXIF bilgisi taşımaz).
+  /// Bytes değil: kullanılan Neon adaptörü sürümü ikili alanları okuyamıyor.
+  photo          String
+  /// Aydınlatma metninin onaylandığı ve yayın izninin verildiği an.
+  consentAt      DateTime
+  consentVersion String
+  createdAt      DateTime @default(now())
+
+  @@index([createdAt])
+}
+
 /// ─── Dolandırıcılık Haritası (/harita) ─────────────────────────────
 /// Anonim bildirim: il + yöntem. Kişisel veri tutulmaz; reporterKey,
 /// gün tuzlu SHA-256 özetidir (IP saklanmaz, günler arasında bağlanamaz).

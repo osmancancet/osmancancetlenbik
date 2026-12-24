@@ -15,6 +15,7 @@ import {
   LogOut,
   MessageCircle,
   ExternalLink,
+  GraduationCap,
 } from "lucide-react";
 
 const links = [
@@ -27,6 +28,7 @@ const links = [
   { href: "/admin/basin", label: "Basın", icon: Newspaper },
   { href: "/admin/duyurular", label: "Duyurular", icon: Megaphone },
   { href: "/admin/basvurular", label: "Başvurular", icon: Users },
+  { href: "/admin/yillik", label: "Yıllık", icon: GraduationCap },
 ];
 
 // Yalnız başvuru yetkisi olan hesabın göreceği menü.
