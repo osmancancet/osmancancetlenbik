@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T06:46:49+03:00",
+  "updatedAt": "2026-12-24T06:58:18+03:00",
   "events": [
     {
       "id": "mitre-ectf-2027",
@@ -110,24 +110,6 @@
       "eventDate": "Değerlendirme dönemi 10-31 Ocak 2027 (bazı görevlerde daha erken bitebilir); makale teslimi Şubat 2027 (taslak takvim)",
       "summary": "11 NLP paylaşılan görevi (ör. LGBTQIA+ nefret söylemi, haber çerçeveleme, ajan risk değerlendirmesi, araç çağırma); sistem makalesi yayını için akademisyen ve lisansüstü öğrencilere uygun.",
       "firstSeen": "2026-10-12"
-    },
-    {
-      "id": "reddit-game-of-the-day-hackathon-2026",
-      "name": "Reddit Game of the Day Hackathon",
-      "type": "Hackathon",
-      "audience": [
-        "Öğrenci",
-        "Mezun"
-      ],
-      "organizer": "Reddit (Devpost)",
-      "location": "Çevrim içi",
-      "online": true,
-      "prize": "Toplam 35.000 USD",
-      "url": "https://redditgameofday2026.devpost.com/",
-      "deadline": "2026-12-09",
-      "eventDate": "11 Kasım – 8 Aralık 2026 (son teslim TSİ 9 Aralık 05.00)",
-      "summary": "Reddit'in geliştirici platformunda (Devvit Web) her gün oynanan küçük bir oyun geliştirme yarışması; reşit olan herkese açık, web tabanlı oyun yapmak isteyen öğrenciler için düşük eşikli.",
-      "firstSeen": "2026-11-13"
     },
     {
       "id": "codegeist-2026",
@@ -821,8 +803,8 @@
       "online": true,
       "prize": "",
       "url": "https://starfieldlabs.ai/ai-hackathons/nyse-wired-physical-ai-hackathon",
-      "deadline": "2027-01-12",
-      "eventDate": "10-12 Ocak 2027 (açılış 10 Ocak 09.00 PST = TSİ 20.00; kayıt ve son teslim 12 Ocak 09.00 PST = TSİ 20.00)",
+      "deadline": "",
+      "eventDate": "Tarihler henüz açıklanmadı: resmî sayfa 24 Aralık 2026 itibarıyla \"Dates to be announced\" diyor (daha önce 10-12 Ocak 2027 olarak duyurulmuştu); kayıtlar açık",
       "summary": "Robot kullanan şirketlerin gerçek işleri üzerinden, fiziksel dünyayı algılayan, tutan veya birleştiren yapay zekâ çözümlerinin geliştirildiği iki günlük çevrim içi hackathon. Yapay zekâ ve robotik meraklısı öğrenci takımları için kısa ve yoğun bir deneyim.",
       "firstSeen": "2026-12-19"
     },
@@ -994,6 +976,24 @@
       "eventDate": "Açılış ve sıralama turları 29 Ocak 2027 TSİ 18.00; 48 saatlik yarış 30 Ocak TSİ 18.00 – 1 Şubat TSİ 18.00 (kayıt için son gün sayfada belirtilmemiş; yarış başlamadan kaydolmak gerekiyor)",
       "summary": "Lua, Perl, Ruby, PHP, Bash gibi 36 \"yavaş\" dilde log işleme, belge arama, CSV birleştirme ve en kısa yol problemlerini en hızlı çözen kodu yazma yarışması; her gönderim puanlanıp canlı bir yarış simülasyonunda araç hızına dönüşüyor. Ücretsiz, 1-4 kişilik takımlarla katılınıyor ve yapay zekâ kodlama araçları serbest; performans optimizasyonu öğrenmek isteyenler için eğlenceli bir fırsat.",
       "firstSeen": "2026-12-22"
+    },
+    {
+      "id": "hack-nation-global-ai-hackathon-8-2027",
+      "name": "Hack-Nation Global AI Hackathon 8",
+      "type": "Hackathon",
+      "audience": [
+        "Öğrenci",
+        "Mezun"
+      ],
+      "organizer": "Hack-Nation",
+      "location": "Çevrim içi (ayrıca ABD, Kanada, Birleşik Krallık, Ermenistan ve Orta Avrupa'da fiziksel merkezler)",
+      "online": true,
+      "prize": "30.000+ USD ödül havuzu; her katılımcıya API kredileri",
+      "url": "https://hack-nation.ai/hackathon",
+      "deadline": "",
+      "eventDate": "27-28 Şubat 2027; son başvuru tarihi sayfada açıklanmadı (başvurular gruplar hâlinde değerlendiriliyor, erken başvuran erken yanıt alıyor)",
+      "summary": "Hack-Nation'ın küresel yapay zekâ hackathonunun sekizinci edisyonu; başvurusu kabul edilenler ücretsiz katılıyor, yakınında merkez olmayanlar çevrim içi yarışabiliyor. Tek başına veya en fazla dört kişilik takımla katılınabiliyor; yapay zekâ projesi geliştirmek isteyen öğrenci takımları için iyi bir hafta sonu fırsatı.",
+      "firstSeen": "2026-12-24"
     }
   ]
 }
