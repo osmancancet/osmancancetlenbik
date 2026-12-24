@@ -31,6 +31,39 @@ export const publications: Publication[] = [
   },
   {
     title:
+      "CAN Bus Ağlarında Makine ve Derin Öğrenme Tabanlı Saldırı Tespit Sistemleri: Yöntemler, Veri Setleri ve Açık Problemler Üzerine Kapsamlı Bir İnceleme",
+    authors: "Çelik, E., Süzen, A. A., Çetlenbik, O. C.",
+    venue:
+      "9th International Conference on Contemporary Academic Research (ICCAR 2026), 162–170",
+    year: "2026",
+    type: "Bildiri",
+    url: "https://as-proceeding.com/index.php/iccar/home",
+    tags: ["CAN Bus", "Saldırı Tespiti", "Derin Öğrenme"],
+  },
+  {
+    title:
+      "Endüstriyel Kontrol Sistemlerinin Siber Güvenliğinde Büyük Dil Modelleri: Roller, Yöntemler ve Açık Sorunlar",
+    authors: "Salman, B., Süzen, A. A., Çetlenbik, O. C.",
+    venue:
+      "9th International Conference on Contemporary Academic Research (ICCAR 2026), 171–179",
+    year: "2026",
+    type: "Bildiri",
+    url: "https://as-proceeding.com/index.php/iccar/home",
+    tags: ["EKS Güvenliği", "LLM", "Siber Güvenlik"],
+  },
+  {
+    title:
+      "Machine Learning and SHAP Analysis of the Thickness of Electrophoretically Deposited Hydroxyapatite Coatings on Titanium",
+    authors: "Çetlenbik, O. C., Kırman, M.",
+    venue:
+      "MEETCON-X V. International Congress on Scientific Research, 333–339",
+    year: "2026",
+    type: "Bildiri",
+    url: "https://www.meetcon.org/_files/ugd/614b1f_319b7bae6e57482f93ca6562a45c4890.pdf",
+    tags: ["ML", "SHAP", "Biyomalzeme"],
+  },
+  {
+    title:
       "Using Explainable Artificial Intelligence in Buy and Sell Signals in the Cryptocurrency Market",
     authors: "Çetlenbik, O. C., Süzen, A. A.",
     venue:
