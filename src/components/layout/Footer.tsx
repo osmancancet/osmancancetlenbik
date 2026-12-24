@@ -44,6 +44,7 @@ const COLUMNS: Record<
     {
       title: "Araçlar",
       links: [
+        { href: "/araclar/verim-sizdi", label: "Verim Sızdı, Ne Yapmalıyım?" },
         { href: "/araclar/akademisyen-karti", label: "Akademisyen Kartı" },
         { href: "/araclar/ortak-yazar-agi", label: "Ortak Yazar Ağı" },
         { href: "/araclar/docentlik-puan-hesaplayici", label: "Doçentlik Puan Hesaplayıcı" },

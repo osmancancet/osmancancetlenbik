@@ -10,5 +10,11 @@
     "title": "The Spy in the Parking Lot: 11 Critical Connected-Car Vulnerabilities for Defense Sites",
     "excerpt": "Rental cars recorded soldiers in a Norwegian exercise; TEI keeps foreign EVs off campus. The 11 connected-car vulnerabilities and how to protect sensitive sites.",
     "file": "connected-cars-defense-sites-11-vulnerabilities.md"
+  },
+  {
+    "slug": "aralik-2026-veri-ihlalleri",
+    "title": "Adını ve Sipariş Numaranı Bilen Dolandırıcı: Aralık 2026 Veri İhlalleri",
+    "excerpt": "KVKK Aralık 2026'da 50'den fazla veri ihlali bildirimini ilan etti. Verin sızdıysa sırasıyla ne yapmalısın?",
+    "file": "aralik-2026-veri-ihlalleri.md"
   }
 ]

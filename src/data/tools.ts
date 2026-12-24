@@ -28,6 +28,25 @@ export type Tool = {
 
 export const tools: Tool[] = [
   {
+    slug: "verim-sizdi",
+    title: "Verim Sızdı, Ne Yapmalıyım?",
+    summary:
+      "Sızan bilgilerini işaretle; bugün, bu hafta ve sonrasında ne yapacağını sırasıyla gör.",
+    description:
+      "Bir kurumdan verin mi sızdı? Kurumu ya da sızan bilgileri seç, sana özel yapılacaklar listesini, KVKK başvuru dilekçesini ve son günleri al. Ücretsiz, üyeliksiz; seçimlerin tarayıcından çıkmaz.",
+    icon: "ShieldAlert",
+    problem: "Herkes için: \"Verileriniz etkilenmiş olabilir\" mesajı geldi, sonra?",
+    offline: true,
+    keywords: [
+      "veri ihlali ne yapmalıyım",
+      "verilerim sızdı",
+      "kvkk başvuru dilekçesi",
+      "kvkk veri ihlali 2026",
+      "tc kimlik numaram çalındı",
+      "adıma hat açılmış mı",
+    ],
+  },
+  {
     slug: "2209a-on-kontrol",
     title: "2209-A Ön Kontrol",
     summary:

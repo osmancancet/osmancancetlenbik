@@ -18,6 +18,7 @@ import {
   Gauge,
   ArrowUpRight,
   ShieldCheck,
+  ShieldAlert,
   ClipboardCheck,
   type LucideIcon,
 } from "lucide-react";
@@ -43,6 +44,7 @@ const ICONS: Record<string, LucideIcon> = {
   IdCard,
   Network,
   Gauge,
+  ShieldAlert,
   ClipboardCheck,
 };
 
