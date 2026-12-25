@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T06:58:18+03:00",
+  "updatedAt": "2026-12-25T06:43:18+03:00",
   "events": [
     {
       "id": "mitre-ectf-2027",
@@ -428,25 +428,6 @@
       "firstSeen": "2026-12-02"
     },
     {
-      "id": "mlh-global-hack-week-open-source-2026",
-      "name": "MLH Global Hack Week: Open Source Week",
-      "type": "Diğer",
-      "audience": [
-        "Öğrenci",
-        "Mezun",
-        "Akademisyen"
-      ],
-      "organizer": "Major League Hacking (MLH)",
-      "location": "Çevrim içi",
-      "online": true,
-      "prize": "",
-      "url": "https://ghw.mlh.com/",
-      "deadline": "2026-12-10",
-      "eventDate": "4-10 Aralık 2026",
-      "summary": "MLH'nin bir hafta süren çevrim içi etkinliği: canlı oturumlar, günlük görevler ve Discord topluluğuyla açık kaynak temasında beceri ve portfolyo geliştiriliyor. Resmi sayfaya göre tamamen ücretsiz ve dünyanın her yerinden herkese açık; hackathon kültürüne ilk adımı atmak isteyen öğrenciler için uygun.",
-      "firstSeen": "2026-12-03"
-    },
-    {
       "id": "humanitys-first-exam-hackathon-2026",
       "name": "Humanity's First Exam (HFE) Kaggle Yarışması",
       "type": "YZ Yarışması",
@@ -804,7 +785,7 @@
       "prize": "",
       "url": "https://starfieldlabs.ai/ai-hackathons/nyse-wired-physical-ai-hackathon",
       "deadline": "",
-      "eventDate": "Tarihler henüz açıklanmadı: resmî sayfa 24 Aralık 2026 itibarıyla \"Dates to be announced\" diyor (daha önce 10-12 Ocak 2027 olarak duyurulmuştu); kayıtlar açık",
+      "eventDate": "Tarihler henüz açıklanmadı: resmî sayfa 25 Aralık 2026 itibarıyla \"Dates to be announced\" diyor (daha önce 10-12 Ocak 2027 olarak duyurulmuştu); kayıtlar açık",
       "summary": "Robot kullanan şirketlerin gerçek işleri üzerinden, fiziksel dünyayı algılayan, tutan veya birleştiren yapay zekâ çözümlerinin geliştirildiği iki günlük çevrim içi hackathon. Yapay zekâ ve robotik meraklısı öğrenci takımları için kısa ve yoğun bir deneyim.",
       "firstSeen": "2026-12-19"
     },
