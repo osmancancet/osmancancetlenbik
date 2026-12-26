@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T06:43:18+03:00",
+  "updatedAt": "2026-12-26T06:48:18+03:00",
   "events": [
     {
       "id": "mitre-ectf-2027",
@@ -785,7 +785,7 @@
       "prize": "",
       "url": "https://starfieldlabs.ai/ai-hackathons/nyse-wired-physical-ai-hackathon",
       "deadline": "",
-      "eventDate": "Tarihler henüz açıklanmadı: resmî sayfa 25 Aralık 2026 itibarıyla \"Dates to be announced\" diyor (daha önce 10-12 Ocak 2027 olarak duyurulmuştu); kayıtlar açık",
+      "eventDate": "Tarihler henüz açıklanmadı: resmî sayfa 26 Aralık 2026 itibarıyla \"Dates to be announced\" diyor (daha önce 10-12 Ocak 2027 olarak duyurulmuştu); kayıtlar açık",
       "summary": "Robot kullanan şirketlerin gerçek işleri üzerinden, fiziksel dünyayı algılayan, tutan veya birleştiren yapay zekâ çözümlerinin geliştirildiği iki günlük çevrim içi hackathon. Yapay zekâ ve robotik meraklısı öğrenci takımları için kısa ve yoğun bir deneyim.",
       "firstSeen": "2026-12-19"
     },
@@ -975,6 +975,24 @@
       "eventDate": "27-28 Şubat 2027; son başvuru tarihi sayfada açıklanmadı (başvurular gruplar hâlinde değerlendiriliyor, erken başvuran erken yanıt alıyor)",
       "summary": "Hack-Nation'ın küresel yapay zekâ hackathonunun sekizinci edisyonu; başvurusu kabul edilenler ücretsiz katılıyor, yakınında merkez olmayanlar çevrim içi yarışabiliyor. Tek başına veya en fazla dört kişilik takımla katılınabiliyor; yapay zekâ projesi geliştirmek isteyen öğrenci takımları için iyi bir hafta sonu fırsatı.",
       "firstSeen": "2026-12-24"
+    },
+    {
+      "id": "nullorigin-ctf-qualifier-2027",
+      "name": "NullOrigin CTF Qualifier 2027: Space Edition",
+      "type": "CTF",
+      "audience": [
+        "Öğrenci",
+        "Mezun"
+      ],
+      "organizer": "CyberXoX (Null Origin)",
+      "location": "Çevrim içi",
+      "online": true,
+      "prize": "",
+      "url": "https://ctftime.org/event/3528",
+      "deadline": "2027-02-27",
+      "eventDate": "27 Şubat 2027 (TSİ 07.30 – 19.30, 12 saat)",
+      "summary": "\"Beyond the Earth\" uzay temalı çevrim içi Jeopardy CTF elemesi (CTFtime ağırlığı 25,00); ücretsiz, her ülkeden öğrenci ve profesyonellere açık, takımlar 1-4 kişi, ödüller henüz açıklanmadı. 12 saatlik kısa süresiyle öğrenci takımlarının tek günde deneyebileceği bir yarışma.",
+      "firstSeen": "2026-12-26"
     }
   ]
 }
