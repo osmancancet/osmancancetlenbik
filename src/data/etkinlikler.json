@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T06:48:18+03:00",
+  "updatedAt": "2026-12-27T06:42:30+03:00",
   "events": [
     {
       "id": "mitre-ectf-2027",
@@ -202,25 +202,6 @@
       "deadline": "2026-12-15",
       "eventDate": "2 Kasım – 15 Aralık 2026 (son teslim TSİ 15 Aralık 22.00)",
       "summary": "QNX 8.0 gerçek zamanlı işletim sistemi üzerinde çalışan yazılım projeleri geliştirilen çevrim içi hackathon; robotik, otomotiv, düşük seviye yazılım, geliştirici araçları ve açık kaynak katkı kategorileri var. 18 yaş üstü herkes bireysel veya takım olarak ücretsiz katılabiliyor.",
-      "firstSeen": "2026-11-14"
-    },
-    {
-      "id": "relate-by-neo4j-hackathon-2026",
-      "name": "Relate by Neo4j Hackathon",
-      "type": "Hackathon",
-      "audience": [
-        "Öğrenci",
-        "Mezun",
-        "Akademisyen"
-      ],
-      "organizer": "Neo4j",
-      "location": "Çevrim içi",
-      "online": true,
-      "prize": "Mac Studio ve Mac mini (ilk üç projeye)",
-      "url": "https://relate.devpost.com/",
-      "deadline": "2026-12-12",
-      "eventDate": "Son teslim 11 Aralık 2026 (TSİ 12 Aralık 05.00)",
-      "summary": "Neo4j'nin yapay zekâ ajanları için açık kaynak gömülü veritabanı Relate ile bağlantılı veriyi kullanan projeler geliştirilen bir aylık çevrim içi hackathon. Çizge veritabanı ve YZ ajanlarıyla uğraşmak isteyen veri öğrencileri için iyi bir pratik; reşit olan herkes katılabiliyor.",
       "firstSeen": "2026-11-14"
     },
     {
@@ -785,7 +766,7 @@
       "prize": "",
       "url": "https://starfieldlabs.ai/ai-hackathons/nyse-wired-physical-ai-hackathon",
       "deadline": "",
-      "eventDate": "Tarihler henüz açıklanmadı: resmî sayfa 26 Aralık 2026 itibarıyla \"Dates to be announced\" diyor (daha önce 10-12 Ocak 2027 olarak duyurulmuştu); kayıtlar açık",
+      "eventDate": "Tarihler henüz açıklanmadı: resmî sayfa 27 Aralık 2026 itibarıyla \"Dates to be announced\" diyor (daha önce 10-12 Ocak 2027 olarak duyurulmuştu); kayıtlar açık",
       "summary": "Robot kullanan şirketlerin gerçek işleri üzerinden, fiziksel dünyayı algılayan, tutan veya birleştiren yapay zekâ çözümlerinin geliştirildiği iki günlük çevrim içi hackathon. Yapay zekâ ve robotik meraklısı öğrenci takımları için kısa ve yoğun bir deneyim.",
       "firstSeen": "2026-12-19"
     },
@@ -993,6 +974,25 @@
       "eventDate": "27 Şubat 2027 (TSİ 07.30 – 19.30, 12 saat)",
       "summary": "\"Beyond the Earth\" uzay temalı çevrim içi Jeopardy CTF elemesi (CTFtime ağırlığı 25,00); ücretsiz, her ülkeden öğrenci ve profesyonellere açık, takımlar 1-4 kişi, ödüller henüz açıklanmadı. 12 saatlik kısa süresiyle öğrenci takımlarının tek günde deneyebileceği bir yarışma.",
       "firstSeen": "2026-12-26"
+    },
+    {
+      "id": "cylab-prime-ctf-2027",
+      "name": "CyLab prime CTF 2027 (picoCTF ekibinden)",
+      "type": "CTF",
+      "audience": [
+        "Öğrenci",
+        "Mezun",
+        "Akademisyen"
+      ],
+      "organizer": "Carnegie Mellon Üniversitesi CyLab Security Academy",
+      "location": "Çevrim içi",
+      "online": true,
+      "prize": "",
+      "url": "https://www.cylabacademy.org/",
+      "deadline": "2027-03-17",
+      "eventDate": "10-17 Mart 2027 (resmî sitede duyuruldu; kayıt ve katılım koşulları henüz açıklanmadı)",
+      "summary": "Carnegie Mellon CyLab'in, picoCTF'in devamı olarak anılan çevrim içi ve ücretsiz CTF yarışması; yeni başlayanlara uygun sorularıyla siber güvenliğe ilk adım için iyi bir fırsat. Kayıt ayrıntıları açıklandığında resmî siteden takip edilmeli.",
+      "firstSeen": "2026-12-27"
     }
   ]
 }
