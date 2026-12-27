@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T06:42:30+03:00",
+  "updatedAt": "2026-12-28T02:53:39+03:00",
   "events": [
     {
       "id": "mitre-ectf-2027",
@@ -72,25 +72,6 @@
       "deadline": "",
       "eventDate": "Kayıtlar açık; teslim tarihi Kaggle sayfasında",
       "summary": "Oyuncu takip verileriyle spor analitiği yapılan Kaggle yarışması; sadece öğrencilere ayrılmış üniversite kategorisi var ve finalistler NFL ekiplerine sunum yapıyor.",
-      "firstSeen": "2026-10-12"
-    },
-    {
-      "id": "nitectf-2026",
-      "name": "niteCTF 2026",
-      "type": "CTF",
-      "audience": [
-        "Öğrenci",
-        "Mezun",
-        "Akademisyen"
-      ],
-      "organizer": "Cryptonite (MIT Manipal)",
-      "location": "Çevrim içi",
-      "online": true,
-      "prize": "",
-      "url": "https://nitectf.cryptonitemit.in/",
-      "deadline": "2026-12-13",
-      "eventDate": "11-13 Aralık 2026 (TSİ 11 Aralık 15.00 – 13 Aralık 15.00)",
-      "summary": "Öğrenci kulübünün düzenlediği, CTFtime ağırlığı yüksek 48 saatlik çevrim içi CTF; dönem sonu öncesi takımın seviyesini ölçmek için güzel bir fırsat.",
       "firstSeen": "2026-10-12"
     },
     {
@@ -464,24 +445,6 @@
       "eventDate": "13-14 Mart 2027 (TSİ 13 Mart 20.00 – 14 Mart 19.00)",
       "summary": "New Jersey Institute of Technology öğrenci kulüplerinin düzenlediği, CTFtime'da 47,14 ağırlık puanlı, yeni başlayanlara uygun jeopardy CTF; kriptografi, adli bilişim, tersine mühendislik, OSINT ve web kategorileri var. Öğrenciler, yeni başlayanlar ve profesyoneller çevrim içi ve ücretsiz katılabiliyor; ilk CTF deneyimi için iyi bir seçenek.",
       "firstSeen": "2026-12-03"
-    },
-    {
-      "id": "wfeo-hackathon-sustainable-transport-2027",
-      "name": "WFEO Hackathon 2027: Sürdürülebilir Ulaşım Mühendisliği",
-      "type": "Hackathon",
-      "audience": [
-        "Öğrenci",
-        "Mezun"
-      ],
-      "organizer": "World Federation of Engineering Organizations (WFEO) / Dünya Mühendislik Günü",
-      "location": "Çevrim içi",
-      "online": true,
-      "prize": "Toplam 7.000 € (4.000 / 2.000 / 1.000 €)",
-      "url": "https://worldengineeringday.net/hackathon/",
-      "deadline": "2026-12-13",
-      "eventDate": "Görevler 20 Kasım 2026'da yayımlandı; son teslim 12 Aralık 2026 23.59 UTC (TSİ 13 Aralık 02.59); kazananlar 4 Mart 2027'de Roma'da açıklanacak",
-      "summary": "Dünya Mühendislik Günü kapsamında düzenlenen, sürdürülebilir ulaşım temalı ücretsiz hackathon; teslimler çevrim içi yapılıyor. Mühendislik öğrencileri ve 30 yaş altı genç mühendisler 3-5 kişilik takımlarla (takımsız kayıt da mümkün) katılabiliyor; kayıtlar hâlâ açık ama teslime az kaldığı için hızlı davranmak gerekiyor.",
-      "firstSeen": "2026-12-04"
     },
     {
       "id": "arbiter-hacks-v1-2026",
@@ -993,6 +956,44 @@
       "eventDate": "10-17 Mart 2027 (resmî sitede duyuruldu; kayıt ve katılım koşulları henüz açıklanmadı)",
       "summary": "Carnegie Mellon CyLab'in, picoCTF'in devamı olarak anılan çevrim içi ve ücretsiz CTF yarışması; yeni başlayanlara uygun sorularıyla siber güvenliğe ilk adım için iyi bir fırsat. Kayıt ayrıntıları açıklandığında resmî siteden takip edilmeli.",
       "firstSeen": "2026-12-27"
+    },
+    {
+      "id": "knightctf-2027",
+      "name": "KnightCTF 2027",
+      "type": "CTF",
+      "audience": [
+        "Öğrenci",
+        "Mezun",
+        "Akademisyen"
+      ],
+      "organizer": "Knight Squad",
+      "location": "Çevrim içi",
+      "online": true,
+      "prize": "",
+      "url": "https://ctftime.org/event/3562",
+      "deadline": "2027-01-21",
+      "eventDate": "20-21 Ocak 2027 (TSİ 20 Ocak 18.00 – 21 Ocak 18.00, 24 saat)",
+      "summary": "Bangladeşli Knight Squad takımının düzenlediği 24 saatlik çevrim içi Jeopardy CTF (CTFtime ağırlığı 27,68); web, kripto, tersine mühendislik, pwn ve adli bilişim kategorileri var. Her seviyeden öğrenci ve profesyonele açık olduğu için yeni başlayan takımlar için uygun bir antrenman.",
+      "firstSeen": "2026-12-28"
+    },
+    {
+      "id": "hsil-hackathon-2027",
+      "name": "Harvard HSIL Hackathon 2027: Yapay Zekâ ile Sağlık Sistemleri",
+      "type": "Hackathon",
+      "audience": [
+        "Öğrenci",
+        "Mezun",
+        "Akademisyen"
+      ],
+      "organizer": "Harvard Health Systems Innovation Lab (Türkiye merkezleri: Koç Üniversitesi, İTÜ, Gebze Teknik Üniversitesi & BİKÜME)",
+      "location": "İstanbul (Koç Üniversitesi, İTÜ) ve Gebze (Gebze Teknik Üniversitesi & BİKÜME)",
+      "online": false,
+      "prize": "Finalistler 29 Eylül 2027'de Boston'daki Demo Day'de sunum yapar; yerel ödüller merkeze göre değişir",
+      "url": "https://hsph.harvard.edu/research/health-systems-innovation-lab/work/hsil-hackathon-2027-building-high-value-health-systems-leveraging-ai/",
+      "deadline": "2027-01-30",
+      "eventDate": "Başvuru 30 Ocak 2027'ye kadar; hackathon 16-17 Nisan 2027 (yerel merkezlerde yüz yüze), ardından çevrim içi girişim geliştirme programı",
+      "summary": "Harvard HSIL'in dünya genelinde yerel merkezlerde eş zamanlı düzenlediği, sağlık sistemleri için yapay zekâ çözümleri geliştirilen iki günlük hackathon; Türkiye'de İstanbul ve Gebze'de üç merkez var. Katılım ücretsiz; öğrenciler, araştırmacılar ve öğretim üyeleri bireysel ya da 3-5 kişilik takımla başvurabiliyor, veri ve yapay zekâ öğrencileri için sağlık alanında gerçek bir problem üzerinde çalışma fırsatı.",
+      "firstSeen": "2026-12-28"
     }
   ]
 }
