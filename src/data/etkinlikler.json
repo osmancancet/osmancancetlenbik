@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T02:53:39+03:00",
+  "updatedAt": "2026-12-28T06:43:57+03:00",
   "events": [
     {
       "id": "mitre-ectf-2027",
@@ -810,23 +810,6 @@
       "firstSeen": "2026-12-21"
     },
     {
-      "id": "sunnyhacks-jan-2027",
-      "name": "SunnyHacks Jan 2027",
-      "type": "Hackathon",
-      "audience": [
-        "Öğrenci"
-      ],
-      "organizer": "SunnyHacks",
-      "location": "Çevrim içi",
-      "online": true,
-      "prize": "Sponsor ödülleri (üyelik, kredi ve burs; nakit yok)",
-      "url": "https://sunnyhacks-jan-2027.devpost.com/",
-      "deadline": "2027-02-01",
-      "eventDate": "25-31 Ocak 2027 (açılış 25 Ocak 09.00 PT = TSİ 20.00; son teslim 31 Ocak 23.45 PT = TSİ 1 Şubat 10.45)",
-      "summary": "Yalnızca öğrencilere açık, ücretsiz ve tamamen çevrim içi bir haftalık hackathon; tek başına veya en fazla 4 kişilik takımla katılınabiliyor. \"En İyi Başlangıç Projesi\" kategorisi olduğu için ilk hackathon deneyimini arayan öğrencilere uygun.",
-      "firstSeen": "2026-12-21"
-    },
-    {
       "id": "undutmaning-2027",
       "name": "Undutmaning 2027",
       "type": "CTF",
@@ -993,6 +976,25 @@
       "deadline": "2027-01-30",
       "eventDate": "Başvuru 30 Ocak 2027'ye kadar; hackathon 16-17 Nisan 2027 (yerel merkezlerde yüz yüze), ardından çevrim içi girişim geliştirme programı",
       "summary": "Harvard HSIL'in dünya genelinde yerel merkezlerde eş zamanlı düzenlediği, sağlık sistemleri için yapay zekâ çözümleri geliştirilen iki günlük hackathon; Türkiye'de İstanbul ve Gebze'de üç merkez var. Katılım ücretsiz; öğrenciler, araştırmacılar ve öğretim üyeleri bireysel ya da 3-5 kişilik takımla başvurabiliyor, veri ve yapay zekâ öğrencileri için sağlık alanında gerçek bir problem üzerinde çalışma fırsatı.",
+      "firstSeen": "2026-12-28"
+    },
+    {
+      "id": "volgactf-qualifier-2027",
+      "name": "VolgaCTF 2027 Qualifier",
+      "type": "CTF",
+      "audience": [
+        "Öğrenci",
+        "Mezun",
+        "Akademisyen"
+      ],
+      "organizer": "VolgaCTF",
+      "location": "Çevrim içi",
+      "online": true,
+      "prize": "",
+      "url": "https://ctftime.org/ctf/52/",
+      "deadline": "2027-03-28",
+      "eventDate": "27-28 Mart 2027 (TSİ 27 Mart 16.00 – 28 Mart 16.00, 24 saat)",
+      "summary": "Uzun yıllardır düzenlenen VolgaCTF'in herkese açık, 24 saatlik çevrim içi Jeopardy eleme turu; 2027 ağırlığı henüz belirlenmedi, önceki yıllarda CTFtime ağırlığı 24-39 arasındaydı. Orta seviyeye gelmiş öğrenci takımlarının kendini köklü bir yarışmada denemesi için uygun; kayıt koşulları ve ödüller için resmî site (volgactf.ru) takip edilmeli.",
       "firstSeen": "2026-12-28"
     }
   ]
