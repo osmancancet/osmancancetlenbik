@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T06:43:57+03:00",
+  "updatedAt": "2026-12-29T06:51:35+03:00",
   "events": [
     {
       "id": "mitre-ectf-2027",
@@ -996,6 +996,24 @@
       "eventDate": "27-28 Mart 2027 (TSİ 27 Mart 16.00 – 28 Mart 16.00, 24 saat)",
       "summary": "Uzun yıllardır düzenlenen VolgaCTF'in herkese açık, 24 saatlik çevrim içi Jeopardy eleme turu; 2027 ağırlığı henüz belirlenmedi, önceki yıllarda CTFtime ağırlığı 24-39 arasındaydı. Orta seviyeye gelmiş öğrenci takımlarının kendini köklü bir yarışmada denemesi için uygun; kayıt koşulları ve ödüller için resmî site (volgactf.ru) takip edilmeli.",
       "firstSeen": "2026-12-28"
+    },
+    {
+      "id": "42-istanbul-stem-hackathon-2027",
+      "name": "42 İstanbul 36 Saatlik STEM Hackathon",
+      "type": "Hackathon",
+      "audience": [
+        "Öğrenci",
+        "Mezun"
+      ],
+      "organizer": "42 İstanbul STEM Kulübü",
+      "location": "İstanbul, 42 İstanbul kampüsü (Şeker Han, Sirkeci)",
+      "online": false,
+      "prize": "",
+      "url": "https://42istanbulstem.com/hackathon",
+      "deadline": "2027-01-06",
+      "eventDate": "9-10 Ocak 2027 (36 saat, yüz yüze); son başvuru 6 Ocak",
+      "summary": "42 İstanbul STEM Kulübü'nün 36 saatlik yüz yüze hackathonu; şehir kriz teknolojisi, sıfır atık, veri odaklı tarım, dijital güven ve hesaplamalı sağlık gibi temalarda proje geliştiriliyor. Her bölümden üniversite öğrencileri ve yeni mezunlar 2-5 kişilik takımlarla ya da tek başına (eşleştirme yapılıyor) başvurabiliyor; öğrencilere ücretsiz ve deneyim şartı yok.",
+      "firstSeen": "2026-12-29"
     }
   ]
 }
