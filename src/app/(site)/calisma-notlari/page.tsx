@@ -40,7 +40,7 @@ export default function CalismaNotlariPage() {
     <PageShell
       eyebrow="Akademik"
       title="Çalışma Notları"
-      subtitle="Her ders için hikâyeli ve öğretici çalışma kağıtları. Her soru kısa bir olayla başlar; sorular 5 şıklıdır, Programlama Temelleri'nde klasik sorular da vardır."
+      subtitle="Her ders için hikâyeli ve öğretici çalışma kağıtları. Her soru kısa bir olayla başlar; Programlama Temelleri'nin soruları klasik, diğer derslerin soruları 5 şıklıdır."
     >
       {available.length === 0 ? (
         <Reveal>

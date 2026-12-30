@@ -20,7 +20,7 @@ export const studyNotes: StudyNote[] = [
     course: "Programlama Temelleri",
     scope: "1–13. hafta",
     summary:
-      "Algoritmalar, akış diyagramları, veri türleri, karar ve döngü yapıları üzerine 200 test sorusu; listeler, tablolar, metinler ve fonksiyonlar üzerine 50 klasik (açık uçlu) soru.",
+      "Tamamı klasik (açık uçlu): algoritmalar, akış diyagramları, veri türleri, karar ve döngü yapıları, listeler, tablolar, metinler ve fonksiyonlar.",
     questions: 250,
   },
   {
