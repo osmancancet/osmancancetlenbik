@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T06:51:35+03:00",
+  "updatedAt": "2026-12-30T06:41:10+03:00",
   "events": [
     {
       "id": "mitre-ectf-2027",
@@ -165,25 +165,6 @@
       "eventDate": "25-31 Ocak 2027",
       "summary": "Dünyanın en büyük oyun geliştirme maratonu; katılımcılar yerel jam alanlarında aynı tema üzerine kısa sürede oyun üretiyor. Oyun geliştirmeye ilgili öğrenciler ve kulüpler için ödülsüz ama çok öğretici bir deneyim.",
       "firstSeen": "2026-11-13"
-    },
-    {
-      "id": "qnx-global-hackathon-2026",
-      "name": "QNX Global Hackathon",
-      "type": "Hackathon",
-      "audience": [
-        "Öğrenci",
-        "Mezun",
-        "Akademisyen"
-      ],
-      "organizer": "QNX (BlackBerry)",
-      "location": "Çevrim içi",
-      "online": true,
-      "prize": "Toplam 50.000 $ (büyük ödül 10.000 $)",
-      "url": "https://qnx.devpost.com/",
-      "deadline": "2026-12-15",
-      "eventDate": "2 Kasım – 15 Aralık 2026 (son teslim TSİ 15 Aralık 22.00)",
-      "summary": "QNX 8.0 gerçek zamanlı işletim sistemi üzerinde çalışan yazılım projeleri geliştirilen çevrim içi hackathon; robotik, otomotiv, düşük seviye yazılım, geliştirici araçları ve açık kaynak katkı kategorileri var. 18 yaş üstü herkes bireysel veya takım olarak ücretsiz katılabiliyor.",
-      "firstSeen": "2026-11-14"
     },
     {
       "id": "uoftctf-2027",
@@ -388,25 +369,6 @@
       "eventDate": "2-3 Ocak 2027 (TSİ 2 Ocak 21.00 – 3 Ocak 21.00)",
       "summary": "CTFtime'da 25 ağırlık puanıyla listelenen 24 saatlik çevrim içi CTF. Katılım kısıtı belirtilmemiş; yılbaşı tatilinde takımca pratik yapmak isteyen siber güvenlik öğrencileri için bir fırsat.",
       "firstSeen": "2026-12-02"
-    },
-    {
-      "id": "humanitys-first-exam-hackathon-2026",
-      "name": "Humanity's First Exam (HFE) Kaggle Yarışması",
-      "type": "YZ Yarışması",
-      "audience": [
-        "Öğrenci",
-        "Mezun",
-        "Akademisyen"
-      ],
-      "organizer": "Google DeepMind (Kaggle üzerinde)",
-      "location": "Çevrim içi",
-      "online": true,
-      "prize": "",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam/",
-      "deadline": "2026-12-15",
-      "eventDate": "Üç haftalık Kaggle yarışması; 15 Aralık 2026'ya kadar",
-      "summary": "Google DeepMind'ın HFE kıyaslama veri kümesini güncel tutmak için açtığı üç haftalık Kaggle yarışması: katılımcılar, güncel yapay zekâ modellerinin hâlâ yanlış yanıtladığı gündelik sorular gönderiyor. Kod yazmaktan çok modellerin zayıf noktalarını bulmaya dayandığı için YZ ile yeni tanışan öğrenciler de deneyebilir; ödül ve katılım koşulları duyuruda belirtilmemiş.",
-      "firstSeen": "2026-12-03"
     },
     {
       "id": "ultimate-ai-game-hackathon-2026",
