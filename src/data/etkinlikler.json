@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T06:46:55+03:00",
+  "updatedAt": "2027-01-01T06:49:31+03:00",
   "events": [
     {
       "id": "mitre-ectf-2027",
@@ -843,7 +843,7 @@
       "prize": "Toplam 2.000 $ nakit (birincilik 700 $) ve sponsor kredileri",
       "url": "https://speeddemon.dev/2027/",
       "deadline": "2027-01-30",
-      "eventDate": "Açılış ve sıralama turları 29 Ocak 2027 TSİ 18.00; 48 saatlik yarış 30 Ocak TSİ 18.00 – 1 Şubat TSİ 18.00 (kayıt için son gün sayfada belirtilmemiş; yarış başlamadan kaydolmak gerekiyor)",
+      "eventDate": "Açılış ve sıralama turları 29 Ocak 2027 TSİ 18.00; 48 saatlik yarış 30 Ocak TSİ 18.00 – 1 Şubat TSİ 18.00 (kayıt yarışın başladığı anda, 30 Ocak TSİ 18.00'de kapanıyor)",
       "summary": "Lua, Perl, Ruby, PHP, Bash gibi 36 \"yavaş\" dilde log işleme, belge arama, CSV birleştirme ve en kısa yol problemlerini en hızlı çözen kodu yazma yarışması; her gönderim puanlanıp canlı bir yarış simülasyonunda araç hızına dönüşüyor. Ücretsiz, 1-4 kişilik takımlarla katılınıyor ve yapay zekâ kodlama araçları serbest; performans optimizasyonu öğrenmek isteyenler için eğlenceli bir fırsat.",
       "firstSeen": "2026-12-22"
     },
@@ -953,9 +953,9 @@
       "location": "Çevrim içi",
       "online": true,
       "prize": "",
-      "url": "https://ctftime.org/ctf/52/",
+      "url": "https://ctftime.org/event/3565",
       "deadline": "2027-03-28",
-      "eventDate": "27-28 Mart 2027 (TSİ 27 Mart 16.00 – 28 Mart 16.00, 24 saat)",
+      "eventDate": "27-28 Mart 2027 (TSİ 27 Mart 16.00 – 28 Mart 16.00, 24 saat); kayıtlar 1 Mart'ta açılıyor",
       "summary": "Uzun yıllardır düzenlenen VolgaCTF'in herkese açık, 24 saatlik çevrim içi Jeopardy eleme turu; 2027 ağırlığı henüz belirlenmedi, önceki yıllarda CTFtime ağırlığı 24-39 arasındaydı. Orta seviyeye gelmiş öğrenci takımlarının kendini köklü bir yarışmada denemesi için uygun; kayıt koşulları ve ödüller için resmî site (volgactf.ru) takip edilmeli.",
       "firstSeen": "2026-12-28"
     },
@@ -976,6 +976,25 @@
       "eventDate": "9-10 Ocak 2027 (36 saat, yüz yüze); son başvuru 6 Ocak",
       "summary": "42 İstanbul STEM Kulübü'nün 36 saatlik yüz yüze hackathonu; şehir kriz teknolojisi, sıfır atık, veri odaklı tarım, dijital güven ve hesaplamalı sağlık gibi temalarda proje geliştiriliyor. Her bölümden üniversite öğrencileri ve yeni mezunlar 2-5 kişilik takımlarla ya da tek başına (eşleştirme yapılıyor) başvurabiliyor; öğrencilere ücretsiz ve deneyim şartı yok.",
       "firstSeen": "2026-12-29"
+    },
+    {
+      "id": "aicd-global-hackathon-2027",
+      "name": "AICD Global Hackathon 2027: App + Agent",
+      "type": "Hackathon",
+      "audience": [
+        "Öğrenci",
+        "Mezun",
+        "Akademisyen"
+      ],
+      "organizer": "AI Community Days",
+      "location": "Çevrim içi",
+      "online": true,
+      "prize": "Kazanan unvanı ve kupa; tüm teslim eden takımlara doğrulanabilir sertifika",
+      "url": "https://aicommunitydays.ai/hackathon",
+      "deadline": "2027-01-06",
+      "eventDate": "Takım başvurusu 5 Ocak 2027 23.59 Paris saatine (TSİ 6 Ocak 01.59) kadar; geliştirme 16 Ocak'ta başlıyor, teslim 7 Şubat, kıta finalleri 6-7 Mart, dünya finali 24 Nisan 2027",
+      "summary": "Bir uygulama ve onunla birlikte gerçek iş yapan bir yapay zekâ ajanı geliştirilen, ücretsiz ve tamamen çevrim içi hackathon; 2-5 kişilik takımlarla öğrenciler ve profesyoneller katılabiliyor. Türkiye ülke listesinde yok, bu yüzden Türkiye'den takımlar kıtanın açık turunda yarışıyor; her teknoloji ve model serbest.",
+      "firstSeen": "2027-01-01"
     }
   ]
 }
