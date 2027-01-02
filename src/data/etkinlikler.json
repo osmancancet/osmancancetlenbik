@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T06:49:31+03:00",
+  "updatedAt": "2027-01-02T06:49:06+03:00",
   "events": [
     {
       "id": "mitre-ectf-2027",
@@ -995,6 +995,25 @@
       "eventDate": "Takım başvurusu 5 Ocak 2027 23.59 Paris saatine (TSİ 6 Ocak 01.59) kadar; geliştirme 16 Ocak'ta başlıyor, teslim 7 Şubat, kıta finalleri 6-7 Mart, dünya finali 24 Nisan 2027",
       "summary": "Bir uygulama ve onunla birlikte gerçek iş yapan bir yapay zekâ ajanı geliştirilen, ücretsiz ve tamamen çevrim içi hackathon; 2-5 kişilik takımlarla öğrenciler ve profesyoneller katılabiliyor. Türkiye ülke listesinde yok, bu yüzden Türkiye'den takımlar kıtanın açık turunda yarışıyor; her teknoloji ve model serbest.",
       "firstSeen": "2027-01-01"
+    },
+    {
+      "id": "clickhouse-data-for-good-work-hackathon-2027",
+      "name": "Data for Good Work Hackathon (ClickHouse × AWS × Langfuse)",
+      "type": "Hackathon",
+      "audience": [
+        "Öğrenci",
+        "Mezun",
+        "Akademisyen"
+      ],
+      "organizer": "ClickHouse (AWS ve Langfuse iş birliğiyle)",
+      "location": "Çevrim içi",
+      "online": true,
+      "prize": "Bölge birincilerine AWS Summit gezisi veya 5.000 $; 2.'ye 2.500 $, 3.'ye 1.500 $; ek 1.000 $'lık kategori ödülleri",
+      "url": "https://globalhackathon.clickhouse.com/",
+      "deadline": "2027-02-06",
+      "eventDate": "4 Ocak – 5 Şubat 2027 (başvuru ve son teslim 5 Şubat 23.59 AoE = TSİ 6 Şubat 14.59; başvuru onayı 72 saati bulabiliyor)",
+      "summary": "Sağlık, eğitim, iklim, tarım, kamu hizmetleri gibi teknoloji dışı alanlardaki gerçek sorunlara ClickHouse, AWS ve Langfuse kullanarak veri/yapay zekâ çözümü geliştirilen çevrim içi hackathon. 18 yaşını doldurmuş ve bu üç servisten en az birinin müşterisi olan herkes tek başına veya en fazla 4 kişilik takımla katılabiliyor; veri analitiği öğrencileri için gerçek veriyle proje çıkarma fırsatı.",
+      "firstSeen": "2027-01-02"
     }
   ]
 }
